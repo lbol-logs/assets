@@ -1,7 +1,7 @@
 {
   "subjects": {
     "It": "それ",
-    "-It_other": "それら"
+    "It_other": "それら"
   },
   "TempFirepower": {
     "Name": "臨時火力",

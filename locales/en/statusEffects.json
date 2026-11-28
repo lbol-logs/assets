@@ -10,10 +10,10 @@
     "-y_other": "ies",
     "-fe": "fe",
     "-fe_other": "ves",
-    "level": "",
-    "level_other": "<Level /> ",
+    "count": "",
+    "count_other": "{{count}} ",
     "turns": "until end of turn",
-    "turns_other": "for the next <Duration /> turns",
+    "turns_other": "for the next {{count}} turns",
     "theSumOf": "",
     "theSumOf_other": "the sum of ",
     "upTo": "a",
@@ -21,9 +21,9 @@
     "since": "",
     "since_other": " from now",
     "less": "no",
-    "less_other": "less than <Level />",
+    "less_other": "less than {{count}}",
     "until": "",
-    "until_other": " until there are <Level />"
+    "until_other": " until there are {{count}}"
   },
   "subjects": {
     "It": "It",
@@ -49,10 +49,11 @@
     "This": "This",
     "This_other": "These"
   },
-  "ordinal_1": "next",
-  "ordinal_2": "<Count />nd",
-  "ordinal_3": "<Count />rd",
-  "ordinal": "<Count />th",
+  "ordinalNext_1": "next",
+  "ordinalNext_2": "2nd",
+  "ordinalNext_3": "3rd",
+  "ordinalNext": "{{context}}th",
+
   "TempFirepower": {
     "Name": "Temporary Firepower",
     "Description": "Until end of turn, gain <Level /> <h>Firepower</h>.<br /><h>Firepower</h> increases damage dealt with attacks."
@@ -157,7 +158,7 @@
   },
   "TurnStartDontLoseBlock": {
     "Name": "Retain Block",
-    "Description": "<OwnerName /> does not lose <h>Block</h> at the start of the next $t(plurals.level, { 'count': {{Level}} })turn$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "<OwnerName /> does not lose <h>Block</h> at the start of the next $t(plurals.count, { 'count': {{Level}} })turn$t(plurals.-s, { 'count': {{Level}} })."
   },
   "WindGirl": {
     "Name": "Wind God Girl",
@@ -1095,11 +1096,11 @@
   },
   "YouxiangWakeSe": {
     "Name": "Early Bird",
-    "Description": "At the start of <PlayerName />'s $t(ordinal, { 'context': {{Count}} }) turn$t(plurals.since, { 'count': {{Count}} }), gain <Level /> <h>Firepower</h> and put <Limit /> random attack card$t(plurals.-s, { 'count': {{Limit}} }) from the draw pile into the hand. $t(subjects.It, { 'count': {{Limit}} }) <h>temporarily cost$t(subjects.-s, { 'count': {{Limit}} })</h> <Mana />."
+    "Description": "At the start of <PlayerName />'s $t(ordinalNext, { 'context': {{Count}} }) turn$t(plurals.since, { 'count': {{Count}} }), gain <Level /> <h>Firepower</h> and put <Limit /> random attack card$t(plurals.-s, { 'count': {{Limit}} }) from the draw pile into the hand. $t(subjects.It, { 'count': {{Limit}} }) <h>temporarily cost$t(subjects.-s, { 'count': {{Limit}} })</h> <Mana />."
   },
   "SanaeSummonGodSe": {
     "Name": "Summon Take-Minakata",
-    "Description": "At the start of <PlayerName />'s $t(ordinal, { 'context': {{Count}} }) turn$t(plurals.since, { 'count': {{Count}} }), gain <Level /> <h>Firepower</h> and <h>Spirit</h>."
+    "Description": "At the start of <PlayerName />'s $t(ordinalNext, { 'context': {{Count}} }) turn$t(plurals.since, { 'count': {{Count}} }), gain <Level /> <h>Firepower</h> and <h>Spirit</h>."
   },
   "TianziRockSe": {
     "Name": "Impregnable!",

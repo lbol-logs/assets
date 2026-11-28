@@ -6,8 +6,8 @@
     "-y_other": "ies",
     "-fe": "fe",
     "-fe_other": "ves",
-    "combat": "combat",
-    "combat_other": "<Value1 /> combats",
+    "count": "",
+    "count_other": "{{count}} ",
     "each": "it",
     "each_other": "each"
   },
@@ -15,10 +15,11 @@
     "-s": "s",
     "-s_other": ""
   },
-  "ordinal_1": "<Value1 />st",
-  "ordinal_2": "<Value1 />nd",
-  "ordinal_3": "<Value1 />rd",
-  "ordinal": "<Value1 />th",
+  "ordinal_1": "1st",
+  "ordinal_2": "2nd",
+  "ordinal_3": "3rd",
+  "ordinal": "{{context}}th",
+
   "LongjingYu": {
     "Name": "Jewel from the Dragon's Neck",
     "Description": "At the start of combat, gain <Mana />.",
@@ -160,7 +161,7 @@
   },
   "Gongjuxiang": {
     "Name": "Toolbox",
-    "Description": "Adds <BaseMana /> to the mana base.<br />After every $t(plurals.combat, { 'count': {{Value1}} }), gain a <h>Tool</h> card as an additional reward."
+    "Description": "Adds <BaseMana /> to the mana base.<br />After every $t(plurals.count, { 'count': {{Value1}} })combat$t(plurals.-s, { 'count': {{Value1}} }), gain a <h>Tool</h> card as an additional reward."
   },
   "YueGujiu": {
     "Name": "Old Lunar Sake",

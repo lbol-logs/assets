@@ -31,10 +31,11 @@
     "its": "its",
     "its_other": "their"
   },
-  "ordinal_1": "{{context}}st",
-  "ordinal_2": "{{context}}nd",
-  "ordinal_3": "{{context}}rd",
+  "ordinal_1": "1st",
+  "ordinal_2": "2nd",
+  "ordinal_3": "3rd",
   "ordinal": "{{context}}th",
+
   "ReimuAttackR": {
     "Name": "Hakurei Amulet",
     "Description": "Deal <Damage /> damage."
