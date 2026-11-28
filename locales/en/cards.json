@@ -6,8 +6,8 @@
     "-y_other": "ies",
     "-fe": "fe",
     "-fe_other": "ves",
-    "value1": "",
-    "value1_other": "<Value1 /> ",
+    "count": "",
+    "count_other": "{{count}} ",
     "theSumOf": "",
     "theSumOf_other": "the sum of ",
     "a": "a ",
@@ -31,10 +31,10 @@
     "its": "its",
     "its_other": "their"
   },
-  "ordinal_1": "<Value2 />st",
-  "ordinal_2": "<Value2 />nd",
-  "ordinal_3": "<Value2 />rd",
-  "ordinal": "<Value2 />th",
+  "ordinal_1": "{{context}}st",
+  "ordinal_2": "{{context}}nd",
+  "ordinal_3": "{{context}}rd",
+  "ordinal": "{{context}}th",
   "ReimuAttackR": {
     "Name": "Hakurei Amulet",
     "Description": "Deal <Damage /> damage."
@@ -227,7 +227,7 @@
   "EvilTuiZhi": {
     "Name": "Evil Exterminate",
     "Description": "The next <Value1 /> attack card$t(plurals.-s, { 'count': {{Value1}} }) activated deal$t(subjects.-s, { 'count': {{Value1}} }) double damage.",
-    "Description_1.6.0": "In this turn, the next $t(plurals.value1, { 'count': {{Value1}} })attack card$t(plurals.-s, { 'count': {{Value1}} }) will be played twice."
+    "Description_1.6.0": "In this turn, the next $t(plurals.count, { 'count': {{Value1}} })attack card$t(plurals.-s, { 'count': {{Value1}} }) will be played twice."
   },
   "MomentPower": {
     "Name": "Instant Dimensional Rift",
