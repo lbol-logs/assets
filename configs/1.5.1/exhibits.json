@@ -110,16 +110,6 @@
     "Value1": 4,
     "BaseMana": "B"
   },
-  "AliceW": {
-    "Owner": "Alice",
-    "Rarity": "Shining",
-    "BaseMana": "W"
-  },
-  "AliceB": {
-    "Owner": "Alice",
-    "Rarity": "Shining",
-    "BaseMana": "B"
-  },
   "PiaoliangPanzi": {
     "Rarity": "Shining",
     "Value1": 3,

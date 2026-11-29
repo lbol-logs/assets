@@ -7,7 +7,6 @@
   },
   "FoyushiBo": {
     "Rarity": "Mythic",
-    "Value1": 1,
     "BaseMana": "P",
     "Version": "1.6.0"
   },
@@ -91,16 +90,6 @@
     "Owner": "Koishi",
     "Rarity": "Shining",
     "Value1": 10,
-    "BaseMana": "B"
-  },
-  "AliceW": {
-    "Owner": "Alice",
-    "Rarity": "Shining",
-    "BaseMana": "W"
-  },
-  "AliceB": {
-    "Owner": "Alice",
-    "Rarity": "Shining",
     "BaseMana": "B"
   },
   "PiaoliangPanzi": {
