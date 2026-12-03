@@ -9334,7 +9334,8 @@
     "0": {
       "Cost": 1,
       "Mana": 1,
-      "Keywords": "Forbidden"
+      "Keywords": "Forbidden",
+      "FreezeTimes": 1
     }
   },
   "KoishiDiscard": {
