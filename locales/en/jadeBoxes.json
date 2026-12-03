@@ -21,7 +21,7 @@
   },
   "Start50": {
     "Name": "Chromatic Dominator",
-    "Description": "Start the game with <Value1 /> random card$t(plurals.-s, { 'count': {{Value1}} }).<br />At the start of each turn, convert 1 random mana to <Mana />."
+    "Description": "Start the game with {{Value1}} random card$t(plurals.-s, { 'count': {{Value1}} }).<br />At the start of each turn, convert 1 random mana to <Mana />."
   },
   "NoRareCard": {
     "Name": "Joy of Mediocre",
@@ -29,19 +29,19 @@
   },
   "FastMana": {
     "Name": "First Hand Winner",
-    "Description": "At the start of combat, all cards cost <Mana /> less.<br />After every <Value1 /> turns that <PlayerName /> takes, all cards cost <Mana /> more."
+    "Description": "At the start of combat, all cards cost <Mana /> less.<br />After every {{Value1}} turns that <PlayerName /> takes, all cards cost <Mana /> more."
   },
   "SlowMana": {
     "Name": "Transcendence",
-    "Description": "At the start of combat, non-Common cards cost <Mana /> more.<br />After a non-Common card is played, reduce its cost by <Value1 /> random mana."
+    "Description": "At the start of combat, non-Common cards cost <Mana /> more.<br />After a non-Common card is played, reduce its cost by {{Value1}} random mana."
   },
   "ExtraTurn": {
     "Name": "Time Disorder",
-    "Description": "After every <Value1 /> turns that <PlayerName /> takes each combat, add an <h>Inflation Square</h> to the hand that costs <Mana />."
+    "Description": "After every {{Value1}} turns that <PlayerName /> takes each combat, add an <h>Inflation Square</h> to the hand that costs <Mana />."
   },
   "Capital": {
     "Name": "Accumulation of Capital",
-    "Description": "At the end of <PlayerName />'s turn, for every <Value1 /><Money /> held, lose <Value2 /> life.<br />At the end of combat, gain <Money /> equal to <Value3 />% of the current <Money /> held."
+    "Description": "At the end of <PlayerName />'s turn, for every {{Value1}}<Money /> held, lose {{Value2}} life.<br />At the end of combat, gain <Money /> equal to {{Value3}}% of the current <Money /> held."
   },
   "AllCharacterCards": {
     "Name": "Synesthesia",
@@ -49,7 +49,7 @@
   },
   "FourCards": {
     "Name": "Quadruple Existence",
-    "Description": "Whenever a card is added to the library from a reward or from a shop, if it is a Common/Uncommon card, add <Value1 />/<Value2 /> additional copies of that card to the library."
+    "Description": "Whenever a card is added to the library from a reward or from a shop, if it is a Common/Uncommon card, add {{Value1}}/{{Value2}} additional copies of that card to the library."
   },
   "DefensePhilosophy": {
     "Name": "Dream of Fantastic Cocoon",
@@ -57,15 +57,15 @@
   },
   "HpToPower": {
     "Name": "Dance of Boiling Blood",
-    "Description": "Whenever <PlayerName /> loses life, gain <Value1 /> <Power /> for each life lost.<br />Whenever <PlayerName /> activates her Spell Card, she loses <Value2 /> maximum life."
+    "Description": "Whenever <PlayerName /> loses life, gain {{Value1}} <Power /> for each life lost.<br />Whenever <PlayerName /> activates her Spell Card, she loses {{Value2}} maximum life."
   },
   "QuickAct1": {
     "Name": "Lightning Strikes",
-    "Description": "At the start of combat, if this is the first Stage in the current Act, all enemies lose half of their life.<br />At the start of each Act, <PlayerName /> loses <Value1 />% of her current life."
+    "Description": "At the start of combat, if this is the first Stage in the current Act, all enemies lose half of their life.<br />At the start of each Act, <PlayerName /> loses {{Value1}}% of her current life."
   },
   "CatchGoblin": {
     "Name": "Fortuna's Trial",
-    "Description": "At the start of combat, one random enemy takes 33% less damage but rewards 50 <Money /> for <Value1 /> turn$t(plurals.-s, { 'count': {{Value1}} })."
+    "Description": "At the start of combat, one random enemy takes 33% less damage but rewards 50 <Money /> for {{Value1}} turn$t(plurals.-s, { 'count': {{Value1}} })."
   },
   "StartEthereal": {
     "Name": "Awakening of Dream",
