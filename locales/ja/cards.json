@@ -2755,6 +2755,6 @@
   },
   "HistoryCard": {
     "Name": "削除されたカード",
-    "Description": "このカードは現在のバージョンでは削除されています。<br />Card Id: <CardId />"
+    "Description": "このカードは現在のバージョンでは削除されています。"
   }
 }
