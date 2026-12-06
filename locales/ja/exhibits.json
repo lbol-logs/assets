@@ -6,18 +6,18 @@
   },
   "FoyushiBo": {
     "Name": "仏の御石の鉢",
-    "Description": "防御カードをプレイするたび、ランダムな色のマナを<Value1 />つ得る。",
+    "Description": "防御カードをプレイするたび、ランダムな色のマナを{{Value1}}つ得る。",
     "Description_1.6.0": "マナ基盤に<BaseMana />を加える。<br />防御カードは二回使用される。"
   },
   "HuoshuPiyi": {
     "Name": "火鼠の皮衣",
-    "Description": "戦闘開始時、<Value1 /><h>バリア</h>と<h>火力</h><Value2 />を得る。",
-    "Description_1.6.0": "マナ基盤に<BaseMana />を加える。<br />戦闘開始時、<Value1 /><h>バリア</h>と<h>火力</h><Value2 />を得る。"
+    "Description": "戦闘開始時、{{Value1}}<h>バリア</h>と<h>火力</h>{{Value2}}を得る。",
+    "Description_1.6.0": "マナ基盤に<BaseMana />を加える。<br />戦闘開始時、{{Value1}}<h>バリア</h>と<h>火力</h>{{Value2}}を得る。"
   },
   "YanZianbei": {
     "Name": "燕の子安貝",
-    "Description": "<PlayerName />のターンの開始時、ライフを<Value1 />回復する。",
-    "Description_1.6.0": "マナ基盤に<BaseMana />を加える。<br /><PlayerName />のターンの開始時、ライフを<Value1 />回復する。"
+    "Description": "<PlayerName />のターンの開始時、ライフを{{Value1}}回復する。",
+    "Description_1.6.0": "マナ基盤に<BaseMana />を加える。<br /><PlayerName />のターンの開始時、ライフを{{Value1}}回復する。"
   },
   "PenglaiYuzhi": {
     "Name": "蓬莱の玉の枝",
@@ -26,11 +26,11 @@
   },
   "ReimuR": {
     "Name": "血に飢えた陰陽玉",
-    "Description": "マナ基盤に<BaseMana />を加え、<h>霊夢</h>専用のカードが出現するようになる。<br />敵を1体倒す度、<PlayerName />は<h>火力</h><Value1 />を得てライフを<Value2 />回復する。"
+    "Description": "マナ基盤に<BaseMana />を加え、<h>霊夢</h>専用のカードが出現するようになる。<br />敵を1体倒す度、<PlayerName />は<h>火力</h>{{Value1}}を得てライフを{{Value2}}回復する。"
   },
   "ReimuW": {
     "Name": "お祓い棒",
-    "Description": "マナ基盤に<BaseMana />を加え、<h>霊夢</h>専用のカードが出現するようになる。<br />戦闘開始時に<h>バリア</h><Value2 />を得る。<br />未使用のマナがある状態でターンを終了するたび、<h>バリア</h><Value1 />を得る。"
+    "Description": "マナ基盤に<BaseMana />を加え、<h>霊夢</h>専用のカードが出現するようになる。<br />戦闘開始時に<h>バリア</h>{{Value2}}を得る。<br />未使用のマナがある状態でターンを終了するたび、<h>バリア</h>{{Value1}}を得る。"
   },
   "MarisaB": {
     "Name": "黒魔術の本",
@@ -38,16 +38,16 @@
   },
   "MarisaR": {
     "Name": "ミニ八卦炉",
-    "Description": "マナ基盤に<BaseMana />を加え、<h>魔理沙</h>専用のカードが出現するようになる。<br /><Mana />を支払って攻撃カードを使用するたび、<h>チャージ</h><Value1 />を得る。"
+    "Description": "マナ基盤に<BaseMana />を加え、<h>魔理沙</h>専用のカードが出現するようになる。<br /><Mana />を支払って攻撃カードを使用するたび、<h>チャージ</h>{{Value1}}を得る。"
   },
   "SakuyaW": {
     "Name": "予備のナイフ",
-    "Description": "マナ基盤に<BaseMana />を加え、<h>咲夜</h>専用のカードが出現するようになる。<br />戦闘開始時または山札をシャッフルする度、<h>投げナイフ</h>を<Value1 />枚山札に加える。"
+    "Description": "マナ基盤に<BaseMana />を加え、<h>咲夜</h>専用のカードが出現するようになる。<br />戦闘開始時または山札をシャッフルする度、<h>投げナイフ</h>を{{Value1}}枚山札に加える。"
   },
   "SakuyaU": {
     "Name": "マジックポーカー",
-    "Description": "マナ基盤に<BaseMana />を加え、<h>咲夜</h>専用のカードが出現するようになる。<br />各戦闘の<Value2 />ターン目まで、ターン開始時にカードを<Value1 />枚多く引く。",
-    "Description_1.7.0": "マナ基盤に<BaseMana />を加え、<h>咲夜</h>専用のカードが出現するようになる。<br /><PlayerName />の<Value2 />ターン目までの間と追加ターンのターン開始時にカードを<Value1 />枚多く引く。"
+    "Description": "マナ基盤に<BaseMana />を加え、<h>咲夜</h>専用のカードが出現するようになる。<br />各戦闘の{{Value2}}ターン目まで、ターン開始時にカードを{{Value1}}枚多く引く。",
+    "Description_1.7.0": "マナ基盤に<BaseMana />を加え、<h>咲夜</h>専用のカードが出現するようになる。<br /><PlayerName />の{{Value2}}ターン目までの間と追加ターンのターン開始時にカードを{{Value1}}枚多く引く。"
   },
   "CirnoU": {
     "Name": "氷晶の翼",
@@ -55,60 +55,52 @@
   },
   "CirnoG": {
     "Name": "緑豊かな枝",
-    "Description": "マナ基盤に<BaseMana />を加え、<h>チルノ</h>専用のカードが出現するようになる。<br /><h>パートナー</h>を召喚する度、<h>真夏の花</h>を<Value1 />枚手札に加える。"
+    "Description": "マナ基盤に<BaseMana />を加え、<h>チルノ</h>専用のカードが出現するようになる。<br /><h>パートナー</h>を召喚する度、<h>真夏の花</h>を{{Value1}}枚手札に加える。"
   },
   "KoishiG": {
     "Name": "旧地獄の薔薇",
-    "Description": "マナ基盤に<BaseMana />を加え、<h>こいし</h>専用のカードが出現するようになる。<br />戦闘開始時、<h>活力</h>を<Value1 />枚手札に加える。",
-    "Description_1.6.1": "マナ基盤に<BaseMana />を加え、<h>こいし</h>専用のカードが出現するようになる。<br />各戦闘の<Value1 />ターン目まで、ターン開始時に<Mana />を得る。"
+    "Description": "マナ基盤に<BaseMana />を加え、<h>こいし</h>専用のカードが出現するようになる。<br />戦闘開始時、<h>活力</h>を{{Value1}}枚手札に加える。",
+    "Description_1.6.1": "マナ基盤に<BaseMana />を加え、<h>こいし</h>専用のカードが出現するようになる。<br />各戦闘の{{Value1}}ターン目まで、ターン開始時に<Mana />を得る。"
   },
   "KoishiB": {
     "Name": "特注のサングラス",
-    "Description": "マナ基盤に<BaseMana />を加え、<h>こいし</h>専用のカードが出現するようになる。<br />エリートやボスとの戦闘開始時に<PlayerName />は<Value1 /><h>バリア</h>を得る。<br /><PlayerName />は<h>日の照射</h>によるダメージを受けない。"
-  },
-  "AliceU": {
-    "Name": "上海人形",
-    "Description": "マナ基盤に<BaseMana />を加え、<h>アリス</h>専用のカードが出現するようになる。<br />戦闘開始時、<h>上海人形 </h>を1体<h>配置</h>する。"
-  },
-  "AliceB": {
-    "Name": "蓬莱人形",
-    "Description": "マナ基盤に<BaseMana />を加え、<h>アリス</h>専用のカードが出現するようになる。<br />戦闘開始時、<h>蓬莱人形 </h>を1体<h>配置</h>する。"
+    "Description": "マナ基盤に<BaseMana />を加え、<h>こいし</h>専用のカードが出現するようになる。<br />エリートやボスとの戦闘開始時に<PlayerName />は{{Value1}}<h>バリア</h>を得る。<br /><PlayerName />は<h>日の照射</h>によるダメージを受けない。"
   },
   "PiaoliangPanzi": {
     "Name": "きれいなお皿",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />戦闘開始時、手札のカード<Value1 />枚を戦闘終了時までアップグレードする。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />戦闘開始時、手札のカード{{Value1}}枚を戦闘終了時までアップグレードする。"
   },
   "DatiangouMaifan": {
     "Name": "大天狗の麦飯",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />各戦闘終了時、<Power /><Value1 />を得る。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />各戦闘終了時、<Power />{{Value1}}を得る。"
   },
   "ClassicWunvfu": {
     "Name": "昔の巫女服",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />各ターンの開始時、手札にある<h>アップグレード</h>されたカード1枚につき<Value1 /><h>ブロック</h>を得る。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />各ターンの開始時、手札にある<h>アップグレード</h>されたカード1枚につき{{Value1}}<h>ブロック</h>を得る。"
   },
   "Bingzhilin": {
     "Name": "氷の鱗",
-    "Description": "マナ基盤に<BaseMana />を加える。<br /><h>能力</h>カードをプレイするたび、手札のランダムな<Value1 />枚のカードの<h>臨時コスト</h>を<Mana />減らす。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br /><h>能力</h>カードをプレイするたび、手札のランダムな{{Value1}}枚のカードの<h>臨時コスト</h>を<Mana />減らす。"
   },
   "ShijieSuipian": {
     "Name": "世界の破片",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />取得時、デッキから最大<Value1 />枚のカードを選びランダムなレアとアンコモンのカードに変化させる。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />取得時、デッキから最大{{Value1}}枚のカードを選びランダムなレアとアンコモンのカードに変化させる。"
   },
   "TianwenWangyuanjing": {
     "Name": "天体望遠鏡",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />戦闘開始時、<h>星占い</h>を<Value1 />枚手札に加える。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />戦闘開始時、<h>星占い</h>を{{Value1}}枚手札に加える。"
   },
   "QinaKapian": {
     "Name": "ゼナー・カード",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />スペルカードをプレイする度にライフを<Value1 />失い、カードを<Value2 />枚引く。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />スペルカードをプレイする度にライフを{{Value1}}失い、カードを{{Value2}}枚引く。"
   },
   "PingzhuangLinghun": {
     "Name": "霊力の標本瓶",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />敵が<Power />の代わりにその<Value1 />倍の<Money />をドロップするようになる。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />敵が<Power />の代わりにその{{Value1}}倍の<Money />をドロップするようになる。"
   },
   "Laiwating": {
     "Name": "レーヴァテイン",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />敵が受ける<h>弱体</h>の効果を<Value1 />%増加させ、<br /><PlayerName />が受ける<h>弱体</h>の効果を<Value2 />%増加させる。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />敵が受ける<h>弱体</h>の効果を{{Value1}}%増加させ、<br /><PlayerName />が受ける<h>弱体</h>の効果を{{Value2}}%増加させる。"
   },
   "Ganggenier": {
     "Name": "グングニル",
@@ -120,19 +112,19 @@
   },
   "AizheHongshi": {
     "Name": "エイジャの赤石",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />戦闘開始時、<h>火力</h><Value1 />を得て、<h>日の照射</h><Value2 />枚を捨て札に加える。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />戦闘開始時、<h>火力</h>{{Value1}}を得て、<h>日の照射</h>{{Value2}}枚を捨て札に加える。"
   },
   "HouhuMen": {
     "Name": "後戸の扉",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />取得時、最大<Value1 />枚のカードをデッキから削除する。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />取得時、最大{{Value1}}枚のカードをデッキから削除する。"
   },
   "HuashanBaiyaosheng": {
     "Name": "茨木の百薬枡",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />1ターン目の開始時、<Mana />を得る。<br />2ターン目の開始時、ライフを<Value1 />回復する。<br />3ターン目の開始時、<h>臨時火力</h><Value2 />を得る。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />1ターン目の開始時、<Mana />を得る。<br />2ターン目の開始時、ライフを{{Value1}}回復する。<br />3ターン目の開始時、<h>臨時火力</h>{{Value2}}を得る。"
   },
   "FengshouGuolan": {
     "Name": "果物盛り合わせ",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />最大ライフを<Value1 />増加させる。<br />デッキにカードを加える度、最大ライフを<Value2 />増加させる。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />最大ライフを{{Value1}}増加させる。<br />デッキにカードを加える度、最大ライフを{{Value2}}増加させる。"
   },
   "Wanbaochui": {
     "Name": "打ち出の小槌",
@@ -140,7 +132,7 @@
   },
   "Gongjuxiang": {
     "Name": "工具箱",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />戦闘<Value1 />回毎に報酬としてランダムな道具カードを1枚獲得する。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />戦闘{{Value1}}回毎に報酬としてランダムな道具カードを1枚獲得する。"
   },
   "YueGujiu": {
     "Name": "月の古代酒",
@@ -156,19 +148,19 @@
   },
   "TaiguGouyu": {
     "Name": "太古の勾玉",
-    "Description": "マナ基盤に<BaseMana />を加える。<br /><Value1 />つ以上のマナを払ってカードを使用した場合、次のターンの開始時<Mana />を得る。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />{{Value1}}つ以上のマナを払ってカードを使用した場合、次のターンの開始時<Mana />を得る。"
   },
   "KongbaiKapai": {
     "Name": "空白のカード",
-    "Description": "マナ基盤に<BaseMana />を加える。<br />全ての色のカードがカードプールに追加される。カード報酬の選択肢が<Value1 />つ増加する。"
+    "Description": "マナ基盤に<BaseMana />を加える。<br />全ての色のカードがカードプールに追加される。カード報酬の選択肢が{{Value1}}つ増加する。"
   },
   "HuiyeBaoxiang": {
     "Name": "輝夜の財宝箱",
-    "Description": "<PlayerName />のターン開始時にランダムな種類のマナ1点を得る。<br />取得時、ランダムな<Value1 />個の展示品を得る。<br />厄災：<h>立ち退き命令</h>をデッキに追加する。"
+    "Description": "<PlayerName />のターン開始時にランダムな種類のマナ1点を得る。<br />取得時、ランダムな{{Value1}}個の展示品を得る。<br />厄災：<h>立ち退き命令</h>をデッキに追加する。"
   },
   "QipaiYouhua": {
     "Name": "人目を引く油絵",
-    "Description": "<PlayerName />のターン開始時にランダムな種類のマナ1点を加える。<br />取得時、<Value1 /><Money />を得て、ランダムなカード<Value2 />枚を<h>アップグレード</h>し、<PlayerName />の最大ライフを<Value3 />増加させる。"
+    "Description": "<PlayerName />のターン開始時にランダムな種類のマナ1点を加える。<br />取得時、{{Value1}}<Money />を得て、ランダムなカード{{Value2}}枚を<h>アップグレード</h>し、<PlayerName />の最大ライフを{{Value3}}増加させる。"
   },
   "YizangnuoWuzhi": {
     "Name": "伊弉諾物質",
@@ -180,19 +172,19 @@
   },
   "He3": {
     "Name": "ヘリウム3",
-    "Description": "<Value1 />つ以上のマナを払ってカードを使用した時<Mana />を得る。"
+    "Description": "{{Value1}}つ以上のマナを払ってカードを使用した時<Mana />を得る。"
   },
   "Baota": {
     "Name": "毘沙門天の宝塔",
-    "Description": "戦闘開始時、<h>火力</h><Counter />と<Counter />点の<Mana />を得る。<br />スキマで最大<Value1 />回まで強化することができる。"
+    "Description": "戦闘開始時、<h>火力</h>{{Counter}}と{{Counter}}点の<Mana />を得る。<br />スキマで最大{{Value1}}回まで強化することができる。"
   },
   "XijianSan": {
     "Name": "隙間妖怪の傘",
-    "Description": "<PlayerName />の3ターン目の開始時、<Value1 /><h>ブロック</h>と<Mana />を得る。"
+    "Description": "<PlayerName />の3ターン目の開始時、{{Value1}}<h>ブロック</h>と<Mana />を得る。"
   },
   "Taozi": {
     "Name": "桃",
-    "Description": "取得時、<PlayerName />の最大ライフを<Value1 />増加させる。"
+    "Description": "取得時、<PlayerName />の最大ライフを{{Value1}}増加させる。"
   },
   "PenzaiYoutan": {
     "Name": "憂曇華の盆栽",
@@ -200,11 +192,11 @@
   },
   "Yuhangfu": {
     "Name": "宇宙服",
-    "Description": "戦闘中に<PlayerName />がライフを失う時、その値を<Value1 />減少させる。"
+    "Description": "戦闘中に<PlayerName />がライフを失う時、その値を{{Value1}}減少させる。"
   },
   "GanzhuYao": {
     "Name": "紺珠の薬",
-    "Description": "<PlayerName />が死亡した時、ライフを最大まで回復して復活する。（1回しか発動しない）<br />この効果の発動時、最大ライフが<Value1 />%減少する。また、発動後の戦闘開始時に<h>火力</h><Value2 />を得る。<br />この展示品は失われない。"
+    "Description": "<PlayerName />が死亡した時、ライフを最大まで回復して復活する。（1回しか発動しない）<br />この効果の発動時、最大ライフが{{Value1}}%減少する。また、発動後の戦闘開始時に<h>火力</h>{{Value2}}を得る。<br />この展示品は失われない。"
   },
   "Xunlongchi": {
     "Name": "ダウジングロッド",
@@ -212,7 +204,7 @@
   },
   "BaochuanMoxing": {
     "Name": "宝船の模型",
-    "Description": "<PlayerName />がフロアを進むたび、<Value1 /><Money />を得る。"
+    "Description": "<PlayerName />がフロアを進むたび、{{Value1}}<Money />を得る。"
   },
   "GaodangShoubao": {
     "Name": "高級バッグ",
@@ -224,7 +216,7 @@
   },
   "SunhuaiHufu": {
     "Name": "壊されたお守り",
-    "Description": "戦闘開始時、<PlayerName />はデッキの<h>厄災</h>1枚につき<h>火力</h>と<h>霊力</h>を<Value1 />ずつ得る。"
+    "Description": "戦闘開始時、<PlayerName />はデッキの<h>厄災</h>1枚につき<h>火力</h>と<h>霊力</h>を{{Value1}}ずつ得る。"
   },
   "JimuWanju": {
     "Name": "積み木おもちゃ",
@@ -236,19 +228,19 @@
   },
   "Zijing": {
     "Name": "紫鏡",
-    "Description": "取得時、デッキのカード<Value1 />枚を複製する。"
+    "Description": "取得時、デッキのカード{{Value1}}枚を複製する。"
   },
   "HuanxiangxiangYuanqi": {
     "Name": "幻想郷縁起",
-    "Description": "<h>能力</h>カードをプレイする度、<PlayerName />のライフを<Value1 />回復する。"
+    "Description": "<h>能力</h>カードをプレイする度、<PlayerName />のライフを{{Value1}}回復する。"
   },
   "DiyuChepiao": {
     "Name": "地獄行きの切符",
-    "Description": "<PlayerName />がライフを失うたび、カードを<Value1 />枚引く。"
+    "Description": "<PlayerName />がライフを失うたび、カードを{{Value1}}枚引く。"
   },
   "ShanliangDengpao": {
     "Name": "煌めく電球",
-    "Description": "スキマで、<Value1 />枚のランダムなレアカードから最大1枚のカードを選んでデッキに加える<h>閃き</h>が選択できる。"
+    "Description": "スキマで、{{Value1}}枚のランダムなレアカードから最大1枚のカードを選んでデッキに加える<h>閃き</h>が選択できる。"
   },
   "ZhanshuDaoliqi": {
     "Name": "戦術オーブメント",
@@ -256,7 +248,7 @@
   },
   "Yashemao": {
     "Name": "ハンチング帽",
-    "Description": "ドローフェイズで追加で<Value1 />枚を引く。"
+    "Description": "ドローフェイズで追加で{{Value1}}枚を引く。"
   },
   "ShanshuoBishou": {
     "Name": "Blink Dagger",
@@ -268,23 +260,23 @@
   },
   "ZhangchibangQiu": {
     "Name": "翼の生えたボール",
-    "Description": "取得時、<PlayerName />が<Value1 /><Money />を得る。"
+    "Description": "取得時、<PlayerName />が{{Value1}}<Money />を得る。"
   },
   "YueYuyi": {
     "Name": "月の羽衣",
-    "Description": "戦闘開始時、<h>天衣無縫</h><Value1 />を得る。"
+    "Description": "戦闘開始時、<h>天衣無縫</h>{{Value1}}を得る。"
   },
   "FeixiangJian": {
     "Name": "緋想の剣",
-    "Description": "<PlayerName />のターン開始時に、敵全体に<Value1 />のダメージを与える。"
+    "Description": "<PlayerName />のターン開始時に、敵全体に{{Value1}}のダメージを与える。"
   },
   "YuekuangQiang": {
     "Name": "ルナティックガン",
-    "Description": "カードを１枚捨てるたび、<PlayerName />がランダムな敵に<Value1 />のダメージを与える。"
+    "Description": "カードを１枚捨てるたび、<PlayerName />がランダムな敵に{{Value1}}のダメージを与える。"
   },
   "YichuiPiao": {
     "Name": "伊吹瓢",
-    "Description": "<PlayerName />のターン中、手札にカードが無い場合、カードを1枚引く。<br />1ターン目開始時、<h>ちょい飲み</h><Value1 />枚を手札に加える。"
+    "Description": "<PlayerName />のターン中、手札にカードが無い場合、カードを1枚引く。<br />1ターン目開始時、<h>ちょい飲み</h>{{Value1}}枚を手札に加える。"
   },
   "Yaoshi": {
     "Name": "要石",
@@ -304,7 +296,7 @@
   },
   "Xiangrikui": {
     "Name": "向日葵",
-    "Description": "<Value1 />ターン周期で数えて、<Value2 />から<Value3 />ターン目のターン開始時に<Mana />を得る。"
+    "Description": "{{Value1}}ターン周期で数えて、{{Value2}}から{{Value3}}ターン目のターン開始時に<Mana />を得る。"
   },
   "LinghunBaoshi": {
     "Name": "宝魂石",
@@ -312,43 +304,43 @@
   },
   "ZheyangSan": {
     "Name": "日傘",
-    "Description": "<PlayerName />の2ターン目の開始時、<Value1 /><h>ブロック</h>を得る。<h>臨時火力</h><Value2 />を得る。"
+    "Description": "<PlayerName />の2ターン目の開始時、{{Value1}}<h>ブロック</h>を得る。<h>臨時火力</h>{{Value2}}を得る。"
   },
   "Pingguo": {
     "Name": "りんご",
-    "Description": "取得時、<PlayerName />の最大ライフを<Value1 />増加させる。"
+    "Description": "取得時、<PlayerName />の最大ライフを{{Value1}}増加させる。"
   },
   "PortalGun": {
     "Name": "ポータルガン",
-    "Description": "店の商品が<Value1 />%値引きされ、品切れしなくなる。"
+    "Description": "店の商品が{{Value1}}%値引きされ、品切れしなくなる。"
   },
   "BoreMianju": {
     "Name": "般若のお面",
-    "Description": "1ターンに攻撃カードを<Value1 />枚プレイする度、<h>火力</h><Value2 />を得る。"
+    "Description": "1ターンに攻撃カードを{{Value1}}枚プレイする度、<h>火力</h>{{Value2}}を得る。"
   },
   "HuliMianju": {
     "Name": "狐のお面",
-    "Description": "1ターンに攻撃カードを<Value1 />枚プレイする度、<h>霊力</h><Value2 />を得る。"
+    "Description": "1ターンに攻撃カードを{{Value1}}枚プレイする度、<h>霊力</h>{{Value2}}を得る。"
   },
   "HuonanMianju": {
     "Name": "ひょっとこ",
-    "Description": "1ターンに攻撃カードを<Value1 />枚プレイする度、<h>ブロック</h><Value2 />を得る。"
+    "Description": "1ターンに攻撃カードを{{Value1}}枚プレイする度、<h>ブロック</h>{{Value2}}を得る。"
   },
   "XiwangMianju": {
     "Name": "希望の面",
-    "Description": "1ターンに攻撃カードを<Value1 />枚プレイする度、<Power /><Value2 />を得る。"
+    "Description": "1ターンに攻撃カードを{{Value1}}枚プレイする度、<Power />{{Value2}}を得る。"
   },
   "DiyinLeigu": {
     "Name": "重低音バスドラム",
-    "Description": "1ターンの間、プレイするカードがその直前にプレイしたカードと共通の色を持つ場合、<PlayerName />は<h>臨時火力</h><Value1 />を得る。"
+    "Description": "1ターンの間、プレイするカードがその直前にプレイしたカードと共通の色を持つ場合、<PlayerName />は<h>臨時火力</h>{{Value1}}を得る。"
   },
   "LoushuiShaozi": {
     "Name": "底抜け柄杓",
-    "Description": "1ターン中にスキルカードを<Value1 />枚プレイする度、カードを<Value2 />枚引く。"
+    "Description": "1ターン中にスキルカードを{{Value1}}枚プレイする度、カードを{{Value2}}枚引く。"
   },
   "WeifengHuban": {
     "Name": "厳つがましい笏",
-    "Description": "敵を倒した時、<Value1 />から<Value2 />の<Power />を追加で得る。"
+    "Description": "敵を倒した時、{{Value1}}から{{Value2}}の<Power />を追加で得る。"
   },
   "Zixingche": {
     "Name": "自転車",
@@ -376,80 +368,80 @@
   },
   "Saiqianxiang": {
     "Name": "賽銭箱",
-    "Description": "スキマで、<Value1 /><Money />を得る<h>勧進</h>が選択できる。<br />カード報酬をスキップした際に追加で<Value2 /><Money />を得る。"
+    "Description": "スキマで、{{Value1}}<Money />を得る<h>勧進</h>が選択できる。<br />カード報酬をスキップした際に追加で{{Value2}}<Money />を得る。"
   },
   "Shanbibu": {
     "Name": "ひらり布",
-    "Description": "<PlayerName />の2ターン目の開始時、<h>グレイズ</h><Value1 />を得る。"
+    "Description": "<PlayerName />の2ターン目の開始時、<h>グレイズ</h>{{Value1}}を得る。"
   },
   "XiaorenWan": {
     "Name": "小人族のお椀",
-    "Description": "カード報酬をスキップする度、最大ライフを<Value1 />増やす。"
+    "Description": "カード報酬をスキップする度、最大ライフを{{Value1}}増やす。"
   },
   "Tnt": {
     "Name": "TNT爆弾",
-    "Description": "<PlayerName />の<Value1 />ターン目の開始時、敵全体に<Value2 />のダメージを与える。"
+    "Description": "<PlayerName />の{{Value1}}ターン目の開始時、敵全体に{{Value2}}のダメージを与える。"
   },
   "Modaoshu": {
     "Name": "魔導書",
-    "Description": "取得時、<Value1 />枚の共通レアカードから１枚まで選び、デッキに加える。"
+    "Description": "取得時、{{Value1}}枚の共通レアカードから１枚まで選び、デッキに加える。"
   },
   "Shaoyao": {
     "Name": "芍薬",
-    "Description": "<Mana />を<Value1 />点プレイする度、ライフを<Value2 />回復する。（1戦闘につき<Value3 />回まで）<br />各戦闘ごとにカウントがリセットされる。"
+    "Description": "<Mana />を{{Value1}}点プレイする度、ライフを{{Value2}}回復する。（1戦闘につき{{Value3}}回まで）<br />各戦闘ごとにカウントがリセットされる。"
   },
   "Bingkuai": {
     "Name": "ブロックアイス",
-    "Description": "<Mana />を<Value1 />点プレイする度、<h>バリア</h><Value2 />を得る。<br />各戦闘ごとにカウントがリセットされる。"
+    "Description": "<Mana />を{{Value1}}点プレイする度、<h>バリア</h>{{Value2}}を得る。<br />各戦闘ごとにカウントがリセットされる。"
   },
   "Shiyou": {
     "Name": "石油",
-    "Description": "<Mana />を<Value1 />点プレイする度、<Value2 /><Money />を得る。（1戦闘につき<Value3 />回まで）<br />各戦闘ごとにカウントがリセットされる。"
+    "Description": "<Mana />を{{Value1}}点プレイする度、{{Value2}}<Money />を得る。（1戦闘につき{{Value3}}回まで）<br />各戦闘ごとにカウントがリセットされる。"
   },
   "JingwanMudan": {
     "Name": "京丸牡丹",
-    "Description": "<Mana />を<Value1 />点プレイする度、敵全体に<Value2 />ダメージを与える。<br />各戦闘ごとにカウントがリセットされる。"
+    "Description": "<Mana />を{{Value1}}点プレイする度、敵全体に{{Value2}}ダメージを与える。<br />各戦闘ごとにカウントがリセットされる。"
   },
   "Shuye": {
     "Name": "葉っぱ",
-    "Description": "<Mana />を<Value1 />点プレイする度、<h>グレイズ</h><Value2 />を得る。<br />各戦闘ごとにカウントがリセットされる。"
+    "Description": "<Mana />を{{Value1}}点プレイする度、<h>グレイズ</h>{{Value2}}を得る。<br />各戦闘ごとにカウントがリセットされる。"
   },
   "TangSan": {
     "Name": "唐傘",
-    "Description": "戦闘開始時、<Value1 /><h>ブロック</h>を得る、手札のカード<Value2 />枚を戦闘終了時までアップグレードする。"
+    "Description": "戦闘開始時、{{Value1}}<h>ブロック</h>を得る、手札のカード{{Value2}}枚を戦闘終了時までアップグレードする。"
   },
   "Putao": {
     "Name": "ぶどう",
-    "Description": "取得時、<PlayerName />の最大ライフを<Value1 />増加させる。"
+    "Description": "取得時、<PlayerName />の最大ライフを{{Value1}}増加させる。"
   },
   "TiangouMuji": {
     "Name": "天狗の下駄",
-    "Description": "戦闘開始時、<h>火力</h><Value1 />を得る。"
+    "Description": "戦闘開始時、<h>火力</h>{{Value1}}を得る。"
   },
   "TiangouRongqiu": {
     "Name": "天狗の結袈裟",
-    "Description": "戦闘開始時、<h>霊力</h><Value1 />を得る。"
+    "Description": "戦闘開始時、<h>霊力</h>{{Value1}}を得る。"
   },
   "TiangouShanzi": {
     "Name": "天狗の羽団扇",
-    "Description": "<PlayerName />の最初のターンの開始時、<h>グレイズ</h><Value1 />を得る。"
+    "Description": "<PlayerName />の最初のターンの開始時、<h>グレイズ</h>{{Value1}}を得る。"
   },
   "TiangouXiangji": {
     "Name": "天狗のカメラ",
-    "Description": "戦闘開始時、敵全体に<h>ロックオン</h><Value1 />を与える。"
+    "Description": "戦闘開始時、敵全体に<h>ロックオン</h>{{Value1}}を与える。"
   },
   "TiangouShouji": {
     "Name": "天狗の携帯",
-    "Description": "戦闘開始時、追加でカードを<Value1 />枚引く。"
+    "Description": "戦闘開始時、追加でカードを{{Value1}}枚引く。"
   },
   "TiangouYuyi": {
     "Name": "鴉天狗の羽根",
-    "Description": "次のフロアに移動する時、<PlayerName />は<Counter />回まで道を無視することができる。",
-    "Description_1.7.0": "次のフロアに移動する時、<PlayerName />は<Counter />回まで道を無視することができる。<br /><PlayerName />の最初のターンの開始時、<h>グレイズ</h><Value1 />を得る。"
+    "Description": "次のフロアに移動する時、<PlayerName />は{{Counter}}回まで道を無視することができる。",
+    "Description_1.7.0": "次のフロアに移動する時、<PlayerName />は{{Counter}}回まで道を無視することができる。<br /><PlayerName />の最初のターンの開始時、<h>グレイズ</h>{{Value1}}を得る。"
   },
   "TiangouDunpai": {
     "Name": "白狼天狗の盾",
-    "Description": "<PlayerName />が各ターンに初めて防御カードを使用した時、<h>臨時火力</h><Value1 />を得る。"
+    "Description": "<PlayerName />が各ターンに初めて防御カードを使用した時、<h>臨時火力</h>{{Value1}}を得る。"
   },
   "ShenmiPifeng": {
     "Name": "ひみつのマント",
@@ -457,55 +449,55 @@
   },
   "ChuRenou": {
     "Name": "雛人形",
-    "Description": "次に受ける<h>厄災</h>を<InitialCounter />回まで無効にする。残り<Counter />回。"
+    "Description": "次に受ける<h>厄災</h>を{{InitialCounter}}回まで無効にする。残り{{Counter}}回。"
   },
   "Chaidao": {
     "Name": "ナタ",
-    "Description": "取得時、ランダムな<Value1 />枚の攻撃カードを<h>アップグレード</h>する。"
+    "Description": "取得時、ランダムな{{Value1}}枚の攻撃カードを<h>アップグレード</h>する。"
   },
   "Jiaobu": {
     "Name": "ガムテープ",
-    "Description": "取得時、ランダムな<Value1 />枚の防御カードを<h>アップグレード</h>する。"
+    "Description": "取得時、ランダムな{{Value1}}枚の防御カードを<h>アップグレード</h>する。"
   },
   "ChaojiMogu": {
     "Name": "スーパーキノコ",
-    "Description": "取得時、<Power /><Value1 />を得る。"
+    "Description": "取得時、<Power />{{Value1}}を得る。"
   },
   "Tuanzi": {
     "Name": "お団子",
-    "Description": "戦闘終了時、ライフを<Value1 />回復する。<Power /><Value2 />を得る。"
+    "Description": "戦闘終了時、ライフを{{Value1}}回復する。<Power />{{Value2}}を得る。"
   },
   "JingzhiChaju": {
     "Name": "精巧なティーセット",
-    "Description": "スキマで<h>一服</h>を選んだとき、追加でライフを<Value1 />回復する。"
+    "Description": "スキマで<h>一服</h>を選んだとき、追加でライフを{{Value1}}回復する。"
   },
   "DiannaoPeijian": {
     "Name": "コンピューターパーツ",
-    "Description": "スキマで<h>一服</h>を選んだとき、追加で<Power /><Value1 />を得る。"
+    "Description": "スキマで<h>一服</h>を選んだとき、追加で<Power />{{Value1}}を得る。"
   },
   "HuangyouJiqiren": {
     "Name": "バターロボット",
-    "Description": "スキマで<h>一服</h>を選んだとき、追加で<Value1 />枚のカードから1枚選び、デッキに加える。"
+    "Description": "スキマで<h>一服</h>を選んだとき、追加で{{Value1}}枚のカードから1枚選び、デッキに加える。"
   },
   "Bumengwang": {
     "Name": "ドリームキャッチャー",
-    "Description": "取得時、<Value1 />枚のカードをデッキから削除する、ライフを<Value2 />回復する、<Value3 /><Power />を得る。"
+    "Description": "取得時、{{Value1}}枚のカードをデッキから削除する、ライフを{{Value2}}回復する、{{Value3}}<Power />を得る。"
   },
   "JudaShaozi": {
     "Name": "巨大なスプーン",
-    "Description": "<h>厄災</h>を取得するたび、最大ライフを<Value1 />増加させる。"
+    "Description": "<h>厄災</h>を取得するたび、最大ライフを{{Value1}}増加させる。"
   },
   "JiangyouPing": {
     "Name": "醤油瓶",
-    "Description": "たかねの店に訪れる度、ライフを<Value1 />回復し、<Power /><Value2 />を得る。"
+    "Description": "たかねの店に訪れる度、ライフを{{Value1}}回復し、<Power />{{Value2}}を得る。"
   },
   "PingfanDao": {
     "Name": "普通の包丁",
-    "Description": "基本攻撃カードのダメージを増加させる。<br />初期マナコストが<Mana />である場合ダメージを<Value1 />増加させ、<br />そうでない場合ダメージを<Value2 />増加させる。"
+    "Description": "基本攻撃カードのダメージを増加させる。<br />初期マナコストが<Mana />である場合ダメージを{{Value1}}増加させ、<br />そうでない場合ダメージを{{Value2}}増加させる。"
   },
   "YinzhiHuaibiao": {
     "Name": "銀の懐中時計",
-    "Description": "カードを<Value1 />枚プレイする度、<Mana />を得る。<br />各戦闘ごとにカウントはリセットされる。"
+    "Description": "カードを{{Value1}}枚プレイする度、<Mana />を得る。<br />各戦闘ごとにカウントはリセットされる。"
   },
   "ShiyanQicai": {
     "Name": "実験器具",
@@ -529,52 +521,52 @@
   },
   "Huiyuanka": {
     "Name": "会員証",
-    "Description": "ショップの価格が <Value1 />%引きになる。"
+    "Description": "ショップの価格が {{Value1}}%引きになる。"
   },
   "BoliHufu": {
     "Name": "博麗アミュレット",
-    "Description": "戦闘開始時、<h>加護</h><Value1 />を得る。"
+    "Description": "戦闘開始時、<h>加護</h>{{Value1}}を得る。"
   },
   "Yushenqian": {
     "Name": "おみくじ",
-    "Description": "カード報酬の選択肢が<Value1 />つ増える。"
+    "Description": "カード報酬の選択肢が{{Value1}}つ増える。"
   },
   "Cookie": {
     "Name": "おいしいクッキー",
-    "Description": "取得時、<PlayerName />の最大ライフを<Value1 />増やし、ライフを全回復する。"
+    "Description": "取得時、<PlayerName />の最大ライフを{{Value1}}増やし、ライフを全回復する。"
   },
   "ShoubiaoMazuiqiang": {
     "Name": "腕時計型麻酔銃",
-    "Description": "戦闘開始時、敵全体に<h>脱力</h><Value1 />または<h>弱体</h><Value1 />を与える。"
+    "Description": "戦闘開始時、敵全体に<h>脱力</h>{{Value1}}または<h>弱体</h>{{Value1}}を与える。"
   },
   "ZhuQingting": {
     "Name": "竹取コプター",
-    "Description": "<Value1 />ターンごとに、ターン開始時に<h>グレイズ</h><Value2 />を得る。"
+    "Description": "{{Value1}}ターンごとに、ターン開始時に<h>グレイズ</h>{{Value2}}を得る。"
   },
   "Pijiu": {
     "Name": "ビール",
-    "Description": "1ターン目の開始時、<PlayerName />は<h>臨時火力</h><Value1 />を得て、<h>ちょい飲み</h><Value2 />枚を手札に加える。"
+    "Description": "1ターン目の開始時、<PlayerName />は<h>臨時火力</h>{{Value1}}を得て、<h>ちょい飲み</h>{{Value2}}枚を手札に加える。"
   },
   "HeiseBijiben": {
     "Name": "黒のノート",
-    "Description": "戦闘開始時、名前を持っている敵はライフを<Value1 />失う。",
-    "Description_1.7.0": "戦闘開始時、名前を持っている敵はライフを<Value1 />失い、<h>弱体</h><Value2 />を受ける。"
+    "Description": "戦闘開始時、名前を持っている敵はライフを{{Value1}}失う。",
+    "Description_1.7.0": "戦闘開始時、名前を持っている敵はライフを{{Value1}}失い、<h>弱体</h>{{Value2}}を受ける。"
   },
   "Guangjian": {
     "Name": "ライトセイバー",
-    "Description": "各戦闘で<PlayerName />が最初に攻撃でダメージを与えた敵に<h>ロックオン</h><Value1 />を与える。"
+    "Description": "各戦闘で<PlayerName />が最初に攻撃でダメージを与えた敵に<h>ロックオン</h>{{Value1}}を与える。"
   },
   "LuoboMoxing": {
     "Name": "プラモデル",
-    "Description": "エリート戦、またはボス戦の開始時に<PlayerName />は<h>火力</h><Value1 />を得る。"
+    "Description": "エリート戦、またはボス戦の開始時に<PlayerName />は<h>火力</h>{{Value1}}を得る。"
   },
   "Moping": {
     "Name": "空き瓶",
-    "Description": "戦闘終了時、ライフを<Value1 />回復し、<Power /><Value1 />を得る。（あと<Counter />回）<br />スキマに入るたび、使用回数が回復する。"
+    "Description": "戦闘終了時、ライフを{{Value1}}回復し、<Power />{{Value1}}を得る。（あと{{Counter}}回）<br />スキマに入るたび、使用回数が回復する。"
   },
   "JingboliJing": {
     "Name": "浄玻璃鏡",
-    "Description": "<h>占術</h>を行う時、追加で<Value1 />枚のカードを見る。"
+    "Description": "<h>占術</h>を行う時、追加で{{Value1}}枚のカードを見る。"
   },
   "Headphone": {
     "Name": "ヘッドフォン",
@@ -586,28 +578,24 @@
   },
   "MaorongWanju": {
     "Name": "ぬいぐるみ",
-    "Description": "<h>パートナー</h>の初期<h>支援度</h>を<Value1 />増やす。"
+    "Description": "<h>パートナー</h>の初期<h>支援度</h>を{{Value1}}増やす。"
   },
   "LouguanJian": {
     "Name": "楼観剣",
-    "Description": "<PlayerName />が攻撃ダメージを与える度、<h>ロックオン</h><Value1 />を与える。",
-    "Description_1.7.0": "<PlayerName />が攻撃ダメージを与える度、<h>ロックオン</h><Value1 />を与える。<br />この展示品は失われない。"
-  },
-  "AliceBook": {
-    "Name": "グリモワール",
-    "Description": "<h>キッカー</h>コストが<Mana />減少する。<br />この展示品は失われない。"
+    "Description": "<PlayerName />が攻撃ダメージを与える度、<h>ロックオン</h>{{Value1}}を与える。",
+    "Description_1.7.0": "<PlayerName />が攻撃ダメージを与える度、<h>ロックオン</h>{{Value1}}を与える。<br />この展示品は失われない。"
   },
   "WaijieYanjing": {
     "Name": "外の世界のハイテクメガネ",
-    "Description": "戦闘による<Money />報酬が<Value1 />%増加する。"
+    "Description": "戦闘による<Money />報酬が{{Value1}}%増加する。"
   },
   "WaijieYouxiji": {
     "Name": "外の世界のゲーム機",
-    "Description": "各戦闘終了時、<Power /><Value1 /> を得る。"
+    "Description": "各戦闘終了時、<Power />{{Value1}} を得る。"
   },
   "WaijieYanshuang": {
     "Name": "外の世界のアイクリーム",
-    "Description": "戦闘終了時、<PlayerName />の体力を<Value1 />回復する。"
+    "Description": "戦闘終了時、<PlayerName />の体力を{{Value1}}回復する。"
   },
   "JingjieGanzhiyi": {
     "Name": "境界感知器",
@@ -615,11 +603,11 @@
   },
   "Dahuoji": {
     "Name": "ライター",
-    "Description": "各戦闘で<PlayerName />が初めて攻撃ダメージを与えるとき、対象に<h>弱体</h><Value1 />を付与する。"
+    "Description": "各戦闘で<PlayerName />が初めて攻撃ダメージを与えるとき、対象に<h>弱体</h>{{Value1}}を付与する。"
   },
   "JingesiYushou": {
     "Name": "金閣寺のお守り",
-    "Description": "各戦闘において、<PlayerName />が初めてデバフを得るたびに、<Value1 /><h>バリア</h>を得る。"
+    "Description": "各戦闘において、<PlayerName />が初めてデバフを得るたびに、{{Value1}}<h>バリア</h>を得る。"
   },
   "JingQiXi": {
     "Name": "鯨の息吹",
@@ -631,11 +619,11 @@
   },
   "IdolTshirt": {
     "Name": "変なオタクTシャツ",
-    "Description": "戦闘開始時、<PlayerName />は最大ライフ<Counter />を得て、ロックオン<Counter />を受ける。"
+    "Description": "戦闘開始時、<PlayerName />は最大ライフ{{Counter}}を得て、ロックオン{{Counter}}を受ける。"
   },
   "Qingshu": {
     "Name": "ラブレター",
-    "Description": "取得時、<PlayerName />の最大ライフを<Value1 />増加させる。"
+    "Description": "取得時、<PlayerName />の最大ライフを{{Value1}}増加させる。"
   },
   "Dianshiji": {
     "Name": "テレビ",
@@ -651,15 +639,15 @@
   },
   "JuanzengZhengming": {
     "Name": "寄付の証明",
-    "Description": "スペルカードの最大チャージ回数が<Value1 />増加し、1ターンに複数回使用できる。<br /><Power /><Value2 />を得る。<br />この展示品は失われない。"
+    "Description": "スペルカードの最大チャージ回数が{{Value1}}増加し、1ターンに複数回使用できる。<br /><Power />{{Value2}}を得る。<br />この展示品は失われない。"
   },
   "PulpFiction": {
     "Name": "三文小説",
-    "Description": "各戦闘の<Value2 />ターン目まで、ターン開始時に山札の底から<Value1 />枚のカードを手札に加える。"
+    "Description": "各戦闘の{{Value2}}ターン目まで、ターン開始時に山札の底から{{Value1}}枚のカードを手札に加える。"
   },
   "FixBook": {
     "Name": "万能修理マニュアル",
-    "Description": "<h>道具</h>カードを使用する度、<Mana />を得る。<br />取得時、<Value1 />枚のランダムな道具カードから1枚まで選び、デッキに加える。"
+    "Description": "<h>道具</h>カードを使用する度、<Mana />を得る。<br />取得時、{{Value1}}枚のランダムな道具カードから1枚まで選び、デッキに加える。"
   },
   "TimeBook": {
     "Name": "時間略史",
@@ -680,32 +668,5 @@
   "KongZhanpinhe": {
     "Name": "空の展示箱",
     "Description": "これ以上展示品を入手できない。"
-  },
-  "SingleJiandao": {
-    "Name": "半分の巨大な鋏"
-  },
-  "Shendeng": {
-    "Name": "注ぎ口の長いティーポット"
-  },
-  "HolyGrail": {
-    "Name": "装飾が施された金の杯"
-  },
-  "SihunYu": {
-    "Name": "邪気を放つペンダント"
-  },
-  "MadokaBow": {
-    "Name": "光輝く長弓"
-  },
-  "QiannianShenqi": {
-    "Name": "ピラミッド型のパズル"
-  },
-  "InfinityGems": {
-    "Name": "宝石が埋め込まれたガントレット"
-  },
-  "SakuraWand": {
-    "Name": "翼のついた鍵"
-  },
-  "DragonBall": {
-    "Name": "星が描かれたボール"
   }
 }

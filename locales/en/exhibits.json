@@ -470,7 +470,7 @@
   },
   "ChuRenou": {
     "Name": "Hina Doll",
-    "Description": "Negate the next <InitialCounter /> <h>Misfortunes</h> added to the library.<br />{{Counter}} time$t(plurals.-s, { 'count': {{Counter}} }) left."
+    "Description": "Negate the next {{InitialCounter}} <h>Misfortunes</h> added to the library.<br />{{Counter}} time$t(plurals.-s, { 'count': {{Counter}} }) left."
   },
   "Chaidao": {
     "Name": "Chopper",
@@ -583,7 +583,7 @@
   },
   "Moping": {
     "Name": "Bottle",
-    "Description": "At the end of your next <Counter /> combats, gain {{Value1}} life and {{Value1}} <Power />.<br /><h>Recharges when you visit a Gap</h>."
+    "Description": "At the end of your next {{Counter}} combats, gain {{Value1}} life and {{Value1}} <Power />.<br /><h>Recharges when you visit a Gap</h>."
   },
   "JingboliJing": {
     "Name": "Cleansed Crystal Mirror",
