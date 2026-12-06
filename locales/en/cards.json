@@ -2696,11 +2696,11 @@
   },
   "Payment": {
     "Name": "Funds Transfer",
-    "Description": "Pay {{MoneyCost}} <Money />.<br />The <color=#b7646b>Rabbit Trickster</color> immediately leaves."
+    "Description": "Pay {{MoneyCost}} <Money />.<br />The <heFraudRabbit>Rabbit Trickster</heFraudRabbit> immediately leaves."
   },
   "LoveLetter": {
     "Name": "Loveletter",
-    "Description": "Give this to <color=#eab8bf>Lovesick Girl</color>. She'll be happy."
+    "Description": "Give this to <heLoveGirl>Lovesick Girl</heLoveGirl>. She'll be happy."
   },
   "Lunatic": {
     "Name": "Lunacy",
@@ -2712,7 +2712,7 @@
   },
   "Bribery": {
     "Name": "Bribery",
-    "Description": "Pay {{MoneyCost}} <Money />.<br /><color=#4f6e97>Megumu</color> will go easier on you this combat."
+    "Description": "Pay {{MoneyCost}} <Money />.<br /><heLong>Megumu</heLong> will go easier on you this combat."
   },
   "Nightmare": {
     "Name": "Nightmare",
