@@ -6,109 +6,101 @@
   },
   "FoyushiBo": {
     "Name": "佛御石之钵",
-    "Description": "每打出一张防御牌，获得 <Value1 /> 点随机法力。",
+    "Description": "每打出一张防御牌，获得 {{Value1}} 点随机法力。",
     "Description_1.6.0": "提供基础法力<BaseMana />。<br />防御牌会打出两次。"
   },
   "HuoshuPiyi": {
     "Name": "火鼠的皮衣",
-    "Description": "战斗开始时，获得 <Value1 /> 点<h>护盾</h>和 <Value2 /> 点<h>火力</h>。",
-    "Description_1.6.0": "提供基础法力<BaseMana />。<br />每打出一张防御牌，获得 <Value1 /> 点随机法力。"
+    "Description": "战斗开始时，获得 {{Value1}} 点<h>护盾</h>和 {{Value2}} 点<h>火力</h>。",
+    "Description_1.6.0": "提供基础法力<BaseMana />。<br />每打出一张防御牌，获得 {{Value1}} 点随机法力。"
   },
   "YanZianbei": {
     "Name": "燕的子安贝",
-    "Description": "<PlayerName />的回合开始时，恢复 <Value1 /> 点生命。",
-    "Description_1.6.0": "提供基础法力<BaseMana />。<br />每打出一张防御牌，获得 <Value1 /> 点随机法力。"
+    "Description": "<PlayerName />的回合开始时，恢复 {{Value1}} 点生命。",
+    "Description_1.6.0": "提供基础法力<BaseMana />。<br />每打出一张防御牌，获得 {{Value1}} 点随机法力。"
   },
   "PenglaiYuzhi": {
     "Name": "蓬莱玉枝",
     "Description": "<PlayerName />获得的所有法力都转化为<h>彩色</h>。<br />多余的法力会保留到下一回合。",
-    "Description_1.6.0": "提供基础法力<BaseMana />。<br />每打出一张防御牌，获得 <Value1 /> 点随机法力。"
+    "Description_1.6.0": "提供基础法力<BaseMana />。<br />每打出一张防御牌，获得 {{Value1}} 点随机法力。"
   },
   "ReimuR": {
     "Name": "渴望鲜血的阴阳玉",
-    "Description": "提供基础法力<BaseMana />，<h>灵梦</h>的专属卡牌会加入牌池。<br />每当一名敌人被击败，<PlayerName />获得 <Value1 /> 点<h>火力</h>，恢复 <Value2 /> 点生命。"
+    "Description": "提供基础法力<BaseMana />，<h>灵梦</h>的专属卡牌会加入牌池。<br />每当一名敌人被击败，<PlayerName />获得 {{Value1}} 点<h>火力</h>，恢复 {{Value2}} 点生命。"
   },
   "ReimuW": {
     "Name": "博丽御币",
-    "Description": "提供基础法力<BaseMana />，<h>灵梦</h>的专属卡牌会加入牌池。<br />回合结束有剩余法力时，获得 <Value1 /> 点<h>护盾</h>。<br />战斗开始时，获得 <Value2 /> 点<h>护盾</h>。"
+    "Description": "提供基础法力<BaseMana />，<h>灵梦</h>的专属卡牌会加入牌池。<br />回合结束有剩余法力时，获得 {{Value1}} 点<h>护盾</h>。<br />战斗开始时，获得 {{Value2}} 点<h>护盾</h>。"
   },
   "MarisaB": {
     "Name": "黑暗魔导书",
-    "Description": "提供基础法力<BaseMana />，<h>魔理沙</h>的专属卡牌会加入牌池。<br /><PlayerName />的第一回合开始时，将 <Value1 /> 张<h>灵异</h>加入手中。"
+    "Description": "提供基础法力<BaseMana />，<h>魔理沙</h>的专属卡牌会加入牌池。<br /><PlayerName />的第一回合开始时，将 {{Value1}} 张<h>灵异</h>加入手中。"
   },
   "MarisaR": {
     "Name": "迷你八卦炉",
-    "Description": "提供基础法力<BaseMana />，<h>魔理沙</h>的专属卡牌会加入牌池。<br />支付<Mana />打出一张攻击牌后，<PlayerName />获得 <Value1 /> 层<h>充能</h>。"
+    "Description": "提供基础法力<BaseMana />，<h>魔理沙</h>的专属卡牌会加入牌池。<br />支付<Mana />打出一张攻击牌后，<PlayerName />获得 {{Value1}} 层<h>充能</h>。"
   },
   "SakuyaW": {
     "Name": "备用的飞刀",
-    "Description": "提供基础法力<BaseMana />，<h>咲夜</h>的专属卡牌会加入牌池。<br />战斗开始和洗牌时，将 <Value1 /> 张<h>飞刀</h>洗入抽牌堆。"
+    "Description": "提供基础法力<BaseMana />，<h>咲夜</h>的专属卡牌会加入牌池。<br />战斗开始和洗牌时，将 {{Value1}} 张<h>飞刀</h>洗入抽牌堆。"
   },
   "SakuyaU": {
     "Name": "魔术扑克",
-    "Description": "提供基础法力<BaseMana />，<h>咲夜</h>的专属卡牌会加入牌池。<br />每场战斗的前 <Value2 /> 回合，抽牌阶段多抽 <Value1 /> 张牌。",
-    "Description_1.7.0": "提供基础法力<BaseMana />，<h>咲夜</h>的专属卡牌会加入牌池。<br /><PlayerName />的前 <Value2 /> 个回合和额外回合，抽牌阶段多抽 <Value1 /> 张牌。"
+    "Description": "提供基础法力<BaseMana />，<h>咲夜</h>的专属卡牌会加入牌池。<br />每场战斗的前 {{Value2}} 回合，抽牌阶段多抽 {{Value1}} 张牌。",
+    "Description_1.7.0": "提供基础法力<BaseMana />，<h>咲夜</h>的专属卡牌会加入牌池。<br /><PlayerName />的前 {{Value2}} 个回合和额外回合，抽牌阶段多抽 {{Value1}} 张牌。"
   },
   "CirnoU": {
     "Name": "冰晶翅膀",
-    "Description": "提供基础法力<BaseMana />，<h>琪露诺</h>的专属卡牌会加入牌池。<br /><PlayerName />的第一回合开始时，将 <Value1 /> 张<h>冰之翼</h>加入手中。"
+    "Description": "提供基础法力<BaseMana />，<h>琪露诺</h>的专属卡牌会加入牌池。<br /><PlayerName />的第一回合开始时，将 {{Value1}} 张<h>冰之翼</h>加入手中。"
   },
   "CirnoG": {
     "Name": "茂盛的绿枝",
-    "Description": "提供基础法力<BaseMana />，<h>琪露诺</h>的专属卡牌会加入牌池。<br />主动打出而召唤一名<h>同伴</h>时，将 <Value1 /> 张<h>盛夏之花</h>加入手中。"
+    "Description": "提供基础法力<BaseMana />，<h>琪露诺</h>的专属卡牌会加入牌池。<br />主动打出而召唤一名<h>同伴</h>时，将 {{Value1}} 张<h>盛夏之花</h>加入手中。"
   },
   "KoishiG": {
     "Name": "旧地狱蔷薇",
-    "Description": "提供基础法力<BaseMana />，<h>恋</h>的专属卡牌会加入牌池。<br /><PlayerName />的第一回合开始时，将 <Value1 /> 张<h>生机</h>加入手中。",
-    "Description_1.6.1": "提供基础法力<BaseMana />，<h>恋</h>的专属卡牌会加入牌池。<br />每场战斗的前 <Value1 /> 回合，获得<Mana />。"
+    "Description": "提供基础法力<BaseMana />，<h>恋</h>的专属卡牌会加入牌池。<br /><PlayerName />的第一回合开始时，将 {{Value1}} 张<h>生机</h>加入手中。",
+    "Description_1.6.1": "提供基础法力<BaseMana />，<h>恋</h>的专属卡牌会加入牌池。<br />每场战斗的前 {{Value1}} 回合，获得<Mana />。"
   },
   "KoishiB": {
     "Name": "定制太阳镜",
-    "Description": "提供基础法力<BaseMana />，<h>恋</h>的专属卡牌会加入牌池。<br />对战精英和首领敌人时，<PlayerName />在战斗开始时获得 <Value1 /> 点<h>护盾</h>。<br />不会受到<h>折射日光</h>的伤害。"
-  },
-  "AliceU": {
-    "Name": "上海人偶",
-    "Description": "提供基础法力<BaseMana />，<h>爱丽丝</h>的专属卡牌会加入牌池。<br />战斗开始时，<h>部署</h>一个<he>上海人偶</he>。"
-  },
-  "AliceB": {
-    "Name": "蓬莱人偶",
-    "Description": "提供基础法力<BaseMana />，<h>爱丽丝</h>的专属卡牌会加入牌池。<br />战斗开始时，<h>部署</h>一个<he>蓬莱人偶</he>。"
+    "Description": "提供基础法力<BaseMana />，<h>恋</h>的专属卡牌会加入牌池。<br />对战精英和首领敌人时，<PlayerName />在战斗开始时获得 {{Value1}} 点<h>护盾</h>。<br />不会受到<h>折射日光</h>的伤害。"
   },
   "PiaoliangPanzi": {
     "Name": "漂亮的盘子",
-    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的第一回合开始时，随机<h>升级</h> <Value1 /> 张手牌。"
+    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的第一回合开始时，随机<h>升级</h> {{Value1}} 张手牌。"
   },
   "DatiangouMaifan": {
     "Name": "大天狗的麦饭",
-    "Description": "提供基础法力<BaseMana />。<br />战斗结束时，<PlayerName />获得 <Value1 /> 点<Power />。"
+    "Description": "提供基础法力<BaseMana />。<br />战斗结束时，<PlayerName />获得 {{Value1}} 点<Power />。"
   },
   "ClassicWunvfu": {
     "Name": "旧式巫女服",
-    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的回合开始时，每有一张已<h>升级</h>的手牌，获得 <Value1 /> 点<h>格挡</h>。"
+    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的回合开始时，每有一张已<h>升级</h>的手牌，获得 {{Value1}} 点<h>格挡</h>。"
   },
   "Bingzhilin": {
     "Name": "冰之鳞",
-    "Description": "提供基础法力<BaseMana />。<br />打出一张能力牌后， <Value1 /> 张随机的手牌费用<h>暂时降低</h><Mana />。"
+    "Description": "提供基础法力<BaseMana />。<br />打出一张能力牌后， {{Value1}} 张随机的手牌费用<h>暂时降低</h><Mana />。"
   },
   "ShijieSuipian": {
     "Name": "世界的碎片",
-    "Description": "提供基础法力<BaseMana />。<br />获取时，选择牌库中的至多 <Value1 /> 张牌，随机变化为一张稀有牌和一张罕见牌。"
+    "Description": "提供基础法力<BaseMana />。<br />获取时，选择牌库中的至多 {{Value1}} 张牌，随机变化为一张稀有牌和一张罕见牌。"
   },
   "TianwenWangyuanjing": {
     "Name": "天文望远镜",
-    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的第一回合开始时，将 <Value1 /> 张<h>占星</h>加入手中。"
+    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的第一回合开始时，将 {{Value1}} 张<h>占星</h>加入手中。"
   },
   "QinaKapian": {
     "Name": "齐纳卡片",
-    "Description": "提供基础法力<BaseMana />。<br />使用符卡后，<PlayerName />失去 <Value1 /> 点生命，抽 <Value2 /> 张牌。"
+    "Description": "提供基础法力<BaseMana />。<br />使用符卡后，<PlayerName />失去 {{Value1}} 点生命，抽 {{Value2}} 张牌。"
   },
   "PingzhuangLinghun": {
     "Name": "瓶装灵魂",
-    "Description": "提供基础法力<BaseMana />。<br />敌人被击败时不再掉落<Power />，每一点<Power />改为 <Value1 /> 点<Money />。"
+    "Description": "提供基础法力<BaseMana />。<br />敌人被击败时不再掉落<Power />，每一点<Power />改为 {{Value1}} 点<Money />。"
   },
   "Laiwating": {
     "Name": "莱瓦汀",
-    "Description": "提供基础法力<BaseMana />。<br />敌人受到的<h>易伤</h>，效果提高 <Value1 /> 个百分点。<br /><PlayerName />受到的<h>易伤</h>，效果提高 <Value2 /> 个百分点。"
+    "Description": "提供基础法力<BaseMana />。<br />敌人受到的<h>易伤</h>，效果提高 {{Value1}} 个百分点。<br /><PlayerName />受到的<h>易伤</h>，效果提高 {{Value2}} 个百分点。"
   },
   "Ganggenier": {
     "Name": "冈格尼尔",
@@ -120,19 +112,19 @@
   },
   "AizheHongshi": {
     "Name": "艾哲红石",
-    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的第一回合开始时，获得 <Value1 /> 点<h>火力</h>，将 <Value2 /> 张<h>折射日光</h>洗入弃牌堆。"
+    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的第一回合开始时，获得 {{Value1}} 点<h>火力</h>，将 {{Value2}} 张<h>折射日光</h>洗入弃牌堆。"
   },
   "HouhuMen": {
     "Name": "后户之门",
-    "Description": "提供基础法力<BaseMana />。<br />获取时，选择牌库中的 <Value1 /> 张牌移除。"
+    "Description": "提供基础法力<BaseMana />。<br />获取时，选择牌库中的 {{Value1}} 张牌移除。"
   },
   "HuashanBaiyaosheng": {
     "Name": "华扇的百药枡",
-    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的第一回合开始时，获得<Mana />；<br />第二回合开始时，恢复 <Value1 /> 点生命；<br />第三回合开始时，获得 <Value2 /> 点<h>暂得火力</h>。"
+    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的第一回合开始时，获得<Mana />；<br />第二回合开始时，恢复 {{Value1}} 点生命；<br />第三回合开始时，获得 {{Value2}} 点<h>暂得火力</h>。"
   },
   "FengshouGuolan": {
     "Name": "丰收果篮",
-    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的最大生命值提高 <Value1 /> 点。<br />每当一张卡牌进入牌库，<PlayerName />的最大生命值提高 <Value2 /> 点。"
+    "Description": "提供基础法力<BaseMana />。<br /><PlayerName />的最大生命值提高 {{Value1}} 点。<br />每当一张卡牌进入牌库，<PlayerName />的最大生命值提高 {{Value2}} 点。"
   },
   "Wanbaochui": {
     "Name": "万宝槌",
@@ -140,7 +132,7 @@
   },
   "Gongjuxiang": {
     "Name": "工具箱",
-    "Description": "提供基础法力<BaseMana />。<br />每进行 <Value1 /> 场战斗，获得一张道具牌。"
+    "Description": "提供基础法力<BaseMana />。<br />每进行 {{Value1}} 场战斗，获得一张道具牌。"
   },
   "YueGujiu": {
     "Name": "月之古酒",
@@ -156,19 +148,19 @@
   },
   "TaiguGouyu": {
     "Name": "太古的勾玉",
-    "Description": "提供基础法力<BaseMana />。<br />打出一张卡牌后，如果实际支付的法力总数不少于 <Value1 /> ，下回合开始时获得<Mana />。"
+    "Description": "提供基础法力<BaseMana />。<br />打出一张卡牌后，如果实际支付的法力总数不少于 {{Value1}} ，下回合开始时获得<Mana />。"
   },
   "KongbaiKapai": {
     "Name": "空白卡牌",
-    "Description": "提供基础法力<BaseMana />。<br />奖励和售卖的卡牌从所有颜色中随机。卡牌奖励选择数量加 <Value1 /> 。"
+    "Description": "提供基础法力<BaseMana />。<br />奖励和售卖的卡牌从所有颜色中随机。卡牌奖励选择数量加 {{Value1}} 。"
   },
   "HuiyeBaoxiang": {
     "Name": "辉夜的宝箱",
-    "Description": "<PlayerName />的回合开始时，获得一点随机法力。<br />随机获得 <Value1 /> 个展品。<br />厄运：<h>逐客令</h>。"
+    "Description": "<PlayerName />的回合开始时，获得一点随机法力。<br />随机获得 {{Value1}} 个展品。<br />厄运：<h>逐客令</h>。"
   },
   "QipaiYouhua": {
     "Name": "气派的油画",
-    "Description": "<PlayerName />的回合开始时，获得一点随机法力。<br />获得 <Value1 /> 点<Money />，随机<h>升级</h> <Value2 /> 张牌，<PlayerName />的最大生命值提高 <Value3 /> 点。"
+    "Description": "<PlayerName />的回合开始时，获得一点随机法力。<br />获得 {{Value1}} 点<Money />，随机<h>升级</h> {{Value2}} 张牌，<PlayerName />的最大生命值提高 {{Value3}} 点。"
   },
   "YizangnuoWuzhi": {
     "Name": "伊奘诺物质",
@@ -180,19 +172,19 @@
   },
   "He3": {
     "Name": "氦-3",
-    "Description": "打出一张卡牌后，如果实际支付的法力总数不少于 <Value1 /> ，获得<Mana />。"
+    "Description": "打出一张卡牌后，如果实际支付的法力总数不少于 {{Value1}} ，获得<Mana />。"
   },
   "Baota": {
     "Name": "毘沙门天的宝塔",
-    "Description": "战斗开始时，获得 <Counter /> 点<Mana />，获得 <Counter /> 点<h>火力</h>。<br />可以在隙间小屋升级，最多 <Value1 /> 次。"
+    "Description": "战斗开始时，获得 {{Counter}} 点<Mana />，获得 {{Counter}} 点<h>火力</h>。<br />可以在隙间小屋升级，最多 {{Value1}} 次。"
   },
   "XijianSan": {
     "Name": "隙间的大洋伞",
-    "Description": "<PlayerName />的第三回合开始时，获得 <Value1 /> 点<h>格挡</h>，获得<Mana />。"
+    "Description": "<PlayerName />的第三回合开始时，获得 {{Value1}} 点<h>格挡</h>，获得<Mana />。"
   },
   "Taozi": {
     "Name": "桃子",
-    "Description": "获取时，<PlayerName />的最大生命值提高 <Value1 /> 点。"
+    "Description": "获取时，<PlayerName />的最大生命值提高 {{Value1}} 点。"
   },
   "PenzaiYoutan": {
     "Name": "盆栽优昙",
@@ -200,11 +192,11 @@
   },
   "Yuhangfu": {
     "Name": "宇航服",
-    "Description": "在战斗中，<PlayerName />因为任何原因减少生命时，减少量降低 <Value1 /> 点。"
+    "Description": "在战斗中，<PlayerName />因为任何原因减少生命时，减少量降低 {{Value1}} 点。"
   },
   "GanzhuYao": {
     "Name": "绀珠之药",
-    "Description": "<PlayerName />被杀死时，免除死亡并恢复满生命值，只能生效一次。<br />生效后，最大生命值减少为 <Value1 />% ；战斗开始时，<PlayerName />获得 <Value2 /> 点<h>火力</h>。<br />不会丢失。"
+    "Description": "<PlayerName />被杀死时，免除死亡并恢复满生命值，只能生效一次。<br />生效后，最大生命值减少为 {{Value1}}% ；战斗开始时，<PlayerName />获得 {{Value2}} 点<h>火力</h>。<br />不会丢失。"
   },
   "Xunlongchi": {
     "Name": "寻龙尺",
@@ -212,7 +204,7 @@
   },
   "BaochuanMoxing": {
     "Name": "宝船模型",
-    "Description": "<PlayerName />每前进一关就可以收集 <Value1 /> 点<Money />。"
+    "Description": "<PlayerName />每前进一关就可以收集 {{Value1}} 点<Money />。"
   },
   "GaodangShoubao": {
     "Name": "高档手包",
@@ -224,7 +216,7 @@
   },
   "SunhuaiHufu": {
     "Name": "损坏的护符",
-    "Description": "牌库中每有一张<h>厄运</h>，<PlayerName />在战斗开始时获得 <Value1 /> 点<h>火力</h>和<h>灵力</h>。"
+    "Description": "牌库中每有一张<h>厄运</h>，<PlayerName />在战斗开始时获得 {{Value1}} 点<h>火力</h>和<h>灵力</h>。"
   },
   "JimuWanju": {
     "Name": "积木玩具",
@@ -236,19 +228,19 @@
   },
   "Zijing": {
     "Name": "紫镜",
-    "Description": "获取时，选择 <Value1 /> 张牌库里的牌，获得其复制。"
+    "Description": "获取时，选择 {{Value1}} 张牌库里的牌，获得其复制。"
   },
   "HuanxiangxiangYuanqi": {
     "Name": "幻想乡缘起",
-    "Description": "<PlayerName />每打出一张能力牌，恢复 <Value1 /> 点生命。"
+    "Description": "<PlayerName />每打出一张能力牌，恢复 {{Value1}} 点生命。"
   },
   "DiyuChepiao": {
     "Name": "地狱的车票",
-    "Description": "<PlayerName />每次失去生命时，抽 <Value1 /> 张牌。"
+    "Description": "<PlayerName />每次失去生命时，抽 {{Value1}} 张牌。"
   },
   "ShanliangDengpao": {
     "Name": "闪亮的灯泡",
-    "Description": "可以在隙间小屋<h>发想</h>，从 <Value1 /> 张随机的稀有牌中选择至多一张加入牌库。"
+    "Description": "可以在隙间小屋<h>发想</h>，从 {{Value1}} 张随机的稀有牌中选择至多一张加入牌库。"
   },
   "ZhanshuDaoliqi": {
     "Name": "战术导力器",
@@ -256,7 +248,7 @@
   },
   "Yashemao": {
     "Name": "鸭舌帽",
-    "Description": "抽牌阶段多抽 <Value1 /> 张牌。"
+    "Description": "抽牌阶段多抽 {{Value1}} 张牌。"
   },
   "ShanshuoBishou": {
     "Name": "闪烁匕首",
@@ -268,23 +260,23 @@
   },
   "ZhangchibangQiu": {
     "Name": "长翅膀的球",
-    "Description": "获取时，<PlayerName />获得 <Value1 /> 点<Money />。"
+    "Description": "获取时，<PlayerName />获得 {{Value1}} 点<Money />。"
   },
   "YueYuyi": {
     "Name": "月之羽衣",
-    "Description": "<PlayerName />的第一回合开始时，获得 <Value1 /> 回合<h>天衣无缝</h>。"
+    "Description": "<PlayerName />的第一回合开始时，获得 {{Value1}} 回合<h>天衣无缝</h>。"
   },
   "FeixiangJian": {
     "Name": "绯想剑",
-    "Description": "<PlayerName />的回合开始时，对所有敌人造成 <Value1 /> 点伤害。"
+    "Description": "<PlayerName />的回合开始时，对所有敌人造成 {{Value1}} 点伤害。"
   },
   "YuekuangQiang": {
     "Name": "月狂枪",
-    "Description": "每丢弃一张牌，<PlayerName />对一个随机敌人造成 <Value1 /> 点伤害。"
+    "Description": "每丢弃一张牌，<PlayerName />对一个随机敌人造成 {{Value1}} 点伤害。"
   },
   "YichuiPiao": {
     "Name": "伊吹瓢",
-    "Description": "在<PlayerName />的回合内，如果手牌为空，抽一张牌。<br /><PlayerName />的第一回合开始时，将 <Value1 /> 张<h>小酌怡情</h>加入手中。"
+    "Description": "在<PlayerName />的回合内，如果手牌为空，抽一张牌。<br /><PlayerName />的第一回合开始时，将 {{Value1}} 张<h>小酌怡情</h>加入手中。"
   },
   "Yaoshi": {
     "Name": "要石",
@@ -304,7 +296,7 @@
   },
   "Xiangrikui": {
     "Name": "向日葵",
-    "Description": "每 <Value1 /> 个回合，第 <Value2 /> 至 <Value3 /> 回合开始时，获得<Mana />。"
+    "Description": "每 {{Value1}} 个回合，第 {{Value2}} 至 {{Value3}} 回合开始时，获得<Mana />。"
   },
   "LinghunBaoshi": {
     "Name": "灵魂宝石",
@@ -312,43 +304,43 @@
   },
   "ZheyangSan": {
     "Name": "遮阳伞",
-    "Description": "<PlayerName />的第二回合开始时，获得 <Value1 /> 点<h>格挡</h>，获得 <Value2 /> 点<h>暂得火力</h>。"
+    "Description": "<PlayerName />的第二回合开始时，获得 {{Value1}} 点<h>格挡</h>，获得 {{Value2}} 点<h>暂得火力</h>。"
   },
   "Pingguo": {
     "Name": "苹果",
-    "Description": "获取时，<PlayerName />的最大生命值提高 <Value1 /> 点。"
+    "Description": "获取时，<PlayerName />的最大生命值提高 {{Value1}} 点。"
   },
   "PortalGun": {
     "Name": "传送枪",
-    "Description": "商店会自动补货。所有商品打折 <Value1 />% 。"
+    "Description": "商店会自动补货。所有商品打折 {{Value1}}% 。"
   },
   "BoreMianju": {
     "Name": "般若面具",
-    "Description": "每当<PlayerName />在一回合内打出 <Value1 /> 张攻击牌，就获得 <Value2 /> 点<h>火力</h>。"
+    "Description": "每当<PlayerName />在一回合内打出 {{Value1}} 张攻击牌，就获得 {{Value2}} 点<h>火力</h>。"
   },
   "HuliMianju": {
     "Name": "狐狸面具",
-    "Description": "每当<PlayerName />在一回合内打出 <Value1 /> 张攻击牌，就获得 <Value2 /> 点<h>灵力</h>。"
+    "Description": "每当<PlayerName />在一回合内打出 {{Value1}} 张攻击牌，就获得 {{Value2}} 点<h>灵力</h>。"
   },
   "HuonanMianju": {
     "Name": "火男面具",
-    "Description": "每当<PlayerName />在一回合内打出 <Value1 /> 张攻击牌，就获得 <Value2 /> 点<h>格挡</h>。"
+    "Description": "每当<PlayerName />在一回合内打出 {{Value1}} 张攻击牌，就获得 {{Value2}} 点<h>格挡</h>。"
   },
   "XiwangMianju": {
     "Name": "希望面具",
-    "Description": "每当<PlayerName />在一回合内打出 <Value1 /> 张攻击牌，就获得 <Value2 /> 点<Power />。"
+    "Description": "每当<PlayerName />在一回合内打出 {{Value1}} 张攻击牌，就获得 {{Value2}} 点<Power />。"
   },
   "DiyinLeigu": {
     "Name": "低音的雷鼓",
-    "Description": "在一回合内，打出的卡牌与上一张颜色有交集时，<PlayerName />获得 <Value1 /> 点<h>暂得火力</h>。"
+    "Description": "在一回合内，打出的卡牌与上一张颜色有交集时，<PlayerName />获得 {{Value1}} 点<h>暂得火力</h>。"
   },
   "LoushuiShaozi": {
     "Name": "漏水的勺子",
-    "Description": "每当<PlayerName />在一回合内打出 <Value1 /> 张技能牌，就抽 <Value2 /> 张牌。"
+    "Description": "每当<PlayerName />在一回合内打出 {{Value1}} 张技能牌，就抽 {{Value2}} 张牌。"
   },
   "WeifengHuban": {
     "Name": "威风的笏板",
-    "Description": "敌人被击败时，额外掉落 <Value1 /> 到 <Value2 /> 点<Power />。"
+    "Description": "敌人被击败时，额外掉落 {{Value1}} 到 {{Value2}} 点<Power />。"
   },
   "Zixingche": {
     "Name": "自行车",
@@ -376,136 +368,136 @@
   },
   "Saiqianxiang": {
     "Name": "赛钱箱",
-    "Description": "可以在隙间小屋<h>募捐</h>，获得 <Value1 /> 点<Money />。<br />放弃卡牌奖励提高 <Value2 /> 点<Money />。"
+    "Description": "可以在隙间小屋<h>募捐</h>，获得 {{Value1}} 点<Money />。<br />放弃卡牌奖励提高 {{Value2}} 点<Money />。"
   },
   "Shanbibu": {
     "Name": "闪避布",
-    "Description": "<PlayerName />的第二回合开始时，获得 <Value1 /> 层<h>闪避</h>。"
+    "Description": "<PlayerName />的第二回合开始时，获得 {{Value1}} 层<h>闪避</h>。"
   },
   "XiaorenWan": {
     "Name": "小人族的碗",
-    "Description": "放弃卡牌额外奖励 <Value1 /> 点最大生命值。"
+    "Description": "放弃卡牌额外奖励 {{Value1}} 点最大生命值。"
   },
   "Tnt": {
     "Name": "TNT炸药",
-    "Description": "<PlayerName />的第 <Value1 /> 个回合开始时爆炸，对所有敌人造成 <Value2 /> 点伤害。"
+    "Description": "<PlayerName />的第 {{Value1}} 个回合开始时爆炸，对所有敌人造成 {{Value2}} 点伤害。"
   },
   "Modaoshu": {
     "Name": "魔导书",
-    "Description": "获取时，从 <Value1 /> 张中立稀有卡牌中，选择至多一张加入牌库。"
+    "Description": "获取时，从 {{Value1}} 张中立稀有卡牌中，选择至多一张加入牌库。"
   },
   "Shaoyao": {
     "Name": "芍药",
-    "Description": "每使用 <Value1 /> 点<Mana />，恢复 <Value2 /> 点生命。每场战斗最多触发 <Value3 /> 次，战斗结束时重置计数。"
+    "Description": "每使用 {{Value1}} 点<Mana />，恢复 {{Value2}} 点生命。每场战斗最多触发 {{Value3}} 次，战斗结束时重置计数。"
   },
   "Bingkuai": {
     "Name": "冰块",
-    "Description": "每使用 <Value1 /> 点<Mana />，获得 <Value2 /> 点护盾。战斗结束时重置计数。"
+    "Description": "每使用 {{Value1}} 点<Mana />，获得 {{Value2}} 点护盾。战斗结束时重置计数。"
   },
   "Shiyou": {
     "Name": "石油",
-    "Description": "每使用 <Value1 /> 点<Mana />，获得 <Value2 /> 点<Money />。每场战斗最多触发 <Value3 /> 次，战斗结束时重置计数。"
+    "Description": "每使用 {{Value1}} 点<Mana />，获得 {{Value2}} 点<Money />。每场战斗最多触发 {{Value3}} 次，战斗结束时重置计数。"
   },
   "JingwanMudan": {
     "Name": "京丸牡丹",
-    "Description": "每使用 <Value1 /> 点<Mana />，对所有敌人造成 <Value2 /> 点伤害。战斗结束时重置计数。"
+    "Description": "每使用 {{Value1}} 点<Mana />，对所有敌人造成 {{Value2}} 点伤害。战斗结束时重置计数。"
   },
   "Shuye": {
     "Name": "树叶",
-    "Description": "每使用 <Value1 /> 点<Mana />，获得 <Value2 /> 层<h>闪避</h>。战斗结束时重置计数。"
+    "Description": "每使用 {{Value1}} 点<Mana />，获得 {{Value2}} 层<h>闪避</h>。战斗结束时重置计数。"
   },
   "TangSan": {
     "Name": "唐伞",
-    "Description": "<PlayerName />的第一回合开始时，获得 <Value1 /> 点<h>格挡</h>，随机升级 <Value2 /> 张手牌。"
+    "Description": "<PlayerName />的第一回合开始时，获得 {{Value1}} 点<h>格挡</h>，随机升级 {{Value2}} 张手牌。"
   },
   "Putao": {
     "Name": "葡萄",
-    "Description": "获取时，<PlayerName />的最大生命值提高 <Value1 /> 点。"
+    "Description": "获取时，<PlayerName />的最大生命值提高 {{Value1}} 点。"
   },
   "TiangouMuji": {
     "Name": "天狗的木屐",
-    "Description": "战斗开始时，<PlayerName />获得 <Value1 /> 点<h>火力</h>。"
+    "Description": "战斗开始时，<PlayerName />获得 {{Value1}} 点<h>火力</h>。"
   },
   "TiangouRongqiu": {
     "Name": "天狗的绒球",
-    "Description": "战斗开始时，<PlayerName />获得 <Value1 /> 点<h>灵力</h>。"
+    "Description": "战斗开始时，<PlayerName />获得 {{Value1}} 点<h>灵力</h>。"
   },
   "TiangouShanzi": {
     "Name": "天狗的扇子",
-    "Description": "<PlayerName />的第一回合开始时，获得 <Value1 /> 层<h>闪避</h>。"
+    "Description": "<PlayerName />的第一回合开始时，获得 {{Value1}} 层<h>闪避</h>。"
   },
   "TiangouXiangji": {
     "Name": "天狗的相机",
-    "Description": "战斗开始时，对所有敌人施加 <Value1 /> 层<h>锁定</h>。"
+    "Description": "战斗开始时，对所有敌人施加 {{Value1}} 层<h>锁定</h>。"
   },
   "TiangouShouji": {
     "Name": "天狗的手机",
-    "Description": "<PlayerName />的第一回合开始时，额外抽 <Value1 /> 张牌。"
+    "Description": "<PlayerName />的第一回合开始时，额外抽 {{Value1}} 张牌。"
   },
   "TiangouYuyi": {
     "Name": "鸦天狗的羽翼",
-    "Description": "<PlayerName />选择下一关时可以无视路线，剩余 <Counter /> 次。",
-    "Description_1.7.0": "<PlayerName />选择下一关时可以无视路线，剩余 <Counter /> 次。<br /><PlayerName />的第一回合开始时，获得 <Value1 /> 层<h>闪避</h>。"
+    "Description": "<PlayerName />选择下一关时可以无视路线，剩余 {{Counter}} 次。",
+    "Description_1.7.0": "<PlayerName />选择下一关时可以无视路线，剩余 {{Counter}} 次。<br /><PlayerName />的第一回合开始时，获得 {{Value1}} 层<h>闪避</h>。"
   },
   "TiangouDunpai": {
     "Name": "狼天狗的盾牌",
-    "Description": "打出防御牌时，<PlayerName />获得 <Value1 /> 点<h>暂得火力</h>，每回合只能生效一次。"
+    "Description": "打出防御牌时，<PlayerName />获得 {{Value1}} 点<h>暂得火力</h>，每回合只能生效一次。"
   },
   "ShenmiPifeng": {
     "Name": "神秘的披风",
-    "Description": "在<PlayerName />回合结束时，每一张手牌获得 <Value1 /> 点格挡。"
+    "Description": "在<PlayerName />回合结束时，每一张手牌获得 {{Value1}} 点格挡。"
   },
   "ChuRenou": {
     "Name": "雏人偶",
-    "Description": "抵挡 <InitialCounter /> 次<h>厄运</h>，剩余 <Counter /> 次。"
+    "Description": "抵挡 {{InitialCounter}} 次<h>厄运</h>，剩余 {{Counter}} 次。"
   },
   "Chaidao": {
     "Name": "柴刀",
-    "Description": "获取时，随机<h>升级</h> <Value1 /> 张攻击牌。"
+    "Description": "获取时，随机<h>升级</h> {{Value1}} 张攻击牌。"
   },
   "Jiaobu": {
     "Name": "胶布",
-    "Description": "获取时，随机<h>升级</h> <Value1 /> 张防御牌。"
+    "Description": "获取时，随机<h>升级</h> {{Value1}} 张防御牌。"
   },
   "ChaojiMogu": {
     "Name": "超级蘑菇",
-    "Description": "获取时，<PlayerName />获得 <Value1 /> 点<Power />。"
+    "Description": "获取时，<PlayerName />获得 {{Value1}} 点<Power />。"
   },
   "Tuanzi": {
     "Name": "团子",
-    "Description": "战斗结束时，<PlayerName />恢复 <Value1 /> 点生命，获得 <Value2 /> 点<Power />。"
+    "Description": "战斗结束时，<PlayerName />恢复 {{Value1}} 点生命，获得 {{Value2}} 点<Power />。"
   },
   "JingzhiChaju": {
     "Name": "精致的茶具",
-    "Description": "在隙间小屋时，<h>饮茶</h>额外恢复 <Value1 /> 点生命。"
+    "Description": "在隙间小屋时，<h>饮茶</h>额外恢复 {{Value1}} 点生命。"
   },
   "DiannaoPeijian": {
     "Name": "电脑配件",
-    "Description": "在隙间小屋时，<h>饮茶</h>额外恢复 <Value1 /> 点<Power />。"
+    "Description": "在隙间小屋时，<h>饮茶</h>额外恢复 {{Value1}} 点<Power />。"
   },
   "HuangyouJiqiren": {
     "Name": "黄油机器人",
-    "Description": "在隙间小屋时，<h>饮茶</h>时可以额外从 <Value1 /> 张卡牌中选择一张加入牌库。"
+    "Description": "在隙间小屋时，<h>饮茶</h>时可以额外从 {{Value1}} 张卡牌中选择一张加入牌库。"
   },
   "Bumengwang": {
     "Name": "捕梦网",
-    "Description": "获取时，选择牌库中的 <Value1 /> 张牌移除，恢复 <Value2 /> 点生命，获得 <Value3 /> 点<Power />。"
+    "Description": "获取时，选择牌库中的 {{Value1}} 张牌移除，恢复 {{Value2}} 点生命，获得 {{Value3}} 点<Power />。"
   },
   "JudaShaozi": {
     "Name": "巨大的勺子",
-    "Description": "<PlayerName />每获得一张<h>厄运</h>，最大生命值提高 <Value1 /> 点。"
+    "Description": "<PlayerName />每获得一张<h>厄运</h>，最大生命值提高 {{Value1}} 点。"
   },
   "JiangyouPing": {
     "Name": "酱油瓶",
-    "Description": "每次遇见商人时，恢复 <Value1 /> 点生命，获得 <Value2 /> 点<Power />。"
+    "Description": "每次遇见商人时，恢复 {{Value1}} 点生命，获得 {{Value2}} 点<Power />。"
   },
   "PingfanDao": {
     "Name": "平凡的刀",
-    "Description": "提高基础牌的攻击伤害。<br />初始费用为<Mana />的提高 <Value1 /> 点，其余提高 <Value2 /> 点。"
+    "Description": "提高基础牌的攻击伤害。<br />初始费用为<Mana />的提高 {{Value1}} 点，其余提高 {{Value2}} 点。"
   },
   "YinzhiHuaibiao": {
     "Name": "银质怀表",
-    "Description": "每打出 <Value1 /> 张牌，获得<Mana />，战斗结束时重置计数。"
+    "Description": "每打出 {{Value1}} 张牌，获得<Mana />，战斗结束时重置计数。"
   },
   "ShiyanQicai": {
     "Name": "实验器材",
@@ -529,52 +521,52 @@
   },
   "Huiyuanka": {
     "Name": "会员卡",
-    "Description": "所有商品打折 <Value1 />% 。"
+    "Description": "所有商品打折 {{Value1}}% 。"
   },
   "BoliHufu": {
     "Name": "博丽护符",
-    "Description": "战斗开始时，获得 <Value1 /> 层<h>护身符</h>。"
+    "Description": "战斗开始时，获得 {{Value1}} 层<h>护身符</h>。"
   },
   "Yushenqian": {
     "Name": "御神签",
-    "Description": "卡牌奖励选择数量加 <Value1 /> 张。"
+    "Description": "卡牌奖励选择数量加 {{Value1}} 张。"
   },
   "Cookie": {
     "Name": "好吃的曲奇",
-    "Description": "获取时，<PlayerName />的最大生命值提高 <Value1 /> 点，并恢复全部生命。"
+    "Description": "获取时，<PlayerName />的最大生命值提高 {{Value1}} 点，并恢复全部生命。"
   },
   "ShoubiaoMazuiqiang": {
     "Name": "手表麻醉枪",
-    "Description": "战斗开始时，对所有敌人施加 <Value1 /> 回合<h>虚弱</h>或<h>易伤</h>。"
+    "Description": "战斗开始时，对所有敌人施加 {{Value1}} 回合<h>虚弱</h>或<h>易伤</h>。"
   },
   "ZhuQingting": {
     "Name": "竹蜻蜓",
-    "Description": "<PlayerName />的每 <Value1 /> 个回合开始时，获得 <Value2 /> 层<h>闪避</h>。"
+    "Description": "<PlayerName />的每 {{Value1}} 个回合开始时，获得 {{Value2}} 层<h>闪避</h>。"
   },
   "Pijiu": {
     "Name": "啤酒",
-    "Description": "<PlayerName />的第一回合开始时，获得 <Value1 /> 点<h>暂得火力</h>，将 <Value2 /> 张<h>小酌怡情</h>加入手中。"
+    "Description": "<PlayerName />的第一回合开始时，获得 {{Value1}} 点<h>暂得火力</h>，将 {{Value2}} 张<h>小酌怡情</h>加入手中。"
   },
   "HeiseBijiben": {
     "Name": "黑色笔记本",
-    "Description": "战斗开始时，已知姓名的敌人失去 <Value1 /> 点生命。",
-    "Description_1.7.0": "战斗开始时，已知姓名的敌人失去 <Value1 /> 点生命，受到 <Value2 /> 回合<h>易伤</h>。"
+    "Description": "战斗开始时，已知姓名的敌人失去 {{Value1}} 点生命。",
+    "Description_1.7.0": "战斗开始时，已知姓名的敌人失去 {{Value1}} 点生命，受到 {{Value2}} 回合<h>易伤</h>。"
   },
   "Guangjian": {
     "Name": "光剑",
-    "Description": "每场战斗中<PlayerName />第一次造成攻击伤害时，施加 <Value1 /> 层<h>锁定</h>。"
+    "Description": "每场战斗中<PlayerName />第一次造成攻击伤害时，施加 {{Value1}} 层<h>锁定</h>。"
   },
   "LuoboMoxing": {
     "Name": "萝卜模型",
-    "Description": "对战精英和首领敌人时，<PlayerName />在战斗开始时获得 <Value1 /> 点<h>火力</h>。"
+    "Description": "对战精英和首领敌人时，<PlayerName />在战斗开始时获得 {{Value1}} 点<h>火力</h>。"
   },
   "Moping": {
     "Name": "魔瓶",
-    "Description": "战斗结束时，消耗一次使用次数，恢复 <Value1 /> 点生命与<Power />，可以使用 <Counter /> 次。<br />在隙间小屋灌满。"
+    "Description": "战斗结束时，消耗一次使用次数，恢复 {{Value1}} 点生命与<Power />，可以使用 {{Counter}} 次。<br />在隙间小屋灌满。"
   },
   "JingboliJing": {
     "Name": "净玻璃之镜",
-    "Description": "<h>占卜</h>时，额外选择 <Value1 /> 张牌。"
+    "Description": "<h>占卜</h>时，额外选择 {{Value1}} 张牌。"
   },
   "Headphone": {
     "Name": "高保真耳机",
@@ -586,28 +578,24 @@
   },
   "MaorongWanju": {
     "Name": "毛绒玩具",
-    "Description": "所有<h>同伴</h>牌额外获得 <Value1 /> 点<h>支援度</h>。"
+    "Description": "所有<h>同伴</h>牌额外获得 {{Value1}} 点<h>支援度</h>。"
   },
   "LouguanJian": {
     "Name": "楼观剑",
-    "Description": "<PlayerName />造成攻击伤害后，施加 <Value1 /> 层<h>锁定</h>。",
-    "Description_1.7.0": "<PlayerName />造成攻击伤害后，施加 <Value1 /> 层<h>锁定</h>。<br />不会丢失。"
-  },
-  "AliceBook": {
-    "Name": "《究极的魔法》",
-    "Description": "在战斗中，所有卡牌的<h>增幅</h>费用降低<Mana />。<br />不会丢失。"
+    "Description": "<PlayerName />造成攻击伤害后，施加 {{Value1}} 层<h>锁定</h>。",
+    "Description_1.7.0": "<PlayerName />造成攻击伤害后，施加 {{Value1}} 层<h>锁定</h>。<br />不会丢失。"
   },
   "WaijieYanjing": {
     "Name": "外界的高科技眼镜",
-    "Description": "战斗结束时，<PlayerName />获得的<Money />奖励提高 <Value1 />% 。"
+    "Description": "战斗结束时，<PlayerName />获得的<Money />奖励提高 {{Value1}}% 。"
   },
   "WaijieYouxiji": {
     "Name": "外界的游戏机",
-    "Description": "战斗结束时，<PlayerName />获得 <Value1 /> 点<Power />。"
+    "Description": "战斗结束时，<PlayerName />获得 {{Value1}} 点<Power />。"
   },
   "WaijieYanshuang": {
     "Name": "外界的眼霜",
-    "Description": "战斗结束时，<PlayerName />恢复 <Value1 /> 点生命。"
+    "Description": "战斗结束时，<PlayerName />恢复 {{Value1}} 点生命。"
   },
   "JingjieGanzhiyi": {
     "Name": "境界感知仪",
@@ -615,11 +603,11 @@
   },
   "Dahuoji": {
     "Name": "打火机",
-    "Description": "每场战斗中<PlayerName />第一次造成攻击伤害时，施加 <Value1 /> 回合<h>易伤</h>。"
+    "Description": "每场战斗中<PlayerName />第一次造成攻击伤害时，施加 {{Value1}} 回合<h>易伤</h>。"
   },
   "JingesiYushou": {
     "Name": "金阁寺的御守",
-    "Description": "每场战斗中<PlayerName />第一次受到负面状态时，获得 <Value1 /> 点<h>护盾</h>。"
+    "Description": "每场战斗中<PlayerName />第一次受到负面状态时，获得 {{Value1}} 点<h>护盾</h>。"
   },
   "JingQiXi": {
     "Name": "鲸之气息",
@@ -627,16 +615,16 @@
   },
   "SadinYuebing": {
     "Name": "撒丁岛月饼",
-    "Description": "<PlayerName />的回合开始时，随机升级 <Value1 /> 张手牌（多色牌优先）。"
+    "Description": "<PlayerName />的回合开始时，随机升级 {{Value1}} 张手牌（多色牌优先）。"
   },
   "IdolTshirt": {
     "Name": "偶像 T 恤",
     "Name3": "偶像 T 恤（大号）",
-    "Description": "战斗开始时，<PlayerName />的最大生命值提高 <Counter /> 点，受到 <Counter /> 层<h>锁定</h>。"
+    "Description": "战斗开始时，<PlayerName />的最大生命值提高 {{Counter}} 点，受到 {{Counter}} 层<h>锁定</h>。"
   },
   "Qingshu": {
     "Name": "情书",
-    "Description": "获取时，<PlayerName />的最大生命值提高 <Value1 /> 点。"
+    "Description": "获取时，<PlayerName />的最大生命值提高 {{Value1}} 点。"
   },
   "Dianshiji": {
     "Name": "电视机",
@@ -652,15 +640,15 @@
   },
   "JuanzengZhengming": {
     "Name": "捐赠证明",
-    "Description": "<PlayerName />的符卡最大充能次数增加 <Value1 />，每回合可以施放多次。<br />获得 <Value2 /> 点<Power />。<br />不会丢失。"
+    "Description": "<PlayerName />的符卡最大充能次数增加 {{Value1}}，每回合可以施放多次。<br />获得 {{Value2}} 点<Power />。<br />不会丢失。"
   },
   "PulpFiction": {
     "Name": "《低俗小说》",
-    "Description": "每场战斗的前 <Value2 /> 回合开始时，将 <Value1 /> 张牌从抽牌堆底移入手中。"
+    "Description": "每场战斗的前 {{Value2}} 回合开始时，将 {{Value1}} 张牌从抽牌堆底移入手中。"
   },
   "FixBook": {
     "Name": "《万能修理手册》",
-    "Description": "每打出一张道具牌，获得<Mana />。<br />获取时，从 <Value1 /> 张随机的道具牌中，选择至多一张加入牌库。"
+    "Description": "每打出一张道具牌，获得<Mana />。<br />获取时，从 {{Value1}} 张随机的道具牌中，选择至多一张加入牌库。"
   },
   "TimeBook": {
     "Name": "《时间简史》",
@@ -681,32 +669,5 @@
   "KongZhanpinhe": {
     "Name": "空的展品盒",
     "Description": "已经找不到更多的展览品了。"
-  },
-  "SingleJiandao": {
-    "Name": "巨大的单片剪刀"
-  },
-  "Shendeng": {
-    "Name": "前端很长的茶壶"
-  },
-  "HolyGrail": {
-    "Name": "装饰浮夸的金杯"
-  },
-  "SihunYu": {
-    "Name": "散发邪气的挂坠"
-  },
-  "MadokaBow": {
-    "Name": "迸发光芒的长弓"
-  },
-  "QiannianShenqi": {
-    "Name": "金字塔形状的积木"
-  },
-  "InfinityGems": {
-    "Name": "镶有宝石的手套"
-  },
-  "SakuraWand": {
-    "Name": "长翅膀的钥匙"
-  },
-  "DragonBall": {
-    "Name": "印着星星的玻璃球"
   }
 }
