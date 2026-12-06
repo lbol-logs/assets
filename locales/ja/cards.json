@@ -599,7 +599,7 @@
   "PatchouliFriend": {
     "Name": "七曜の錬金術師、パチュリー",
     "PassiveDescription": "ランダムな{{PassiveColor}}個のマナを<h>彩色</h>マナに変換する。",
-    "ActiveDescription": "<h>火力</h>{{Value1}}と<h>霊力</h>{{Value1}}を得る。<Power />{{P}}を得る。",
+    "ActiveDescription": "<h>火力</h>{{Value1}}と<h>霊力</h>{{Value1}}を得る。<Power />{{Power}}を得る。",
     "Active2Description": "<h>ポーション</h>を{{Value2}}枚手札に加える。"
   },
   "MoguMaster": {
