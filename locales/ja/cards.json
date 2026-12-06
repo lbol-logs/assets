@@ -1358,7 +1358,7 @@
     "Description": "<h>平静</h>に入る。<br /><PlayerName />のターンを終了する。",
     "UpgradedDescription": "捨て札のカードを{{Value1}}枚選んで手札に加え、それらをそのターン<h>保留</h>する。<br /><h>平静</h>に入る。<br /><PlayerName />のターンを終了する。",
     "Description_1.7.0": "手札のカードを最大{{Value1}}枚選び、それをそのターン<h>保留</h>する。<br /><h>平静</h>に入る。<br /><PlayerName />のターンを終了する。",
-    "UpgradedDescription1.7.0": "手札か捨て札のカードを最大{{Value1}}枚選んで手札に加え、それをそのターン<h>保留</h>する。<br /><h>平静</h>に入る。<br /><PlayerName />のターンを終了する。"
+    "UpgradedDescription_1.7.0": "手札か捨て札のカードを最大{{Value1}}枚選んで手札に加え、それをそのターン<h>保留</h>する。<br /><h>平静</h>に入る。<br /><PlayerName />のターンを終了する。"
   },
   "PeaceMemory": {
     "Name": "平静の追憶",
@@ -1375,6 +1375,10 @@
   "KoishiFire": {
     "Name": "移り気",
     "Description": "<h>火力</h>{{Value1}}を得る。<br /><h>熱情</h>状態なら追加で<h>火力</h>{{Value2}}を得る。<br /><h>平静</h>状態なら代わりに<h>霊力</h>{{Value1}}を得る。"
+  },
+  "PeaceBlock": {
+    "Name": "エゴコントロール",
+    "Description": "<PlayerName />がターン終了時に<h>平静</h>状態なら、{{Value1}}<h>ブロック</h>を得る。"
   },
   "KoishiFlower": {
     "Name": "やんちゃな薔薇",
@@ -2013,11 +2017,6 @@
     "Description": "敵全体に{{Damage}}ダメージを与える。<br /><ManaC /><h>ごとに</h>：ダメージを{{Value1}}増やす。",
     "UpgradedDescription": "敵全体に{{Damage}}ダメージを{{Value2}}回与える。<br /><ManaC /><h>ごとに</h>：ダメージを{{Value1}}増やす。"
   },
-  "YijiSkill": {
-    "Name": "神降ろし",
-    "Description": "ランダムな{{Value1}}つの<he>神力</he>から1つを選び、その効果を得る。",
-    "UpgradedDescription": "ランダムな{{Value1}}つの<he>神力</he>から1つを選び、その効果を得る。<br />レアな効果が出現する。"
-  },
   "MoonWorld": {
     "Name": "穢れ無き世界",
     "Description": "<PlayerName />のターン開始時、手札のランダムなカード{{Value1}}枚に<h>浄化</h>を付与しコストから有色のマナシンボルを取り除く。"
@@ -2617,10 +2616,6 @@
   },
   "AyaNewsKoishiSp": {
     "Name": "文々。新聞　『古明地こいし』特集",
-    "Description": "<h>ターン終了時</h>：霊力{{Value1}}を失う。"
-  },
-  "AyaNewsAliceSp": {
-    "Name": "文々。新聞　『アリス・マーガトロイド』特集",
     "Description": "<h>ターン終了時</h>：霊力{{Value1}}を失う。"
   },
   "Riguang": {
