@@ -1,180 +1,180 @@
 {
   "ReimuAttackR": {
     "Name": "博麗アミュレット",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "ReimuBlockW": {
     "Name": "弾幕護符",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "ReimuAttackW": {
     "Name": "御札ショット",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "ReimuBlockR": {
     "Name": "弾幕退治",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "YaoguaiBuster": {
     "Name": "妖怪バスター",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br /><h>脱力</h><Value2 />を与える。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br /><h>脱力</h>{{Value2}}を与える。"
   },
   "DoubleJiejie": {
     "Name": "二重結界",
-    "Description": "<Damage />ダメージを与える。<br /><PlayerName />が<h>バリア</h>を持っている場合、ダメージを<Value1 />回与える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><PlayerName />が<h>バリア</h>を持っている場合、ダメージを{{Value1}}回与える。"
   },
   "Fengmozhen": {
     "Name": "封魔針",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "Shenyuzha": {
     "Name": "神域札",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "YinyangCard": {
     "Name": "陰陽玉",
-    "Description": "<Damage />ダメージを与える。<br /><Shield /><h>バリア</h>を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br />{{Shield}}<h>バリア</h>を得る。"
   },
   "ShengtianKick": {
     "Name": "昇天脚",
-    "Description": "カードを<Value1 />枚引く。<br /><h>臨時火力</h><Value2 />を得る。"
+    "Description": "カードを{{Value1}}枚引く。<br /><h>臨時火力</h>{{Value2}}を得る。"
   },
   "MengzhiYuzha": {
     "Name": "夢の御札",
-    "Description": "<Damage />ダメージを与える。<br /><h>封魔針</h>を1枚手札に加える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>封魔針</h>を1枚手札に加える。"
   },
   "Fengmozhen4": {
     "Name": "封魔陣",
-    "Description": "敵全体に<Damage />ダメージを与える。",
-    "UpgradedDescription": "敵全体に<Damage />ダメージを<Value1 />回与える。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。",
+    "UpgradedDescription": "敵全体に{{Damage}}ダメージを{{Value1}}回与える。"
   },
   "WunvKongwu": {
     "Name": "空を飛ぶ不思議な巫女",
-    "Description": "<h>グレイズ</h><Value1 />を得る。<br />カードを<Value2 />枚引く。"
+    "Description": "<h>グレイズ</h>{{Value1}}を得る。<br />カードを{{Value2}}枚引く。"
   },
   "SmallPanding": {
     "Name": "当たり判定・小",
-    "Description": "<h>グレイズ</h><Value1 />を得る。<br /><h>弱体</h><Value2 />を得る。",
-    "UpgradedDescription": "<h>グレイズ</h><Value1 />を得る。"
+    "Description": "<h>グレイズ</h>{{Value1}}を得る。<br /><h>弱体</h>{{Value2}}を得る。",
+    "UpgradedDescription": "<h>グレイズ</h>{{Value1}}を得る。"
   },
   "TuimofuLuanwu": {
     "Name": "退魔符乱舞",
-    "Description": "ランダムな敵に<Damage />ダメージを<Value1 />回与える。"
+    "Description": "ランダムな敵に{{Damage}}ダメージを{{Value1}}回与える。"
   },
   "SuikaOut": {
     "Name": "厄祓い",
-    "Description": "手札を1枚<h>廃棄</h>する。<br /><h>庇護</h><Value1 />を得る。"
+    "Description": "手札を1枚<h>廃棄</h>する。<br /><h>庇護</h>{{Value1}}を得る。"
   },
   "Jinfuzhen": {
     "Name": "緊縛陣",
-    "Description": "<Damage />ダメージを与える。<br /><PlayerName />が<h>バリア</h>を持っている場合、<h>弱体</h><Value1 />を与える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><PlayerName />が<h>バリア</h>を持っている場合、<h>弱体</h>{{Value1}}を与える。"
   },
   "LingfuHuti": {
     "Name": "護身の霊符",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>神域札</h>を1枚手札に加える。",
-    "UpgradedDescription": "<Shield /><h>バリア</h>を得る。<br /><h>神域札</h>を1枚手札に加える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>神域札</h>を1枚手札に加える。",
+    "UpgradedDescription": "{{Shield}}<h>バリア</h>を得る。<br /><h>神域札</h>を1枚手札に加える。"
   },
   "JingshenYishi": {
     "Name": "清めの儀式",
-    "Description_1.6.1": "カードを<Value1 />枚引く。<br /><h>神恩</h><Value2 />を得る。",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />手札を1枚<h>廃棄</h>する。"
+    "Description_1.6.1": "カードを{{Value1}}枚引く。<br /><h>神恩</h>{{Value2}}を得る。",
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />手札を1枚<h>廃棄</h>する。"
   },
   "YinyangBaoyu": {
     "Name": "陰陽宝玉",
-    "Description": "<Damage />ダメージを与える。<br /><h>陰陽玉</h>を1枚手札に加える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>陰陽玉</h>を1枚手札に加える。"
   },
   "ReimuWeiyan": {
     "Name": "真のカリスマ",
-    "Description": "敵全体に<h>脱力</h><Value1 />を与える。"
+    "Description": "敵全体に<h>脱力</h>{{Value1}}を与える。"
   },
   "ZhujiThreeGod": {
     "Name": "住吉三神",
-    "Description": "カードを<Value1 />枚引く。<br />引いた攻撃カード1枚につき<h>臨時火力</h><Value2 />を得る。<br />引いた防御カード1枚につき<h>臨時霊力</h><Value2 />を得る。"
+    "Description": "カードを{{Value1}}枚引く。<br />引いた攻撃カード1枚につき<h>臨時火力</h>{{Value2}}を得る。<br />引いた防御カード1枚につき<h>臨時霊力</h>{{Value2}}を得る。"
   },
   "OverJingjie": {
     "Name": "境界上空",
-    "Description": "<Value1 />枚のランダムな攻撃カードから1枚を選び、手札に加える。<br />選んだカードの<h>臨時コスト</h>を<Mana />にする。"
+    "Description": "{{Value1}}枚のランダムな攻撃カードから1枚を選び、手札に加える。<br />選んだカードの<h>臨時コスト</h>を<Mana />にする。"
   },
   "ReimuFestival": {
     "Name": "桜の舞",
-    "Description": "<h>臨時火力</h><Value1 />を得る。<br />ターン開始時に<PlayerName />が<h>臨時火力</h><Value1 />を得る。"
+    "Description": "<h>臨時火力</h>{{Value1}}を得る。<br />ターン開始時に<PlayerName />が<h>臨時火力</h>{{Value1}}を得る。"
   },
   "Zhuizongfu": {
     "Name": "ホーミングアミュレット",
-    "Description": "ランダムな敵に<Damage />ダメージを<Value1 />回与える。<br /><PlayerName />が<h>臨時火力</h>を持つ場合、<Mana />を得る。",
-    "Description_1.6.1": "ランダムな敵に<Damage />ダメージを<Value1 />回与える。<br />次のターン開始時、<Mana />を得る。"
+    "Description": "ランダムな敵に{{Damage}}ダメージを{{Value1}}回与える。<br /><PlayerName />が<h>臨時火力</h>を持つ場合、<Mana />を得る。",
+    "Description_1.6.1": "ランダムな敵に{{Damage}}ダメージを{{Value1}}回与える。<br />次のターン開始時、<Mana />を得る。"
   },
   "FengyinYaomo": {
     "Name": "龍殺陣",
-    "Description": "<Damage />ダメージを与える。<br /><h>脱力</h><Value1 />を与える。<br /><h>弱体</h><Value1 />を与える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>脱力</h>{{Value1}}を与える。<br /><h>弱体</h>{{Value1}}を与える。"
   },
   "DanmuDuijue": {
     "Name": "弾幕対決",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>反射</h><Value1 />を得る。<br /><SelfName />の効果は<h>火力</h>によって増加する。",
-    "UpgradedDescription": "<Shield /><h>バリア</h>を得る。<br /><h>反射</h><Value1 />を得る。<br /><SelfName />の効果は<h>火力</h>によって増加する。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>反射</h>{{Value1}}を得る。<br /><SelfName />の効果は<h>火力</h>によって増加する。",
+    "UpgradedDescription": "{{Shield}}<h>バリア</h>を得る。<br /><h>反射</h>{{Value1}}を得る。<br /><SelfName />の効果は<h>火力</h>によって増加する。"
   },
   "ReimuHeavyAttack": {
     "Name": "博麗神拳",
-    "Description": "<Damage />ダメージを与える。<br /><h>火力</h>から受ける効果<Value1 />倍。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>火力</h>から受ける効果{{Value1}}倍。"
   },
   "ReverseJiejie": {
     "Name": "逆転結界",
-    "Description": "<PlayerName />がバフを失うたび、<Value1 /><h>バリア</h>を得る。"
+    "Description": "<PlayerName />がバフを失うたび、{{Value1}}<h>バリア</h>を得る。"
   },
   "Changzhizhen": {
     "Name": "常置陣",
-    "Description": "<h>保留効果</h>：ランダムな敵に<Value1 />ダメージを与える。<br /><h>手札効果</h>：<PlayerName />がバフを失うたび、ダメージを<Value2 />増加。"
+    "Description": "<h>保留効果</h>：ランダムな敵に{{Value1}}ダメージを与える。<br /><h>手札効果</h>：<PlayerName />がバフを失うたび、ダメージを{{Value2}}増加。"
   },
   "ReimuLucky": {
     "Name": "開運御札",
-    "Description": "<h>加護</h><Value1 />を得る。<br /><Value2 /><Money />を得る。"
+    "Description": "<h>加護</h>{{Value1}}を得る。<br />{{Value2}}<Money />を得る。"
   },
   "ShensheRichang": {
     "Name": "神社の日常",
-    "Description": "ライフを<Value1 />回復する。<br /><PlayerName />の<h>ブロック</h>を0まで減らし、減らした分を<h>バリア</h>に加える。"
+    "Description": "ライフを{{Value1}}回復する。<br /><PlayerName />の<h>ブロック</h>を0まで減らし、減らした分を<h>バリア</h>に加える。"
   },
   "TwoBalls": {
     "Name": "均衡の玉",
-    "Description": "<h>陰陽玉</h>を<Value1 />枚手札に加える。",
-    "UpgradedDescription": "<h>陰陽玉</h>を<Value1 />枚手札に加える。<br />それらの<h>臨時コスト</h>を<Mana />減らす。"
+    "Description": "<h>陰陽玉</h>を{{Value1}}枚手札に加える。",
+    "UpgradedDescription": "<h>陰陽玉</h>を{{Value1}}枚手札に加える。<br />それらの<h>臨時コスト</h>を<Mana />減らす。"
   },
   "MojingShanjie": {
     "Name": "魔浄閃結",
-    "Description": "<Value1 />枚のランダムな防御カードから1枚を選び、手札に加える。<br />選んだカードの<h>臨時コスト</h>を<Mana />にする。"
+    "Description": "{{Value1}}枚のランダムな防御カードから1枚を選び、手札に加える。<br />選んだカードの<h>臨時コスト</h>を<Mana />にする。"
   },
   "ReimuShrine": {
     "Name": "博麗縁日",
-    "Description": "<h>臨時霊力</h><Value1 />を得る。<br />ターン開始時に<PlayerName />が<h>臨時霊力</h><Value1 />を得る。"
+    "Description": "<h>臨時霊力</h>{{Value1}}を得る。<br />ターン開始時に<PlayerName />が<h>臨時霊力</h>{{Value1}}を得る。"
   },
   "JiejieAttack": {
     "Name": "結界猛撃",
-    "Description": "<Damage />ダメージを与える。<br />追加で<h>バリア</h>値のダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。<br />追加で<h>バリア</h>値のダメージを与える。"
   },
   "DoubleDajiejie": {
     "Name": "二重大結界",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><Shield /><h>バリア</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />{{Shield}}<h>バリア</h>を得る。"
   },
   "HuanxiangBlock": {
     "Name": "幻想辺境",
-    "Description": "カードを<h>廃棄</h>するたび、<Value1 /><h>ブロック</h>を得る。"
+    "Description": "カードを<h>廃棄</h>するたび、{{Value1}}<h>ブロック</h>を得る。"
   },
   "MingzhuAntou": {
     "Name": "明珠暗投",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><Value1 />枚の<h>虹龍陰陽玉</h>から1枚を選び、手札に加える。<br /><h>フィールド</h>に存在する<h>陰陽玉カード</h>1枚につき<SelfName />のコストを<Mana />減少。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br />{{Value1}}枚の<h>虹龍陰陽玉</h>から1枚を選び、手札に加える。<br /><h>フィールド</h>に存在する<h>陰陽玉カード</h>1枚につき<SelfName />のコストを<Mana />減少。"
   },
   "YakongDianxue": {
     "Name": "亜空点穴",
-    "Description": "<Damage />ダメージを与える。<br /><PlayerName />がバフを失うたび、捨て札からこのカードを手札に戻す。"
+    "Description": "{{Damage}}ダメージを与える。<br /><PlayerName />がバフを失うたび、捨て札からこのカードを手札に戻す。"
   },
   "ReimuDrink": {
     "Name": "御神酒",
-    "Description_1.5.1": "ライフを<Value1 />回復する。<br /><h>ちょい飲み</h>を<Value2 />枚手札に加える。",
-    "UpgradedDescription_1.5.1": "ライフを<Value1 />回復する。<br /><h>臨時火力</h><Value1 />を得る。<br /><h>ちょい飲み</h>を<Value2 />枚手札に加える。",
-    "Description_1.6.1": "<h>神恩</h><Value1 />を得る。"
+    "Description_1.5.1": "ライフを{{Value1}}回復する。<br /><h>ちょい飲み</h>を{{Value2}}枚手札に加える。",
+    "UpgradedDescription_1.5.1": "ライフを{{Value1}}回復する。<br /><h>臨時火力</h>{{Value1}}を得る。<br /><h>ちょい飲み</h>を{{Value2}}枚手札に加える。",
+    "Description_1.6.1": "<h>神恩</h>{{Value1}}を得る。"
   },
   "QinggeManwu": {
     "Name": "長袖善舞",
-    "Description": "カードを<Value1 />枚引き、引いたカードをこの戦闘が終了するまでの間<h>アップグレード</h>する。<br />対象のカードが既に<h>アップグレード</h>済みである場合、代わりに<Value2 /><h>バリア</h>を得る。"
+    "Description": "カードを{{Value1}}枚引き、引いたカードをこの戦闘が終了するまでの間<h>アップグレード</h>する。<br />対象のカードが既に<h>アップグレード</h>済みである場合、代わりに{{Value2}}<h>バリア</h>を得る。"
   },
   "FreeFly": {
     "Name": "自由自在",
@@ -182,24 +182,24 @@
   },
   "YinyangXueyin": {
     "Name": "陰陽血印",
-    "Description": "ライフを<Value2 />失う。<br /><h>陰陽玉</h>を1枚手札に加える。<br /><h>陰陽玉カード</h>をプレイするたび、<h>臨時火力</h><Value1 />と<h>臨時霊力</h><Value1 />を得る。"
+    "Description": "ライフを{{Value2}}失う。<br /><h>陰陽玉</h>を1枚手札に加える。<br /><h>陰陽玉カード</h>をプレイするたび、<h>臨時火力</h>{{Value1}}と<h>臨時霊力</h>{{Value1}}を得る。"
   },
   "ReimuFreeAttack": {
     "Name": "幻想一重",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />次の<Value1 />つの攻撃カードのコストを<Mana />にする。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />次の{{Value1}}つの攻撃カードのコストを<Mana />にする。"
   },
   "EvilTuiZhi": {
     "Name": "悪霊退散",
-    "Description": "次の<Value1 />つの攻撃カードのダメージを2倍にする。",
-    "Description_1.6.0": "このターンの間、次の攻撃カード<Value1 />枚は二回使用される。"
+    "Description": "次の{{Value1}}つの攻撃カードのダメージを2倍にする。",
+    "Description_1.6.0": "このターンの間、次の攻撃カード{{Value1}}枚は二回使用される。"
   },
   "MomentPower": {
     "Name": "刹那亜空穴",
-    "Description": "<PlayerName />が<h>臨時火力</h>か<h>臨時霊力</h>を得るたび、その値を<Value1 />減らし、減らした分を<h>火力</h>か<h>霊力</h>に加える。"
+    "Description": "<PlayerName />が<h>臨時火力</h>か<h>臨時霊力</h>を得るたび、その値を{{Value1}}減らし、減らした分を<h>火力</h>か<h>霊力</h>に加える。"
   },
   "Wunvyu": {
     "Name": "最も凶悪なびっくり巫女玉",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br /><h>手札効果</h>：ドローフェイズ以外でカードを引くたび、ダメージが<Value2 />増加する。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br /><h>手札効果</h>：ドローフェイズ以外でカードを引くたび、ダメージが{{Value2}}増加する。"
   },
   "TaijiLiangyi": {
     "Name": "太極から両儀に",
@@ -207,15 +207,15 @@
   },
   "ReimuInstant": {
     "Name": "「夢想封印　瞬」",
-    "Description": "<Damage />ダメージを与える。<br /><PlayerName />はターンを終了し、追加ターンを得る。<br /><h>時間制限</h><Mana />。"
+    "Description": "{{Damage}}ダメージを与える。<br /><PlayerName />はターンを終了し、追加ターンを得る。<br /><h>時間制限</h><Mana />。"
   },
   "ReimuSilence": {
     "Name": "夢想封印　寂",
-    "Description": "ドローフェイズ以外でカードを<Value1 />枚引く度、敵全体に<Damage />攻撃ダメージを与える。<br />カードを<Value1 />枚引く。"
+    "Description": "ドローフェイズ以外でカードを{{Value1}}枚引く度、敵全体に{{Damage}}攻撃ダメージを与える。<br />カードを{{Value1}}枚引く。"
   },
   "ChuanyueJiejie": {
     "Name": "結界渡り",
-    "Description": "<Shield /><h>バリア</h>を得る。<br /><h>廃棄</h>場からカードを1枚選んで手札に加える。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br /><h>廃棄</h>場からカードを1枚選んで手札に加える。"
   },
   "HuanxiangTouying": {
     "Name": "幻想投影",
@@ -224,11 +224,11 @@
   },
   "OutInGap": {
     "Name": "境界遊行",
-    "Description": "<Value1 />枚の<hp>完全ランダム</hp>なカードから1枚を選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>、<h>虚無</h>を持つ。"
+    "Description": "{{Value1}}枚の<hp>完全ランダム</hp>なカードから1枚を選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>、<h>虚無</h>を持つ。"
   },
   "Jiangshen": {
     "Name": "神降ろしの修行",
-    "Description": "この戦闘中、一時的に加えられるカードは全て<h>アップグレード</h>される。<br /><h>陰陽玉</h>を<Value1 />枚手札に加える。"
+    "Description": "この戦闘中、一時的に加えられるカードは全て<h>アップグレード</h>される。<br /><h>陰陽玉</h>を{{Value1}}枚手札に加える。"
   },
   "BoliDajiejie": {
     "Name": "博麗大結界",
@@ -236,16 +236,16 @@
   },
   "ReimuGrace": {
     "Name": "博麗の庇護",
-    "Description": "<h>神恩</h><Value1 />を得る。<br /><PlayerName />のターン開始時、<h>神恩</h><Value1 />を得る。"
+    "Description": "<h>神恩</h>{{Value1}}を得る。<br /><PlayerName />のターン開始時、<h>神恩</h>{{Value1}}を得る。"
   },
   "HuijuQiankun": {
     "Name": "乾坤の権化",
-    "Description": "<h>陰陽玉</h>1枚手札に加える。<br />このカード以外の手札をすべて<h>廃棄</h>し、廃棄されたカード1枚につきその<h>陰陽玉</h>のダメージを<Value1 />増加。",
-    "UpgradedDescription": "<h>陰陽玉</h>1枚手札に加える。<br />このカード以外の手札をすべて<h>廃棄</h>し、廃棄されたカード1枚につきその<h>陰陽玉</h>のダメージを<Value1 />、<h>バリア</h>を<Value2 />増加。"
+    "Description": "<h>陰陽玉</h>1枚手札に加える。<br />このカード以外の手札をすべて<h>廃棄</h>し、廃棄されたカード1枚につきその<h>陰陽玉</h>のダメージを{{Value1}}増加。",
+    "UpgradedDescription": "<h>陰陽玉</h>1枚手札に加える。<br />このカード以外の手札をすべて<h>廃棄</h>し、廃棄されたカード1枚につきその<h>陰陽玉</h>のダメージを{{Value1}}、<h>バリア</h>を{{Value2}}増加。"
   },
   "DoubleLianhuadie": {
     "Name": "二色蓮花蝶",
-    "Description": "<PlayerName />が<h>ブロック</h>か<h>バリア</h>を得るたび、ランダムな敵に<Value1 />ダメージを与える。"
+    "Description": "<PlayerName />が<h>ブロック</h>か<h>バリア</h>を得るたび、ランダムな敵に{{Value1}}ダメージを与える。"
   },
   "BoliPhantom": {
     "Name": "博麗幻影",
@@ -253,7 +253,7 @@
   },
   "KuosanJiejie": {
     "Name": "拡散結界",
-    "Description": "<h><ManaW />につき</h>：<Block /><h>ブロック</h>を得る。<br /><h><ManaR />につき</h>：敵全体に<Damage />ダメージを与える。"
+    "Description": "<h><ManaW />につき</h>：{{Block}}<h>ブロック</h>を得る。<br /><h><ManaR />につき</h>：敵全体に{{Damage}}ダメージを与える。"
   },
   "QiqingYishi": {
     "Name": "祈晴の儀式",
@@ -262,178 +262,178 @@
   },
   "KuosanLingfu": {
     "Name": "拡散アミュレット",
-    "Description": "敵全体に<Damage />ダメージを与える。<br />このダメージで減らした敵のライフの合計値に等しい<h>バリア</h>を得る。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br />このダメージで減らした敵のライフの合計値に等しい<h>バリア</h>を得る。"
   },
   "DanceAroundLake": {
     "Name": "湖畔の舞",
-    "Description": "カードを<h>廃棄</h>するたび、カードを<Value1 />枚引く。"
+    "Description": "カードを<h>廃棄</h>するたび、カードを{{Value1}}枚引く。"
   },
   "ReimuHuashan": {
     "Name": "指導を受ける",
-    "Description": "手札のカードを1枚<h>廃棄</h>し、<Power /><Value2 />を得る。<br />この戦闘で初めて<h>能力</h>カードをこの効果で<h>廃棄</h>した場合、更に最大ライフを<Value1 />増やす。",
-    "Description_1.6.1": "次の戦闘開始時に<SelfName />を廃棄し、<h>火力</h><Value1 />を得る。<br />全ての<SelfName />の効果は各戦闘で1回しか発動しない。"
+    "Description": "手札のカードを1枚<h>廃棄</h>し、<Power />{{Value2}}を得る。<br />この戦闘で初めて<h>能力</h>カードをこの効果で<h>廃棄</h>した場合、更に最大ライフを{{Value1}}増やす。",
+    "Description_1.6.1": "次の戦闘開始時に<SelfName />を廃棄し、<h>火力</h>{{Value1}}を得る。<br />全ての<SelfName />の効果は各戦闘で1回しか発動しない。"
   },
   "AutoQumobang": {
     "Name": "暴れるお祓い棒",
-    "Description": "<h>手札効果</h>：ターン開始時、カードを<Value1 />枚引く。<br />この効果を<Value2 />回発動された後、このカードを<h>廃棄</h>する。",
-    "Description_1.6.1": "<h>手札に加わった時</h>：<SelfName />を<h>廃棄</h>する。以降の<Value2 />ターンの間ドローフェイズに追加でカードを<Value1 />枚引く。"
+    "Description": "<h>手札効果</h>：ターン開始時、カードを{{Value1}}枚引く。<br />この効果を{{Value2}}回発動された後、このカードを<h>廃棄</h>する。",
+    "Description_1.6.1": "<h>手札に加わった時</h>：<SelfName />を<h>廃棄</h>する。以降の{{Value2}}ターンの間ドローフェイズに追加でカードを{{Value1}}枚引く。"
   },
   "Qingshan": {
     "Name": "人間到る処青山あり",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />手札にある<h>厄災</h>または状態異常カードを<Value1 />枚廃棄する。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />手札にある<h>厄災</h>または状態異常カードを{{Value1}}枚廃棄する。"
   },
   "ReimuEvilTerminator": {
     "Name": "妖怪退治の専門家",
-    "Description": "敵を1体倒す度、<Mana />を得る。<br /><h>庇護</h><Value1 />を得る。"
+    "Description": "敵を1体倒す度、<Mana />を得る。<br /><h>庇護</h>{{Value1}}を得る。"
   },
   "GapLady": {
     "Name": "隙間女",
-    "Description": "ライフを<Value1 />失う。<br /><Mana />を得る。<br />カードを<Value2 />枚引く。"
+    "Description": "ライフを{{Value1}}失う。<br /><Mana />を得る。<br />カードを{{Value2}}枚引く。"
   },
   "ChunseXiaojing": {
     "Name": "春色小径",
-    "Description": "<Mana />を得る。<br />カード<Value1 />枚を引く。<br /><h>オーバードラフト</h><Value2 />。"
+    "Description": "<Mana />を得る。<br />カード{{Value1}}枚を引く。<br /><h>オーバードラフト</h>{{Value2}}。"
   },
   "ReimuSakura": {
     "Name": "夢想桜花封印",
-    "Description": "敵全体に<Damage />ダメージを与える。<br />ライフを<Value1 />回復する。<br /><h>成長</h>：この戦闘中、コストを<Mana />減らす。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br />ライフを{{Value1}}回復する。<br /><h>成長</h>：この戦闘中、コストを<Mana />減らす。"
   },
   "SenluoJiejie": {
     "Name": "森羅結界",
-    "Description": "<Shield /><h>バリア</h>を得る。<br />次の自分のターンの開始時、<PlayerName />の<h>バリア</h>を0にし、減らした数値分のダメージを敵全体に与える。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br />次の自分のターンの開始時、<PlayerName />の<h>バリア</h>を0にし、減らした数値分のダメージを敵全体に与える。"
   },
   "YinyangQueen": {
     "Name": "本物の勾玉職人、魅須丸",
-    "PassiveDescription": "<h>ブロック</h>と<h>バリア</h>を<Value2 />ずつ得る。",
-    "ActiveDescription": "ランダムな<h>虹龍陰陽玉</h>を<Value1 />枚手札に加える。",
-    "UltimateDescription": "全ての<h>陰陽玉カード</h>の効果の基本値を<he>1</he>倍分増加させる。ランダムな<h>虹龍陰陽玉</h>を<Value1 />枚手札に加える。"
+    "PassiveDescription": "<h>ブロック</h>と<h>バリア</h>を{{Value2}}ずつ得る。",
+    "ActiveDescription": "ランダムな<h>虹龍陰陽玉</h>を{{Value1}}枚手札に加える。",
+    "UltimateDescription": "全ての<h>陰陽玉カード</h>の効果の基本値を<he>1</he>倍分増加させる。ランダムな<h>虹龍陰陽玉</h>を{{Value1}}枚手札に加える。"
   },
   "ShuihuoCard": {
     "Name": "水火玉",
-    "Description": "<Damage />ダメージを与える。<br /><Block /><h>ブロック</h>を得る。<br />このカードが<h>保留</h>されるたびに、戦闘終了までダメージと<h>ブロック</h>を<Value1 />増加。"
+    "Description": "{{Damage}}ダメージを与える。<br />{{Block}}<h>ブロック</h>を得る。<br />このカードが<h>保留</h>されるたびに、戦闘終了までダメージと<h>ブロック</h>を{{Value1}}増加。"
   },
   "FengleiCard": {
     "Name": "風雷玉",
-    "Description": "敵全体に<Damage />ダメージを<Value1 />回与える。"
+    "Description": "敵全体に{{Damage}}ダメージを{{Value1}}回与える。"
   },
   "ShanyuCard": {
     "Name": "山雨玉",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><Shield /><h>バリア</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />{{Shield}}<h>バリア</h>を得る。"
   },
   "MarisaAttackB": {
     "Name": "イリュージョンレーザー",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "MarisaBlockR": {
     "Name": "ブルームディフェンス",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "MarisaAttackR": {
     "Name": "スターインパクト",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "MarisaBlockB": {
     "Name": "スターダストディフェンス",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "CraftPotion": {
     "Name": "ポーション錬成",
-    "Description": "<h>ポーション</h>を<Value1 />枚山札に加える。<br />カードを<Value2 />枚引く。",
-    "UpgradedDescription": "<h>ポーション</h>を<Value1 />枚山札に加える。<br />カードを<Value2 />枚引く。<br /><h>初見</h>：追加でカードを1枚引く。"
+    "Description": "<h>ポーション</h>を{{Value1}}枚山札に加える。<br />カードを{{Value2}}枚引く。",
+    "UpgradedDescription": "<h>ポーション</h>を{{Value1}}枚山札に加える。<br />カードを{{Value2}}枚引く。<br /><h>初見</h>：追加でカードを1枚引く。"
   },
   "RedLaser": {
     "Name": "バーニングレーザー",
-    "Description": "<Damage />ダメージを与える。<br /><h>オーバードライブ<Value2 /></h>：代わりに<UpgradeDamage />ダメージを<AttackTimes />回与え、<h>弱体</h><Value1 />を与える。",
-    "UpgradedDescription": "<Damage />ダメージを<AttackTimes />回与える。<br /><h>弱体</h><Value1 />を与える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>オーバードライブ{{Value2}}</h>：代わりに{{UpgradeDamage}}ダメージを{{AttackTimes}}回与え、<h>弱体</h>{{Value1}}を与える。",
+    "UpgradedDescription": "{{Damage}}ダメージを{{AttackTimes}}回与える。<br /><h>弱体</h>{{Value1}}を与える。"
   },
   "Potion": {
     "Name": "ポーション",
-    "Description": "<h>手札に加わった時</h>：<Mana />を得る。ランダムな敵に<Damage />ダメージを与え、このカードを<h>廃棄</h>する。"
+    "Description": "<h>手札に加わった時</h>：<Mana />を得る。ランダムな敵に{{Damage}}ダメージを与え、このカードを<h>廃棄</h>する。"
   },
   "SatelliteIllusion": {
     "Name": "サテライトイリュージョン",
-    "Description": "<Damage />ダメージを与える。<br /><h>星占い</h>を<Value1 />枚手札に加える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>星占い</h>を{{Value1}}枚手札に加える。"
   },
   "DropBook": {
     "Name": "逆張り",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>星占い</h>を<Value1 />枚手札に加える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>星占い</h>を{{Value1}}枚手札に加える。"
   },
   "MarisaDraw": {
     "Name": "臨機応変",
-    "Description": "カードを<Value1 />枚引く。<br /><PlayerName />が<h>バースト</h>状態の時、<Mana />を得る。"
+    "Description": "カードを{{Value1}}枚引く。<br /><PlayerName />が<h>バースト</h>状態の時、<Mana />を得る。"
   },
   "DarkSatellite": {
     "Name": "ピッチダークサテライト",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />この戦闘中、このカードの前にプレイしたカードが色に黒を含んでいた場合、カード<Value1 />枚を引く。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />この戦闘中、このカードの前にプレイしたカードが色に黒を含んでいた場合、カード{{Value1}}枚を引く。"
   },
   "MarisaEat": {
     "Name": "ドカ食い",
-    "Description": "<h>集中</h><Value1 />を得る。<br />ライフを<Value2 />回復する。"
+    "Description": "<h>集中</h>{{Value1}}を得る。<br />ライフを{{Value2}}回復する。"
   },
   "ReadyForBurst": {
     "Name": "チャージ",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>チャージ</h><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>チャージ</h>{{Value1}}を得る。"
   },
   "BulletStudy": {
     "Name": "ダンマクノート",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>オーバードライブ<Value2 /></h>：<Shield /><h>バリア</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>オーバードライブ{{Value2}}</h>：{{Shield}}<h>バリア</h>を得る。"
   },
   "AsteroidBelt": {
     "Name": "アステロイドベルト",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br />この戦闘中、このカードの前にプレイしたカードの色が赤を含む場合、<h>チャージ</h><Value2 />を得る。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br />この戦闘中、このカードの前にプレイしたカードの色が赤を含む場合、<h>チャージ</h>{{Value2}}を得る。"
   },
   "HuojianSaoba": {
     "Name": "ロケットブルーム",
-    "Description": "<h>グレイズ</h><Value1 />を得る。<br /><h>チャージ</h><Value2 />を得る。"
+    "Description": "<h>グレイズ</h>{{Value1}}を得る。<br /><h>チャージ</h>{{Value2}}を得る。"
   },
   "JinjiBlock": {
     "Name": "エマージェンシーディフェンス",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "Alioth": {
     "Name": "アリオト",
-    "Description": "<h>占術</h><Scry />。<br />カードを<Value1 />枚引く。<br /><h>チャージ</h><Value2 />を得る。"
+    "Description": "<h>占術</h>{{Scry}}。<br />カードを{{Value1}}枚引く。<br /><h>チャージ</h>{{Value2}}を得る。"
   },
   "ScryAttack": {
     "Name": "ナビゲーションスター",
-    "Description": "<Damage />ダメージを与える。<br /><h>占術</h>を行うたび、捨て札からこのカードを手札に加える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>占術</h>を行うたび、捨て札からこのカードを手札に加える。"
   },
   "MarisaSteal": {
     "Name": "借りてくぜ",
-    "Description": "<h>幻虹</h>を<Value1 />枚手札に加える。<br /><h>オーバードラフト</h><Value2 />。",
-    "UpgradedDescription": "<h>幻虹</h>を<Value1 />枚手札に加える。"
+    "Description": "<h>幻虹</h>を{{Value1}}枚手札に加える。<br /><h>オーバードラフト</h>{{Value2}}。",
+    "UpgradedDescription": "<h>幻虹</h>を{{Value1}}枚手札に加える。"
   },
   "NightSeeStar": {
     "Name": "スターゲイジング",
-    "Description": "<h>占術</h><Scry />。<br />カードを<Value1 />枚引く。"
+    "Description": "<h>占術</h>{{Scry}}。<br />カードを{{Value1}}枚引く。"
   },
   "ScryBlock": {
     "Name": "計画通り",
-    "Description": "<h>占術</h>を行うたび、<PlayerName />は<Value1 /><h>ブロック</h>を得る。"
+    "Description": "<h>占術</h>を行うたび、<PlayerName />は{{Value1}}<h>ブロック</h>を得る。"
   },
   "ShibaiChanwu": {
     "Name": "失敗の産物",
-    "Description": "<h>ポーション</h>を<Value1 />枚山札に加える。<br /><h>暗闇</h>を<Value2 />枚手札に加える。"
+    "Description": "<h>ポーション</h>を{{Value1}}枚山札に加える。<br /><h>暗闇</h>を{{Value2}}枚手札に加える。"
   },
   "ShinningPotion": {
     "Name": "ヤコウタケ",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>ポーション</h>を1枚山札に加える。<br /><h>オーバードライブ<Value2 /></h>：代わりに<Value1 />枚加える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>ポーション</h>を1枚山札に加える。<br /><h>オーバードライブ{{Value2}}</h>：代わりに{{Value1}}枚加える。"
   },
   "ShiningPotion": {
     "Name": "ヤコウタケ",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>ポーション</h>を1枚山札に加える。<br /><h>オーバードライブ<Value2 /></h>：代わりに<Value1 />枚加える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>ポーション</h>を1枚山札に加える。<br /><h>オーバードライブ{{Value2}}</h>：代わりに{{Value1}}枚加える。"
   },
   "Yinhe": {
     "Name": "銀河",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />このカードが<h>保留</h>されるたびに、戦闘終了まで<h>ブロック</h><Value1 />増加。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />このカードが<h>保留</h>されるたびに、戦闘終了まで<h>ブロック</h>{{Value1}}増加。"
   },
   "StarSky": {
     "Name": "ブライトスターリースカイ",
-    "Description": "<h>チャージ</h><Value1 />を得る。"
+    "Description": "<h>チャージ</h>{{Value1}}を得る。"
   },
   "PoisonPotion": {
     "Name": "魔女の大釜",
-    "Description": "<h>ポーション</h>は命中した敵に<h>毒</h><Value1 />を与える。<br /><h>ポーション</h>を<Value2 />枚山札に加える。"
+    "Description": "<h>ポーション</h>は命中した敵に<h>毒</h>{{Value1}}を与える。<br /><h>ポーション</h>を{{Value2}}枚山札に加える。"
   },
   "LearnAstrology": {
     "Name": "天文研修",
@@ -441,19 +441,19 @@
   },
   "PotionJungle": {
     "Name": "蛍光の森",
-    "Description": "<PlayerName />のターン終了時、<h>ポーション</h>を<Value1 />枚捨て札に加える。"
+    "Description": "<PlayerName />のターン終了時、<h>ポーション</h>を{{Value1}}枚捨て札に加える。"
   },
   "AccuracyLaser": {
     "Name": "ダイレクティドレイザー",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br />このカードが<h>保留</h>されるたびに、戦闘終了までコストを<Mana />減らす。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br />このカードが<h>保留</h>されるたびに、戦闘終了までコストを<Mana />減らす。"
   },
   "RainbowStar": {
     "Name": "レインボースターインパクト",
-    "Description": "<Damage />ダメージを与える。<br /><h><Mana1 />につき</h>：ダメージが<Value1 />増加。<br /><h><ManaP />につき</h>：ダメージが<Value2 />増加。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h><Mana1 />につき</h>：ダメージが{{Value1}}増加。<br /><h><ManaP />につき</h>：ダメージが{{Value2}}増加。"
   },
   "WinterWarm": {
     "Name": "冬日和",
-    "Description": "手札のカードを最大<Value1 />枚まで<h>廃棄</h>する。<h>廃棄</h>した枚数と同じ数の<h>集中</h>を得る。<br />カードを<Value2 />枚引く。"
+    "Description": "手札のカードを最大{{Value1}}枚まで<h>廃棄</h>する。<h>廃棄</h>した枚数と同じ数の<h>集中</h>を得る。<br />カードを{{Value2}}枚引く。"
   },
   "CollectionDefense": {
     "Name": "山の如し",
@@ -462,63 +462,63 @@
   },
   "BurstDraw": {
     "Name": "スピードバトル",
-    "Description": "<h>バースト</h>発生時、カードを<Value1 />枚引く。"
+    "Description": "<h>バースト</h>発生時、カードを{{Value1}}枚引く。"
   },
   "StarFantasy": {
     "Name": "スターダストレヴァリエ",
-    "Description": "<Damage />ダメージを与える。<br />このカードが<h>保留</h>されるたびに、戦闘終了までダメージ<Value1 />増加。"
+    "Description": "{{Damage}}ダメージを与える。<br />このカードが<h>保留</h>されるたびに、戦闘終了までダメージ{{Value1}}増加。"
   },
   "StarShower": {
     "Name": "スターダスト・シャワー",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><PlayerName />が<h>チャージ</h>を持っていない場合、<h>チャージ</h><Value2 />を得る。そうでない場合<h>チャージ</h><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><PlayerName />が<h>チャージ</h>を持っていない場合、<h>チャージ</h>{{Value2}}を得る。そうでない場合<h>チャージ</h>{{Value1}}を得る。"
   },
   "MarisaHoldCard": {
     "Name": "勿体無い",
-    "Description": "手札を<Value1 />枚まで選び、1ターン<h>保留</h>する。<br /><Block /><h>ブロック</h>を得る。"
+    "Description": "手札を{{Value1}}枚まで選び、1ターン<h>保留</h>する。<br />{{Block}}<h>ブロック</h>を得る。"
   },
   "ThrowBigStar": {
     "Name": "レッドドワーフ・エクスプロージョン",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><h>オーバードライブ<Value2 /></h>：代わりにダメージを2回与える。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><h>オーバードライブ{{Value2}}</h>：代わりにダメージを2回与える。"
   },
   "FireUpBagualu": {
     "Name": "イグニッション",
-    "Description": "<h>チャージ</h><Value1 />を得る。<br /><h>火力</h><Value2 />を得る。<br />火力増加効果は<h>バースト</h>の影響を受ける。"
+    "Description": "<h>チャージ</h>{{Value1}}を得る。<br /><h>火力</h>{{Value2}}を得る。<br />火力増加効果は<h>バースト</h>の影響を受ける。"
   },
   "ShootMoon": {
     "Name": "シュート・ザ・ムーン",
-    "Description": "<Damage />ダメージを<AttackTimes />回与える。<br /><h>オーバードライブ<Value2 /></h>：<h>グレイズ</h><Value1 />を得る。"
+    "Description": "{{Damage}}ダメージを{{AttackTimes}}回与える。<br /><h>オーバードライブ{{Value2}}</h>：<h>グレイズ</h>{{Value1}}を得る。"
   },
   "RunAway": {
     "Name": "やり逃げ",
-    "Description": "手札をすべて捨て、捨てたカードの<h>臨時コスト</h>を<Mana />減らす。<br /><h>グレイズ</h><Value1 />を得る。",
-    "UpgradedDescription": "手札をすべて捨て、捨てたカードの<h>臨時コスト</h>を<Mana />減らす。<br /><h>グレイズ</h><Value1 />を得る。<br />カードを<Value2 />枚引く。"
+    "Description": "手札をすべて捨て、捨てたカードの<h>臨時コスト</h>を<Mana />減らす。<br /><h>グレイズ</h>{{Value1}}を得る。",
+    "UpgradedDescription": "手札をすべて捨て、捨てたカードの<h>臨時コスト</h>を<Mana />減らす。<br /><h>グレイズ</h>{{Value1}}を得る。<br />カードを{{Value2}}枚引く。"
   },
   "MixAndShake": {
     "Name": "花火の調合",
-    "Description": "敵全体に<Damage />ダメージを与える。<br />山札と捨て札にある<h>ポーション</h>1枚につき、ダメージ<Value1 />増加。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br />山札と捨て札にある<h>ポーション</h>1枚につき、ダメージ{{Value1}}増加。"
   },
   "WizardStudy": {
     "Name": "マジックコンバーター",
-    "Description": "<h>火力</h><Value1 />を得る。<br /><h>霊力</h><Value1 />を得る。<br />ターンの最初にプレイするカードのコストを<Mana />増加。"
+    "Description": "<h>火力</h>{{Value1}}を得る。<br /><h>霊力</h>{{Value1}}を得る。<br />ターンの最初にプレイするカードのコストを<Mana />増加。"
   },
   "ExilePotion": {
     "Name": "リサイクル",
-    "Description": "手札からカードを<Value1 />枚まで選び<h>廃棄</h>する。<br /><h>廃棄</h>した枚数分だけ<h>ポーション</h>を捨て札に加える。",
-    "UpgradedDescription": "手札、山札、または捨て札からカードを<Value1 />枚まで選び、<h>廃棄</h>する。<br /><h>廃棄</h>した枚数分だけ<h>ポーション</h>を捨て札に加える。"
+    "Description": "手札からカードを{{Value1}}枚まで選び<h>廃棄</h>する。<br /><h>廃棄</h>した枚数分だけ<h>ポーション</h>を捨て札に加える。",
+    "UpgradedDescription": "手札、山札、または捨て札からカードを{{Value1}}枚まで選び、<h>廃棄</h>する。<br /><h>廃棄</h>した枚数分だけ<h>ポーション</h>を捨て札に加える。"
   },
   "EventHorizon": {
     "Name": "イベント・ホライゾン",
     "Description": "<h>バースト</h>状態になる。<br />次の<PlayerName />のターン、<PlayerName />に即死ダメージを与える。",
-    "UpgradedDescription": "<h>バースト</h>状態になる。<br /><h>臨時火力</h><Value1 />を得る。<br />次の<PlayerName />のターン、<PlayerName />に即死ダメージを与える。"
+    "UpgradedDescription": "<h>バースト</h>状態になる。<br /><h>臨時火力</h>{{Value1}}を得る。<br />次の<PlayerName />のターン、<PlayerName />に即死ダメージを与える。"
   },
   "PotionDefense": {
     "Name": "伴星飛行",
-    "Description": "<Shield /><h>バリア</h>を得る。<br />このターン、<h>ポーション</h>の効果が発動するたびに、<Value1 /><h>バリア</h>を得る。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br />このターン、<h>ポーション</h>の効果が発動するたびに、{{Value1}}<h>バリア</h>を得る。"
   },
   "UpgradePotion": {
     "Name": "ポーションの精錬",
-    "Description": "<h>ポーション</h>を<Value2 />枚山札に加える。<br /><h>ポーション</h>の基礎ダメージを<Value1 />増加。",
-    "UpgradedDescription": "<h>ポーション</h>を<Value2 />枚山札に加える。<br /><h>ポーション</h>の基礎ダメージを<Value1 />増加。<br /><PlayerName />のターン終了時、山札と捨て札にある<h>ポーション</h>のダメージを<Value1 />増加。"
+    "Description": "<h>ポーション</h>を{{Value2}}枚山札に加える。<br /><h>ポーション</h>の基礎ダメージを{{Value1}}増加。",
+    "UpgradedDescription": "<h>ポーション</h>を{{Value2}}枚山札に加える。<br /><h>ポーション</h>の基礎ダメージを{{Value1}}増加。<br /><PlayerName />のターン終了時、山札と捨て札にある<h>ポーション</h>のダメージを{{Value1}}増加。"
   },
   "OpenUniverse": {
     "Name": "オープンユニバース",
@@ -526,67 +526,67 @@
   },
   "SuperNova": {
     "Name": "スーパーノヴァ",
-    "Description": "<Mana />を得る。<br />山札からランダムな<Value1 />枚の攻撃カードを手札に加える。"
+    "Description": "<Mana />を得る。<br />山札からランダムな{{Value1}}枚の攻撃カードを手札に加える。"
   },
   "RedGiantStar": {
     "Name": "レッドジャイアント・ノヴァ",
-    "Description": "<Damage />ダメージを与える。<br /><h>オーバードライブ<Value2 /></h>：<h>火焔</h>を1枚手札に加える。",
-    "UpgradedDescription": "<Damage />ダメージを与える。<br /><h>オーバードライブ<Value2 /></h>：<h>幻虹</h>を1枚手札に加える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>オーバードライブ{{Value2}}</h>：<h>火焔</h>を1枚手札に加える。",
+    "UpgradedDescription": "{{Damage}}ダメージを与える。<br /><h>オーバードライブ{{Value2}}</h>：<h>幻虹</h>を1枚手札に加える。"
   },
   "SolarSystem": {
     "Name": "太陽系儀",
-    "Description": "ターン開始時に、<PlayerName />が<h>チャージ</h><Value1 />を得る。"
+    "Description": "ターン開始時に、<PlayerName />が<h>チャージ</h>{{Value1}}を得る。"
   },
   "FinalSpark": {
     "Name": "ファイナルスパーク",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><h>充填</h>：<Mana />を得る。",
-    "UpgradedDescription": "敵全体に<Damage />ダメージを与える。<br /><PlayerName />が<h>バースト</h>状態になる時、このカードを捨て札から手札に加える。<br /><h>充填</h>：<Mana />を得る。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><h>充填</h>：<Mana />を得る。",
+    "UpgradedDescription": "敵全体に{{Damage}}ダメージを与える。<br /><PlayerName />が<h>バースト</h>状態になる時、このカードを捨て札から手札に加える。<br /><h>充填</h>：<Mana />を得る。"
   },
   "HuoliQuankai": {
     "Name": "火力全開",
-    "Description": "<h>バースト</h>のダメージボーナスが3倍になる。<br /><h>チャージ</h><Value1 />を得る。",
+    "Description": "<h>バースト</h>のダメージボーナスが3倍になる。<br /><h>チャージ</h>{{Value1}}を得る。",
     "UpgradedDescription": "<h>バースト</h>のダメージボーナスが3倍になる。<br /><PlayerName />が<h>バースト</h>状態になる。"
   },
   "MasterOfCollection": {
     "Name": "アイテムコレクター",
-    "Description": "手札からカードを<Value2 />枚まで選び、<h>保留</h>を与える。<br />カードを<h>保留</h>する度、そのカードのマナコストを戦闘終了時までランダムに<Value1 />つ減らす。"
+    "Description": "手札からカードを{{Value2}}枚まで選び、<h>保留</h>を与える。<br />カードを<h>保留</h>する度、そのカードのマナコストを戦闘終了時までランダムに{{Value1}}つ減らす。"
   },
   "ChargingPotion": {
     "Name": "元素放射",
-    "Description": "<h>ポーション</h>をプレイする度、<h>チャージ</h><Value1 />を得る。<br /><h>ポーション</h>を<Value2 />枚手札に加える。"
+    "Description": "<h>ポーション</h>をプレイする度、<h>チャージ</h>{{Value1}}を得る。<br /><h>ポーション</h>を{{Value2}}枚手札に加える。"
   },
   "StarlightTaifengSummoner": {
     "Name": "アンリミテッドスターライト",
-    "Description": "<h>スターライトタイフーン</h>を一枚山札に加える。<br /><h><Mana />につき</h>：それのダメージを与える回数を+1する。<br /><h><ManaR />につき</h>：それのダメージを<Value1 />増やす。",
-    "UpgradedDescription": "<h>スターライトタイフーン</h>を一枚山札の一番上に置く。<br /><h><Mana />につき</h>：それのダメージを与える回数を+1する。<br /><h><ManaR />につき</h>：それのダメージを<Value1 />増やす。"
+    "Description": "<h>スターライトタイフーン</h>を一枚山札に加える。<br /><h><Mana />につき</h>：それのダメージを与える回数を+1する。<br /><h><ManaR />につき</h>：それのダメージを{{Value1}}増やす。",
+    "UpgradedDescription": "<h>スターライトタイフーン</h>を一枚山札の一番上に置く。<br /><h><Mana />につき</h>：それのダメージを与える回数を+1する。<br /><h><ManaR />につき</h>：それのダメージを{{Value1}}増やす。"
   },
   "StarlightTaifeng": {
     "Name": "スターライトタイフーン",
-    "Description": "<Damage />ダメージを<Value1 />回与える。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。"
   },
   "FindCollection": {
     "Name": "リモートサポート",
-    "Description": "<Value1 />枚のランダムな<PlayerName />専用でないカードから1枚選び、手札に加える。それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>、<h>虚無</h>を持つ。"
+    "Description": "{{Value1}}枚のランダムな<PlayerName />専用でないカードから1枚選び、手札に加える。それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>、<h>虚無</h>を持つ。"
   },
   "WhiteLaser": {
     "Name": "ラジエーションレーザー",
-    "Description": "<Damage />ダメージを与える。<br /><Shield /><h>バリア</h>を得る。（この効果は<h>バースト</h>による補正を受ける。）"
+    "Description": "{{Damage}}ダメージを与える。<br />{{Shield}}<h>バリア</h>を得る。（この効果は<h>バースト</h>による補正を受ける。）"
   },
   "BlazingStar": {
     "Name": "ブレイジングスター",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>ブロック保留</h>。<br /><PlayerName />はターンを終了し、追加ターンを得る。<br /><h>時間制限</h><Mana />。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>ブロック保留</h>。<br /><PlayerName />はターンを終了し、追加ターンを得る。<br /><h>時間制限</h><Mana />。"
   },
   "SplitPotion": {
     "Name": "膨張剤",
-    "Description": "<h>ポーション</h>は追加で一体多くの敵にダメージを与えるようになる。<br /><h>ポーション</h>を<Value1 />枚山札に加える。"
+    "Description": "<h>ポーション</h>は追加で一体多くの敵にダメージを与えるようになる。<br /><h>ポーション</h>を{{Value1}}枚山札に加える。"
   },
   "IceSpark": {
     "Name": "凍結レーザー",
-    "Description": "敵全体に<Damage />ダメージを与え、<h>冷気</h>を与える。"
+    "Description": "敵全体に{{Damage}}ダメージを与え、<h>冷気</h>を与える。"
   },
   "ColdPotion": {
     "Name": "冷却剤",
-    "Description": "<h>ポーション</h>は敵に<h>冷気</h>を与えるようになる。<br /><h>ポーション</h>を<Value1 />枚山札に加える。"
+    "Description": "<h>ポーション</h>は敵に<h>冷気</h>を与えるようになる。<br /><h>ポーション</h>を{{Value1}}枚山札に加える。"
   },
   "ChargingToMana": {
     "Name": "エネルギー変換",
@@ -598,116 +598,116 @@
   },
   "PatchouliFriend": {
     "Name": "七曜の錬金術師、パチュリー",
-    "PassiveDescription": "ランダムな<PassiveColor />個のマナを<h>彩色</h>マナに変換する。",
-    "ActiveDescription": "<h>火力</h><Value1 />と<h>霊力</h><Value1 />を得る。<Power /><P />を得る。",
-    "Active2Description": "<h>ポーション</h>を<Value2 />枚手札に加える。"
+    "PassiveDescription": "ランダムな{{PassiveColor}}個のマナを<h>彩色</h>マナに変換する。",
+    "ActiveDescription": "<h>火力</h>{{Value1}}と<h>霊力</h>{{Value1}}を得る。<Power />{{P}}を得る。",
+    "Active2Description": "<h>ポーション</h>を{{Value2}}枚手札に加える。"
   },
   "MoguMaster": {
     "Name": "キノコの専門家",
-    "Description": "<Value1 /> 枚のランダムな<h>キノコ</h>から<Value2 />枚を選び、手札に加える。"
+    "Description": "{{Value1}} 枚のランダムな<h>キノコ</h>から{{Value2}}枚を選び、手札に加える。"
   },
   "RedMogu": {
     "Name": "テングタケ",
-    "Description": "<h>毒</h><Value1 />を与える。"
+    "Description": "<h>毒</h>{{Value1}}を与える。"
   },
   "GreenMogu": {
     "Name": "ワサビタケ",
-    "Description": "<h>ポーション</h>を<Value1 />枚山札に加える。"
+    "Description": "<h>ポーション</h>を{{Value1}}枚山札に加える。"
   },
   "BlueMogu": {
     "Name": "スカイブルーマッシュルーム",
-    "Description": "カードを<Value1 />枚引く。"
+    "Description": "カードを{{Value1}}枚引く。"
   },
   "PurpleMogu": {
     "Name": "ウラムラサキ",
-    "Description": "体力を<Value1 />回復する。"
+    "Description": "体力を{{Value1}}回復する。"
   },
   "JungleMaster": {
     "Name": "森の住民",
-    "Description": "<h>戦闘開始時</h>：<SelfName />を廃棄し、<Value1 /><h>バリア</h>を得る。"
+    "Description": "<h>戦闘開始時</h>：<SelfName />を廃棄し、{{Value1}}<h>バリア</h>を得る。"
   },
   "ManaJungle": {
     "Name": "森林探検",
-    "Description": "このカードが手札に加えられた時、<Value1 />枚の<h>幻虹</h>を手札に加え、<SelfName />を<h>廃棄</h>する。"
+    "Description": "このカードが手札に加えられた時、{{Value1}}枚の<h>幻虹</h>を手札に加え、<SelfName />を<h>廃棄</h>する。"
   },
   "SakuyaAttackW": {
     "Name": "フェイント投げ",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "SakuyaBlockU": {
     "Name": "危険予知",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "SakuyaAttackU": {
     "Name": "トランプ射撃",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "SakuyaBlockW": {
     "Name": "黒鍵パリィ",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "KnifeBounce": {
     "Name": "跳弾するナイフ",
-    "UpgradedDescription_1.5.1": "<Damage />ダメージを与える。<br /><h>ロックオン</h><Value2 />を与える。<br /><h>投げナイフ</h>を<Value1 />枚手札に加える。",
-    "Description": "<Damage />ダメージを与える。<br /><h>投げナイフ</h>を<Value1 />枚手札に加える。"
+    "UpgradedDescription_1.5.1": "{{Damage}}ダメージを与える。<br /><h>ロックオン</h>{{Value2}}を与える。<br /><h>投げナイフ</h>を{{Value1}}枚手札に加える。",
+    "Description": "{{Damage}}ダメージを与える。<br /><h>投げナイフ</h>を{{Value1}}枚手札に加える。"
   },
   "SakuyaSnow": {
     "Name": "降雪決行",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>投げナイフ</h>を<Value1 />枚手札に加える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>投げナイフ</h>を{{Value1}}枚手札に加える。"
   },
   "Lijian": {
     "Name": "離剣乱舞",
-    "Description": "<Damage />ダメージを与える。<br />カードを<Value1 />枚引く。<br />このカードが手札に加えられる度、戦闘終了までこのカードのコストを<Mana />減らす。"
+    "Description": "{{Damage}}ダメージを与える。<br />カードを{{Value1}}枚引く。<br />このカードが手札に加えられる度、戦闘終了までこのカードのコストを<Mana />減らす。"
   },
   "PrivateVision": {
     "Name": "プライベートヴィジョン",
-    "Description": "手札を1枚捨てる。<br /><h>グレイズ</h><Value1 />を得る。",
-    "UpgradedDescription": "手札を1枚捨てる。<br /><h>グレイズ</h><Value1 />を得る。<br /><h>反射</h><Value2 />を得る。"
+    "Description": "手札を1枚捨てる。<br /><h>グレイズ</h>{{Value1}}を得る。",
+    "UpgradedDescription": "手札を1枚捨てる。<br /><h>グレイズ</h>{{Value1}}を得る。<br /><h>反射</h>{{Value2}}を得る。"
   },
   "Knife": {
     "Name": "投げナイフ",
-    "Description": "<Damage />ダメージを与える。<br /><SelfName />が使用される以外の方法で手札を離れた時、ライフが最も少ない敵に<Value1 />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><SelfName />が使用される以外の方法で手札を離れた時、ライフが最も少ない敵に{{Value1}}ダメージを与える。"
   },
   "SakuyaZeroDefense": {
     "Name": "ディフレクション",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "Dejavu": {
     "Name": "デジャヴ",
-    "Description": "手札のカードを最大<Value1 />枚まで選び山札の一番上に置く。<br />カードを<Value1 />枚引く。<br /><Mana />を得る。"
+    "Description": "手札のカードを最大{{Value1}}枚まで選び山札の一番上に置く。<br />カードを{{Value1}}枚引く。<br /><Mana />を得る。"
   },
   "CoolMaid": {
     "Name": "瀟洒なメイド",
-    "Description": "<h>投げナイフ</h>を<Value1 />枚手札に加える。<br /><Mana />を得る。"
+    "Description": "<h>投げナイフ</h>を{{Value1}}枚手札に加える。<br /><Mana />を得る。"
   },
   "SakuyaTwiceAttack": {
     "Name": "ルミネスリコシェ",
-    "Description": "敵全体に<Damage />ダメージを<Value1 />回与える。<br /><h>投げナイフ</h>を<Value2 />枚捨て札に加える。"
+    "Description": "敵全体に{{Damage}}ダメージを{{Value1}}回与える。<br /><h>投げナイフ</h>を{{Value2}}枚捨て札に加える。"
   },
   "SakuyaGoOut": {
     "Name": "準備",
-    "Description": "カードを<Value1 />枚引く。<br />手札を<Value1 />枚捨てる。<br /><Mana />を得る。"
+    "Description": "カードを{{Value1}}枚引く。<br />手札を{{Value1}}枚捨てる。<br /><Mana />を得る。"
   },
   "SakuyaWeak": {
     "Name": "拘束時間",
-    "Description": "<h>脱力</h><Value1 />を与える。<br /><Mana />を得る。"
+    "Description": "<h>脱力</h>{{Value1}}を与える。<br /><Mana />を得る。"
   },
   "TimeAuraAttack": {
     "Name": "空間幻術",
-    "Description": "<Damage />ダメージを与える。<br /><h>タイムパルス</h><Value1 />を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>タイムパルス</h>{{Value1}}を得る。"
   },
   "SakuyaTea": {
     "Name": "ティータイム",
-    "Description": "カードを<Value1 />枚引く。<br /><h>初見</h>：ライフを<Value2 />回復し、戦闘終了までこのカードのコストを<Mana />減らす。"
+    "Description": "カードを{{Value1}}枚引く。<br /><h>初見</h>：ライフを{{Value2}}回復し、戦闘終了までこのカードのコストを<Mana />減らす。"
   },
   "DefenseDraw": {
     "Name": "月相",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />カードを<Value1 />枚引く。<br />このカードが手札に加えられる度、戦闘終了までこのカードのコストを<Mana />減らす。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />カードを{{Value1}}枚引く。<br />このカードが手札に加えられる度、戦闘終了までこのカードのコストを<Mana />減らす。"
   },
   "AttackMagic": {
     "Name": "弾幕手品",
-    "Description": "<Damage />ダメージを与える。<br />カードを<Value1 />枚引く。<br /><h>投げナイフ</h>を<Value2 />枚手札に加える。",
-    "Description_1.6.0": "<Damage />ダメージを与える。<br />カードを<Value1 />枚まで捨て、同じ数のカードを引く。"
+    "Description": "{{Damage}}ダメージを与える。<br />カードを{{Value1}}枚引く。<br /><h>投げナイフ</h>を{{Value2}}枚手札に加える。",
+    "Description_1.6.0": "{{Damage}}ダメージを与える。<br />カードを{{Value1}}枚まで捨て、同じ数のカードを引く。"
   },
   "SakuyaSleep": {
     "Name": "一休み",
@@ -716,76 +716,76 @@
   },
   "CleanRoom": {
     "Name": "部屋掃除",
-    "Description": "手札を1枚捨てる。カードを<Value1 />枚引く。<br />手札のランダムなカード<Value2 />枚を戦闘終了まで<h>アップグレード</h>する。<br />このカードの効果で<h>投げナイフ</h>を捨てていたなら代わりに手札のカードを全て<h>アップグレード</h>する。"
+    "Description": "手札を1枚捨てる。カードを{{Value1}}枚引く。<br />手札のランダムなカード{{Value2}}枚を戦闘終了まで<h>アップグレード</h>する。<br />このカードの効果で<h>投げナイフ</h>を捨てていたなら代わりに手札のカードを全て<h>アップグレード</h>する。"
   },
   "ExileMagic": {
     "Name": "チェンジリングマジック",
-    "Description": "手札のカードを<Value1 />枚まで<h>廃棄</h>する。廃棄した枚数と同じ数の<h>投げナイフ</h>を手札に加える。"
+    "Description": "手札のカードを{{Value1}}枚まで<h>廃棄</h>する。廃棄した枚数と同じ数の<h>投げナイフ</h>を手札に加える。"
   },
   "SilverJump": {
     "Name": "ダモクレスの刃",
-    "Description": "<h>弱体</h><Value1 />を与える。<br />山札と捨て札に<h>投げナイフ</h>を<Value2 />枚ずつ加える。"
+    "Description": "<h>弱体</h>{{Value1}}を与える。<br />山札と捨て札に<h>投げナイフ</h>を{{Value2}}枚ずつ加える。"
   },
   "SakuyaInvestigate": {
     "Name": "時停探偵咲夜",
-    "Description": "敵全体に<h>ロックオン</h><Value1 />を与える。<br />追加ターンを開始する度にこの効果を再度発動する。"
+    "Description": "敵全体に<h>ロックオン</h>{{Value1}}を与える。<br />追加ターンを開始する度にこの効果を再度発動する。"
   },
   "GainKnife": {
     "Name": "星剣の舞",
-    "Description": "<PlayerName />のターン開始時に<h>投げナイフ</h>を<Value1 />枚手札に加える。",
-    "UpgradedDescription": "<PlayerName />のターン開始時に<h>投げナイフ</h>を<Value1 />枚手札に加える。<br /><h>投げナイフ</h>を<Value2 />枚手札に加える。"
+    "Description": "<PlayerName />のターン開始時に<h>投げナイフ</h>を{{Value1}}枚手札に加える。",
+    "UpgradedDescription": "<PlayerName />のターン開始時に<h>投げナイフ</h>を{{Value1}}枚手札に加える。<br /><h>投げナイフ</h>を{{Value2}}枚手札に加える。"
   },
   "SilverBullet": {
     "Name": "銀糸織り",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><Block /><h>ブロック</h>を得る。手札や山札、捨て札にある<h>投げナイフ</h>1枚につき得るブロックが<Value1 />増加する。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br />{{Block}}<h>ブロック</h>を得る。手札や山札、捨て札にある<h>投げナイフ</h>1枚につき得るブロックが{{Value1}}増加する。"
   },
   "SakuyaDefenseRetain": {
     "Name": "時間厳守",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>ブロック保留</h>。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>ブロック保留</h>。"
   },
   "KnifeDamageUp": {
     "Name": "シルバープッシュ",
-    "Description": "<h>投げナイフ</h>のダメージが<Value1 />増加する。<br /><h>投げナイフ</h>を<Value2 />枚手札に加える。"
+    "Description": "<h>投げナイフ</h>のダメージが{{Value1}}増加する。<br /><h>投げナイフ</h>を{{Value2}}枚手札に加える。"
   },
   "SakuyaAttackX": {
     "Name": "シルバープッシュ",
-    "Description": "<h><Mana />につき</h>：<Damage />ダメージを与える。<br />攻撃回数が残っている状態で目標を撃破した場合、その回数が上限になるまで他のランダムな敵へこの攻撃を継続し続ける。"
+    "Description": "<h><Mana />につき</h>：{{Damage}}ダメージを与える。<br />攻撃回数が残っている状態で目標を撃破した場合、その回数が上限になるまで他のランダムな敵へこの攻撃を継続し続ける。"
   },
   "SakuyaDraw": {
     "Name": "完全無欠",
-    "Description": "このカードを捨てるか<h>廃棄</h>した時、カードを<Value1 />枚引く。"
+    "Description": "このカードを捨てるか<h>廃棄</h>した時、カードを{{Value1}}枚引く。"
   },
   "VampireHunter": {
     "Name": "吸血鬼ハンター",
-    "Description": "<Damage />ダメージを与える。<br />対象が<h>吸血鬼</h>を持っている場合、与えるダメージを<Value1 />倍する。"
+    "Description": "{{Damage}}ダメージを与える。<br />対象が<h>吸血鬼</h>を持っている場合、与えるダメージを{{Value1}}倍する。"
   },
   "PrepareParty": {
     "Name": "パーティーの支度",
-    "Description": "手札のカードを最大1枚まで山札の上に置く。<br /><Block /><h>ブロック</h>を得る。"
+    "Description": "手札のカードを最大1枚まで山札の上に置く。<br />{{Block}}<h>ブロック</h>を得る。"
   },
   "SakuyaGraze": {
     "Name": "偶然の回避",
-    "Description": "<Shield /><h>バリア</h>を得る。<br /><h>グレイズ</h><Value1 />を得る。<br />山札をシャッフルした時、このカードを手札に戻す。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br /><h>グレイズ</h>{{Value1}}を得る。<br />山札をシャッフルした時、このカードを手札に戻す。"
   },
   "MihuanJack": {
     "Name": "ジャック・ザ・ルドビレ",
-    "Description": "ターン開始時、<h>タイムパルス</h><Value1 />を得る。"
+    "Description": "ターン開始時、<h>タイムパルス</h>{{Value1}}を得る。"
   },
   "SakuyaClock": {
     "Name": "咲夜特製ストップウォッチ",
-    "Description": "<Damage />ダメージを与える。<br /><SelfName />で敵を撃破した場合、これを<h>廃棄</h>した後<PlayerName />のターンを終了して追加ターンを得る。"
+    "Description": "{{Damage}}ダメージを与える。<br /><SelfName />で敵を撃破した場合、これを<h>廃棄</h>した後<PlayerName />のターンを終了して追加ターンを得る。"
   },
   "LightSpeed": {
     "Name": "Ｃ．リコシェ",
-    "Description": "<Damage />ダメージを与える。<br />このターンにカードを捨てていた場合、<Mana />を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br />このターンにカードを捨てていた場合、<Mana />を得る。"
   },
   "TimeLord": {
     "Name": "時間支配",
-    "Description": "<h>タイムパルス</h><Value1 />を得る。"
+    "Description": "<h>タイムパルス</h>{{Value1}}を得る。"
   },
   "DangerousMagician": {
     "Name": "危険な手品師",
-    "Description": "<h>投げナイフ</h>の効果が発動する度、タイムパルス<Value1 />を得る。<br /><h>投げナイフ</h><Value2 />枚を山札に加える。"
+    "Description": "<h>投げナイフ</h>の効果が発動する度、タイムパルス{{Value1}}を得る。<br /><h>投げナイフ</h>{{Value2}}枚を山札に加える。"
   },
   "ShengquanZaiwo": {
     "Name": "イカサマ",
@@ -797,43 +797,43 @@
   },
   "DropToKnife": {
     "Name": "銀の防壁",
-    "Description": "手札を<Value1 />枚捨てる。<br />捨てた枚数と同じ数の<h>投げナイフ</h>を手札に加える。"
+    "Description": "手札を{{Value1}}枚捨てる。<br />捨てた枚数と同じ数の<h>投げナイフ</h>を手札に加える。"
   },
   "SakuyaFuneral": {
     "Name": "早すぎた埋葬",
-    "Description": "ライフを<Value1 />失う。<br /><h>廃棄場</h>のカードを1枚選び、<h>臨時コスト</h><Mana />にして手札に加える。"
+    "Description": "ライフを{{Value1}}失う。<br /><h>廃棄場</h>のカードを1枚選び、<h>臨時コスト</h><Mana />にして手札に加える。"
   },
   "FakeTimeline": {
     "Name": "イマジナリバーチカルタイム",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />敵全体に<Damage />ダメージを与える。<br /><h>タイムパルス</h><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />敵全体に{{Damage}}ダメージを与える。<br /><h>タイムパルス</h>{{Value1}}を得る。"
   },
   "SakuyaShop": {
     "Name": "物資の購入",
-    "Description": "<Mana />を得る。<br />カードを<Value1 />枚引く。"
+    "Description": "<Mana />を得る。<br />カードを{{Value1}}枚引く。"
   },
   "SilverBlade": {
     "Name": "銀色のアナザーディメンジョン",
-    "Description": "攻撃カードが発動する度、<Value1 /><h>バリア</h>を得る。"
+    "Description": "攻撃カードが発動する度、{{Value1}}<h>バリア</h>を得る。"
   },
   "KnifeAim": {
     "Name": "デフレーションワールド",
-    "Description": "<Damage />ダメージを与える。<br /><h>ロックオン</h><Value1 />を与える。<br />手札の<h>投げナイフ</h>を全て捨て、その敵を対象に効果を発動する。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>ロックオン</h>{{Value1}}を与える。<br />手札の<h>投げナイフ</h>を全て捨て、その敵を対象に効果を発動する。"
   },
   "KnifeHell": {
     "Name": "シルバーエレガント",
-    "Description": "<h>投げナイフ</h>を<Value1 />枚手札に加える。<br />全ての<h>投げナイフ</h>を<h>アップグレード</h>させる。"
+    "Description": "<h>投げナイフ</h>を{{Value1}}枚手札に加える。<br />全ての<h>投げナイフ</h>を<h>アップグレード</h>させる。"
   },
   "BackOfKnife": {
     "Name": "マイナイフリカージョン",
-    "Description": "<h>閃刀エクスプレス</h>一枚を手札に加え、<h>廃棄場</h>にある<h>投げナイフ</h>全てをこの戦闘から消滅させる。<br />加えた<h>閃刀エクスプレス</h>は消滅させた<h>投げナイフ</h>一枚ごとに、<Value1 />ダメージを追加で与えるようになる。"
+    "Description": "<h>閃刀エクスプレス</h>を1枚手札に加え、<h>廃棄場</h>にある<h>投げナイフ</h>全てをこの戦闘から消滅させる。<br />加えた<h>閃刀エクスプレス</h>は消滅させた<h>投げナイフ</h>1枚ごとに、{{Value1}}ダメージを追加で与えるようになる。"
   },
   "GroupOfKnife": {
     "Name": "閃刀エクスプレス",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "BladePower": {
     "Name": "シルバーダッシュ",
-    "Description": "<h>投げナイフ</h>を使用する度、ランダムな攻撃カードを手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>、<h>虚無</h>を持つ。<br /><h>投げナイフ</h>を<Value1 />枚手札に加える。"
+    "Description": "<h>投げナイフ</h>を使用する度、ランダムな攻撃カードを手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>、<h>虚無</h>を持つ。<br /><h>投げナイフ</h>を{{Value1}}枚手札に加える。"
   },
   "ClockCorpse": {
     "Name": "クロックコープス",
@@ -841,15 +841,15 @@
   },
   "StopTime": {
     "Name": "凝固する時間",
-    "Description": "<PlayerName />はターン終了時に余剰のマナがある場合、ランダムなマナ<Value1 />つを次のターンへ持ち越せるようになる。"
+    "Description": "<PlayerName />はターン終了時に余剰のマナがある場合、ランダムなマナ{{Value1}}つを次のターンへ持ち越せるようになる。"
   },
   "LoyalMaid": {
     "Name": "忠実なる従者",
-    "Description": "<Shield /><h>バリア</h>を得る。<br />追加ターンの開始時、捨て札の<SelfName />を<h>臨時コスト</h><Mana />にして手札に戻す。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br />追加ターンの開始時、捨て札の<SelfName />を<h>臨時コスト</h><Mana />にして手札に戻す。"
   },
   "TimeMagic": {
     "Name": "タイムマジック",
-    "Description": "<Value2 />枚の<hp>完全ランダム</hp>なコモンでないカードから<Value1 />枚選んで手札に加える。それは<h>廃棄</h>と<h>虚無</h>を持ち、どの色のマナでもコストを支払うことができる。そのコストは<Mana />減少する。<br /><PlayerName />の追加ターン開始時、この効果を発動する。"
+    "Description": "{{Value2}}枚の<hp>完全ランダム</hp>なコモンでないカードから{{Value1}}枚選んで手札に加える。それは<h>廃棄</h>と<h>虚無</h>を持ち、どの色のマナでもコストを支払うことができる。そのコストは<Mana />減少する。<br /><PlayerName />の追加ターン開始時、この効果を発動する。"
   },
   "TimeWalk": {
     "Name": "時渡り",
@@ -865,19 +865,19 @@
   },
   "SakuyaDio": {
     "Name": "次は貴様だ！",
-    "Description": "直接使用された<h>投げナイフ</h>は対象に追加で<h>ロックオン</h><Value1 />を与える。<br /><PlayerName />はターンを終了し、追加ターンを得る。<br />その追加ターンはドローフェイズが無くなる代わり、<Value2 />枚の<h>投げナイフ</h>が手札に加えられる。"
+    "Description": "直接使用された<h>投げナイフ</h>は対象に追加で<h>ロックオン</h>{{Value1}}を与える。<br /><PlayerName />はターンを終了し、追加ターンを得る。<br />その追加ターンはドローフェイズが無くなる代わり、{{Value2}}枚の<h>投げナイフ</h>が手札に加えられる。"
   },
   "PerfectServant": {
     "Name": "完全で瀟洒な従者",
-    "Description": "<h><ManaWW />につき</h>：次のターンのドローフェイズ終了時、手札の全てのカードの<h>臨時コスト</h>をランダムに<Value1 />つ減らす。<br /><h><ManaU />につき</h>：次のターン開始時に<Mana />を得て、カードを追加で<Value2 />枚引く。"
+    "Description": "<h><ManaWW />につき</h>：次のターンのドローフェイズ終了時、手札の全てのカードの<h>臨時コスト</h>をランダムに{{Value1}}つ減らす。<br /><h><ManaU />につき</h>：次のターン開始時に<Mana />を得て、カードを追加で{{Value2}}枚引く。"
   },
   "BackToFuture": {
     "Name": "未来逆行",
-    "Description": "捨て札と山札にあるカードを入れ替える。<br />カードを<Value1 />枚引く。"
+    "Description": "捨て札と山札にあるカードを入れ替える。<br />カードを{{Value1}}枚引く。"
   },
   "EvilMaid": {
     "Name": "悪魔のメイド",
-    "Description": "ライフを<Value1 />失う。<br /><PlayerName />は次のターン、与える攻撃ダメージが倍になる。"
+    "Description": "ライフを{{Value1}}失う。<br /><PlayerName />は次のターン、与える攻撃ダメージが倍になる。"
   },
   "ExtraTurnEveryone": {
     "Name": "インフレーションスクウェア",
@@ -885,11 +885,11 @@
   },
   "TunnelEffect": {
     "Name": "トンネルエフェクト",
-    "Description": "ランダムな敵に<Damage />ダメージを与える。<br /><Mana />を得る。<br />山札をシャッフルした時、このカードを手札に戻す。"
+    "Description": "ランダムな敵に{{Damage}}ダメージを与える。<br /><Mana />を得る。<br />山札をシャッフルした時、このカードを手札に戻す。"
   },
   "SakuyaKiller": {
     "Name": "夜霧の幻影殺人鬼",
-    "Description": "<PlayerName />のターン終了時、<Value1 />枚の<h>投げナイフ</h>を山札に加える。<br />また、敵を一体撃破した場合にもこれと同じ効果を発動する。"
+    "Description": "<PlayerName />のターン終了時、{{Value1}}枚の<h>投げナイフ</h>を山札に加える。<br />また、敵を一体撃破した場合にもこれと同じ効果を発動する。"
   },
   "BrokenTimeline": {
     "Name": "壊れた時間軸",
@@ -897,11 +897,11 @@
   },
   "AutoKnife": {
     "Name": "妖器「シルバーブレード」",
-    "Description": "この戦闘中、<h>投げナイフ</h>は<h>自動廃棄</h>を持つ。<br /><h>投げナイフ</h>を<Value1 />枚手札に加える。"
+    "Description": "この戦闘中、<h>投げナイフ</h>は<h>自動廃棄</h>を持つ。<br /><h>投げナイフ</h>を{{Value1}}枚手札に加える。"
   },
   "SakuyaDetective": {
     "Name": "指名手配",
-    "Description": "カードを<Value2 />枚引く。<br />黒幕との戦闘で、戦闘開始時に<Value1 />ダメージを与える。"
+    "Description": "カードを{{Value2}}枚引く。<br />黒幕との戦闘で、戦闘開始時に{{Value1}}ダメージを与える。"
   },
   "SakuyaSpeedup": {
     "Name": "タイムアクセル",
@@ -909,7 +909,7 @@
   },
   "SakuyaUsage": {
     "Name": "咲夜の間違った使い方",
-    "Description": "カードを<Value1 />枚引く。<br />この戦闘中にこのカードを<Value2 />回使用した時このカードを戦闘から取り除き、<h>咲夜の正しい使い方</h>を山札の一番上に置く。"
+    "Description": "カードを{{Value1}}枚引く。<br />この戦闘中にこのカードを{{Value2}}回使用した時このカードを戦闘から取り除き、<h>咲夜の正しい使い方</h>を山札の一番上に置く。"
   },
   "SakuyaUsage2": {
     "Name": "咲夜の正しい使い方",
@@ -917,46 +917,46 @@
   },
   "MeilingFriend": {
     "Name": "サボリ門番、美鈴",
-    "Description": "<h>グレイズ</h><Graze />を得る。",
+    "Description": "<h>グレイズ</h>{{Graze}}を得る。",
     "PassiveDescription": "<h>投げナイフ</h>を1枚手札に加える。<br /><PlayerName />が攻撃を受ける度、一度の攻撃行動につき1回この能力を再度発動する。",
-    "UltimateDescription": "ライフを<Value1 />回復し、<h>火力</h><Value2 />を得る。"
+    "UltimateDescription": "ライフを{{Value1}}回復し、<h>火力</h>{{Value2}}を得る。"
   },
   "UnlimitedTime": {
     "Name": "完全なる時停め",
-    "Description": "<Value1 />枚のランダムな<h>時間制限</h>を持つカードから1枚を選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。<br />それが持つ<h>時間制限</h>は失われる。"
+    "Description": "{{Value1}}枚のランダムな<h>時間制限</h>を持つカードから1枚を選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。<br />それが持つ<h>時間制限</h>は失われる。"
   },
   "CirnoAttackU": {
     "Name": "アイスショット",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "CirnoBlockG": {
     "Name": "グリーンカバー",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "CirnoAttackG": {
     "Name": "フロストリーフ",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "CirnoBlockU": {
     "Name": "アイスバリア",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "IceLance": {
     "Name": "氷槍術",
-    "Description": "<Damage />ダメージを与える。<br />目標に<h>冷気</h>が付与されている場合、ダメージ<Value1 />倍。"
+    "Description": "{{Damage}}ダメージを与える。<br />目標に<h>冷気</h>が付与されている場合、ダメージ{{Value1}}倍。"
   },
   "FreezeBullet": {
     "Name": "凍結弾幕",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />次の敵のターンで最初に<PlayerName />を攻撃した敵に<h>冷気</h>を与える。",
-    "UpgradedDescription": "<Block /><h>ブロック</h>を得る。<br />次の敵のターンで最初に<PlayerName />を攻撃した敵2体に<h>冷気</h>を与える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />次の敵のターンで最初に<PlayerName />を攻撃した敵に<h>冷気</h>を与える。",
+    "UpgradedDescription": "{{Block}}<h>ブロック</h>を得る。<br />次の敵のターンで最初に<PlayerName />を攻撃した敵2体に<h>冷気</h>を与える。"
   },
   "DayaojingFriend": {
     "Name": "異変調査助手、大妖精",
-    "PassiveDescription": "ランダムな敵に<Damage />攻撃ダメージを与える。",
-    "ActiveDescription": "<Block /><h>ブロック</h>を得る。",
-    "UpgradedActiveDescription": "<Block /><h>ブロック</h>と<Shield /><h>バリア</h>を得る。",
-    "UltimateDescription": "<h>真夏の花</h>を<Value1 />枚手札に加える。",
-    "UpgradedUltimateDescription": "<h>真夏の花+</h>を<Value1 />枚手札に加える。"
+    "PassiveDescription": "ランダムな敵に{{Damage}}攻撃ダメージを与える。",
+    "ActiveDescription": "{{Block}}<h>ブロック</h>を得る。",
+    "UpgradedActiveDescription": "{{Block}}<h>ブロック</h>と{{Shield}}<h>バリア</h>を得る。",
+    "UltimateDescription": "<h>真夏の花</h>を{{Value1}}枚手札に加える。",
+    "UpgradedUltimateDescription": "<h>真夏の花+</h>を{{Value1}}枚手札に加える。"
   },
   "IceWing": {
     "Name": "氷の翼",
@@ -964,7 +964,7 @@
   },
   "IceBolt": {
     "Name": "アイスボルト",
-    "Description": "<Damage />ダメージを与える。<br />命中した場合、<h>冷気</h>を与える。"
+    "Description": "{{Damage}}ダメージを与える。<br />命中した場合、<h>冷気</h>を与える。"
   },
   "Opt": {
     "Name": "薄氷を踏む",
@@ -976,13 +976,13 @@
   },
   "MaidFriend": {
     "Name": "メイド妖精、カスミ",
-    "PassiveDescription": "最もライフの少ない敵に<Damage />攻撃ダメージを与える。",
-    "ActiveDescription": "直ちにダメージを与える。<br /><h>投げナイフ</h>を<Value2 />枚手札に加える。",
-    "UltimateDescription": "直ちにダメージを与える。全ての<SelfName />が与えるダメージが<Value1 />増加する。"
+    "PassiveDescription": "最もライフの少ない敵に{{Damage}}攻撃ダメージを与える。",
+    "ActiveDescription": "直ちにダメージを与える。<br /><h>投げナイフ</h>を{{Value2}}枚手札に加える。",
+    "UltimateDescription": "直ちにダメージを与える。全ての<SelfName />が与えるダメージが{{Value1}}増加する。"
   },
   "ShiverArmor": {
     "Name": "氷鏡反射",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>フロストアーマー</h>を<Value1 />得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>フロストアーマー</h>を{{Value1}}得る。"
   },
   "FrostGarden": {
     "Name": "クールな登場",
@@ -991,15 +991,15 @@
   },
   "GlacialSpike": {
     "Name": "タイニーグレイシャー",
-    "Description": "<Damage />ダメージを与える。<br />命中した場合、<h>冷気</h>を与える。<br /><h>アイスボルト</h>を1枚手札に加える。"
+    "Description": "{{Damage}}ダメージを与える。<br />命中した場合、<h>冷気</h>を与える。<br /><h>アイスボルト</h>を1枚手札に加える。"
   },
   "CoolBreeze": {
     "Name": "夏の爽風",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />いずれかの敵に<h>冷気</h>が付与されている場合、手札のカードを<Value1 />枚<h>アップグレード</h>する。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />いずれかの敵に<h>冷気</h>が付与されている場合、手札のカードを{{Value1}}枚<h>アップグレード</h>する。"
   },
   "BlueRose": {
     "Name": "清涼なる薔薇",
-    "Description": "<Damage />ダメージを与える。<br /><Block /><h>ブロック</h>を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br />{{Block}}<h>ブロック</h>を得る。"
   },
   "SummerIce": {
     "Name": "かき氷",
@@ -1007,29 +1007,29 @@
   },
   "CirnoInForest": {
     "Name": "完璧な偽装",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>グレイズ</h><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>グレイズ</h>{{Value1}}を得る。"
   },
   "CirnoConsider": {
     "Name": "審念熟慮",
-    "Description": "<h>チョイス</h>：<Block /><h>ブロック</h>を得る、もしくはカードを<Value1 />枚引く。"
+    "Description": "<h>チョイス</h>：{{Block}}<h>ブロック</h>を得る、もしくはカードを{{Value1}}枚引く。"
   },
   "CirnoDraw": {
     "Name": "知性なる妖精",
-    "Description": "カードを<Value1 />枚引く。",
-    "UpgradedDescription": "カードを<Value1 />枚引く。<br />次のターン開始時にカードを<Value2 />枚引く。"
+    "Description": "カードを{{Value1}}枚引く。",
+    "UpgradedDescription": "カードを{{Value1}}枚引く。<br />次のターン開始時にカードを{{Value2}}枚引く。"
   },
   "FreezeToIce": {
     "Name": "氷漬けの標本",
-    "Description": "手札から最大<Value1 />枚のカードを<h>廃棄</h>する。<h>廃棄</h>した数と同数の<h>氷の翼</h>を山札に加える。",
-    "UpgradedDescription": "手札、山札、捨て札から最大<Value1 />枚のカードを<h>廃棄</h>する。<h>廃棄</h>した数と同数の<h>氷の翼</h>を山札に加える。"
+    "Description": "手札から最大{{Value1}}枚のカードを<h>廃棄</h>する。<h>廃棄</h>した数と同数の<h>氷の翼</h>を山札に加える。",
+    "UpgradedDescription": "手札、山札、捨て札から最大{{Value1}}枚のカードを<h>廃棄</h>する。<h>廃棄</h>した数と同数の<h>氷の翼</h>を山札に加える。"
   },
   "IceLaser": {
     "Name": "冷凍ビーム",
-    "Description": "<Damage />ダメージを与える。<br />命中した場合、<h>冷気</h>を与える。<br />山札の底にあるカードを表示し、それが青のカードだった場合対象を除くランダムな敵に再度この効果を発動させる。"
+    "Description": "{{Damage}}ダメージを与える。<br />命中した場合、<h>冷気</h>を与える。<br />山札の底にあるカードを表示し、それが青のカードだった場合対象を除くランダムな敵に再度この効果を発動させる。"
   },
   "CirnoFire": {
     "Name": "燃える氷",
-    "Description": "<h>火力</h><Value1 />を得る。<br /><h>冷気</h>が付与されている敵1体につき、追加で火力<Value2 />を得る。"
+    "Description": "<h>火力</h>{{Value1}}を得る。<br /><h>冷気</h>が付与されている敵1体につき、追加で火力{{Value2}}を得る。"
   },
   "FreezeRiver": {
     "Name": "流氷",
@@ -1037,32 +1037,32 @@
   },
   "ColdBreath": {
     "Name": "ダイヤモンドブレス",
-    "Description": "<Damage />ダメージを与える。<br />目標に<h>冷気</h>が付与されている場合、<Mana />を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br />目標に<h>冷気</h>が付与されている場合、<Mana />を得る。"
   },
   "LeidiFriend": {
     "Name": "冬の忘れ物、レティ",
     "PassiveDescription": "ランダムな敵一体に<h>冷気</h>を与える。",
-    "UltimateDescription": "敵全体に<Damage />攻撃ダメージを与え、<h>冷気</h>を与える。"
+    "UltimateDescription": "敵全体に{{Damage}}攻撃ダメージを与え、<h>冷気</h>を与える。"
   },
   "ColdSnap": {
     "Name": "急速冷却",
-    "Description": "山札の上から順に青のカードを<Value1 />枚手札に加える。加えたカード1枚につき<Value2 /><h>バリア</h>を得る。"
+    "Description": "山札の上から順に青のカードを{{Value1}}枚手札に加える。加えたカード1枚につき{{Value2}}<h>バリア</h>を得る。"
   },
   "IceSaber": {
     "Name": "ソードフリーザー",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br /><h>冷気</h>を与える。<br />手札の青のカードを任意の枚数捨てる。捨てた枚数と同じ数だけ追加で攻撃する。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br /><h>冷気</h>を与える。<br />手札の青のカードを任意の枚数捨てる。捨てた枚数と同じ数だけ追加で攻撃する。"
   },
   "IceBarrier": {
     "Name": "アイスシールド",
-    "Description": "<h>フロストアーマー</h>を<Value1 />得る。"
+    "Description": "<h>フロストアーマー</h>を{{Value1}}得る。"
   },
   "ZeroK": {
     "Name": "絶対零度",
-    "Description": "<h>冷気</h>の重ね掛けによるダメージを<Value1 />倍分増やす。<br />敵全体に<h>冷気</h>を与える。"
+    "Description": "<h>冷気</h>の重ね掛けによるダメージを{{Value1}}倍分増やす。<br />敵全体に<h>冷気</h>を与える。"
   },
   "Blizzard": {
     "Name": "猛吹雪",
-    "Description": "敵全体に<Damage />ダメージを与え、<h>冷気</h>を与える。<br />山札の底にあるカードを表示し、それが青のカードなら次の<PlayerName />のターン開始時にこの効果を再び発動する。"
+    "Description": "敵全体に{{Damage}}ダメージを与え、<h>冷気</h>を与える。<br />山札の底にあるカードを表示し、それが青のカードなら次の<PlayerName />のターン開始時にこの効果を再び発動する。"
   },
   "FrozenThrone": {
     "Name": "凍てつく玉座",
@@ -1070,45 +1070,45 @@
   },
   "DoubleMana": {
     "Name": "妖精の目覚め",
-    "Description": "手持ちのマナを倍にする。<br /><h>オーバードラフト</h><Value1 />。"
+    "Description": "手持ちのマナを倍にする。<br /><h>オーバードラフト</h>{{Value1}}。"
   },
   "Tether": {
     "Name": "絆",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />手札の<h>パートナー</h>カードは<h>支援度</h><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />手札の<h>パートナー</h>カードは<h>支援度</h>{{Value1}}を得る。"
   },
   "FairyWrath": {
     "Name": "自然の怒り",
-    "Description": "敵全体に<Damage />ダメージを与える。<br />手札に召喚済みの<h>異変調査助手、大妖精</h>が存在する場合、<h>真夏の花</h><Value1 />枚を手札に加える。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br />手札に召喚済みの<h>異変調査助手、大妖精</h>が存在する場合、<h>真夏の花</h>{{Value1}}枚を手札に加える。"
   },
   "FairyTeam": {
     "Name": "妖精大戦争",
-    "Description": "手札の<h>パートナー</h>カードを任意の枚数<h>廃棄</h>し、それらの元々のマナコストに等しいマナを得る。<br />ランダムな敵に<Damage />ダメージを与える。<br /><h>廃棄</h>した枚数分だけダメージの回数を追加する。"
+    "Description": "手札の<h>パートナー</h>カードを任意の枚数<h>廃棄</h>し、それらの元々のマナコストに等しいマナを得る。<br />ランダムな敵に{{Damage}}ダメージを与える。<br /><h>廃棄</h>した枚数分だけダメージの回数を追加する。"
   },
   "LarvaFriend": {
     "Name": "真夏の妖精の夢、ラルバ",
-    "PassiveDescription": "ランダムな敵に<h>毒</h><Value1 />を与える。",
+    "PassiveDescription": "ランダムな敵に<h>毒</h>{{Value1}}を与える。",
     "ActiveDescription": "手札のカードを全て<h>アップグレード</h>する。",
-    "UltimateDescription": "敵全体に<h>毒</h><Value2 />を与える。<h>毒</h>ダメージを誘発させる。"
+    "UltimateDescription": "敵全体に<h>毒</h>{{Value2}}を与える。<h>毒</h>ダメージを誘発させる。"
   },
   "FriendDraw": {
     "Name": "花園での集い",
-    "Description": "<h>パートナー</h>の<ha>起動能力</ha>か<hu>奥義</hu>を使用する度、カードを<Value1 />枚引く。<br /><hu>奥義</hu>を使用する度、更にランダムなマナを<Value1 />点得る。"
+    "Description": "<h>パートナー</h>の<ha>起動能力</ha>か<hu>奥義</hu>を使用する度、カードを{{Value1}}枚引く。<br /><hu>奥義</hu>を使用する度、更にランダムなマナを{{Value1}}点得る。"
   },
   "LilyFriend": {
     "Name": "春告精、リリーホワイト",
-    "Description": "ランダムな敵に<Damage />攻撃ダメージを<Value1 />回与える。",
+    "Description": "ランダムな敵に{{Damage}}攻撃ダメージを{{Value1}}回与える。",
     "PassiveDescription": "<Mana />を得る。",
     "ActiveDescription": "<ActiveMana />を得る。",
-    "UltimateDescription": "ライフを<Heal />回復する。"
+    "UltimateDescription": "ライフを{{Heal}}回復する。"
   },
   "CallFriends": {
     "Name": "友を呼ぶ",
-    "Description": "<Value1 />枚のランダムな<h>パートナー</h>カードから1枚選び、それを召喚済みの状態で手札に加える。",
-    "UpgradedDescription": "<Value1 />枚のランダムな<h>パートナー</h>カードから1枚を選び、それを召喚済みの状態で手札に加える。<br />ランダムな<he>三月精</he>が追加の選択肢に出現する。"
+    "Description": "{{Value1}}枚のランダムな<h>パートナー</h>カードから1枚選び、それを召喚済みの状態で手札に加える。",
+    "UpgradedDescription": "{{Value1}}枚のランダムな<h>パートナー</h>カードから1枚を選び、それを召喚済みの状態で手札に加える。<br />ランダムな<he>三月精</he>が追加の選択肢に出現する。"
   },
   "FairyTree": {
     "Name": "妖精の家",
-    "Description": "パートナーカードを使用して<h>パートナー</h>を召喚する度、<h>ブロック</h><Value1 />を得る。"
+    "Description": "パートナーカードを使用して<h>パートナー</h>を召喚する度、<h>ブロック</h>{{Value1}}を得る。"
   },
   "MoreFriends": {
     "Name": "社交的な妖精",
@@ -1116,23 +1116,23 @@
   },
   "FairyOnIce": {
     "Name": "氷上の妖精",
-    "Description": "<h>氷の翼</h>を<Value1 />枚山札の一番上に置く。<br /><h>グレイズ</h><Value2 />を得る。"
+    "Description": "<h>氷の翼</h>を{{Value1}}枚山札の一番上に置く。<br /><h>グレイズ</h>{{Value2}}を得る。"
   },
   "FruitShake": {
     "Name": "フルーツクラッシュアイス",
-    "Description": "敵全体に<Damage />ダメージを与える。<br />命中した場合、<h>冷気</h>を与える。<br />このターン中に<h>パートナー</h>を召喚した場合、<SelfName />ののコストは<Mana />。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br />命中した場合、<h>冷気</h>を与える。<br />このターン中に<h>パートナー</h>を召喚した場合、<SelfName />のコストは<Mana />。"
   },
   "SummerParty": {
     "Name": "清涼なるパーティー",
-    "Description": "<h>フロストアーマー</h><Value1 />を得る。<br />手札の全ての<h>パートナー</h>は<h>支援度</h><Value2 />を得る。"
+    "Description": "<h>フロストアーマー</h>{{Value1}}を得る。<br />手札の全ての<h>パートナー</h>は<h>支援度</h>{{Value2}}を得る。"
   },
   "ColdChain": {
     "Name": "コールドチェーン",
-    "Description": "山札から最大<Value1 />枚のカードを選んで手札に加える。"
+    "Description": "山札から最大{{Value1}}枚のカードを選んで手札に加える。"
   },
   "FrozenOrb": {
     "Name": "フローズンオーブ",
-    "Description": "敵全体に<Damage />ダメージを与え、<h>冷気</h>を与える。<br /><h>アイスボルト</h>を<Value1 />枚手札に加える。"
+    "Description": "敵全体に{{Damage}}ダメージを与え、<h>冷気</h>を与える。<br /><h>アイスボルト</h>を{{Value1}}枚手札に加える。"
   },
   "IceBlock": {
     "Name": "アイスブロック",
@@ -1140,11 +1140,11 @@
   },
   "DeepFreeze": {
     "Name": "つららの舞",
-    "Description": "青のカードを使う度、<PlayerName />は<h>臨時火力</h><Value1 />を得る。"
+    "Description": "青のカードを使う度、<PlayerName />は<h>臨時火力</h>{{Value1}}を得る。"
   },
   "IceMatrix": {
     "Name": "フリーズマトリックス",
-    "Description": "<PlayerName />は敵に<h>冷気</h>を与える度、<h>フロストアーマー</h><Value1 />を得る。<br />フロストアーマー<Value2 />を得る。"
+    "Description": "<PlayerName />は敵に<h>冷気</h>を与える度、<h>フロストアーマー</h>{{Value1}}を得る。<br />フロストアーマー{{Value2}}を得る。"
   },
   "InstantFreeze": {
     "Name": "スイフトクールダウン",
@@ -1152,23 +1152,23 @@
   },
   "ColdHearted": {
     "Name": "銀氷の血筋",
-    "Description": "このターンの間、全ての<h>氷槍術</h>は<h>冷気</h>を持つ敵に2倍ではなく3倍のダメージを与える。<br /><h>氷槍術</h>を<Value1 />枚手札に加える。これらは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
+    "Description": "このターンの間、全ての<h>氷槍術</h>は<h>冷気</h>を持つ敵に2倍ではなく3倍のダメージを与える。<br /><h>氷槍術</h>を{{Value1}}枚手札に加える。これらは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
   },
   "BestFriend": {
     "Name": "最高の親友",
-    "Description": "手札から<Value1 />枚まで<h>パートナー</h>カードを選び、選んだカードの<h>支援度</h>を最大値にする。<br /><h>充填</h>：<Mana />を得る。"
+    "Description": "手札から{{Value1}}枚まで<h>パートナー</h>カードを選び、選んだカードの<h>支援度</h>を最大値にする。<br /><h>充填</h>：<Mana />を得る。"
   },
   "CirnoEcho": {
     "Name": "自然な贈り物",
-    "Description": "捨て札から<Value1 />枚のカードを手札に加え、<h>反復</h>を与える。"
+    "Description": "捨て札から{{Value1}}枚のカードを手札に加え、<h>反復</h>を与える。"
   },
   "FairyAllOut": {
     "Name": "総攻撃",
-    "Description": "敵全体に<Damage />ダメージを与える。<br />手札にある召喚済みの<h>パートナー</h>の<hf>自動能力</hf>を発動する。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br />手札にある召喚済みの<h>パートナー</h>の<hf>自動能力</hf>を発動する。"
   },
   "LarvaDefense": {
     "Name": "羽ばたく翼",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />敵全体に<h>脱力</h><Value1 />を与える。<br />手札に召喚済みの<h>真夏の妖精の夢、ラルバ</h>が存在する場合、敵全体に<h>毒</h><Value2 />を与える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />敵全体に<h>脱力</h>{{Value1}}を与える。<br />手札に召喚済みの<h>真夏の妖精の夢、ラルバ</h>が存在する場合、敵全体に<h>毒</h>{{Value2}}を与える。"
   },
   "MinengZhuru": {
     "Name": "後戸の開放",
@@ -1176,26 +1176,26 @@
   },
   "GatherFairy": {
     "Name": "妖精大集結",
-    "Description": "手札の上限が<MaxHand />枚になる。<br />カードを<Value1 />枚引く。",
-    "UpgradedDescription": "手札の上限が<MaxHand />枚になる。<br />カードを<Value1 />枚引く。<br />手札の<h>パートナー</h>は<h>支援度</h><Value2 />を得る。"
+    "Description": "手札の上限が{{MaxHand}}枚になる。<br />カードを{{Value1}}枚引く。",
+    "UpgradedDescription": "手札の上限が{{MaxHand}}枚になる。<br />カードを{{Value1}}枚引く。<br />手札の<h>パートナー</h>は<h>支援度</h>{{Value2}}を得る。"
   },
   "ForeverCool": {
     "Name": "永遠に清涼なる幻想四季",
-    "Description": "<h>パートナー</h>の<ha>起動能力</ha>か<hu>奥義</hu>をプレイする度、ランダムな敵に<h>冷気</h>を与える。<br /><h>冷気</h>を与える度、手札のランダムな<h>パートナー</h>は<h>支援度</h><Value1 />を得る。"
+    "Description": "<h>パートナー</h>の<ha>起動能力</ha>か<hu>奥義</hu>をプレイする度、ランダムな敵に<h>冷気</h>を与える。<br /><h>冷気</h>を与える度、手札のランダムな<h>パートナー</h>は<h>支援度</h>{{Value1}}を得る。"
   },
   "HualiIce": {
     "Name": "パーフェクトサマーアイス",
-    "Description": "敵全体に<Damage />ダメージを与え、<h>冷気</h>を与える。<br />このターンにカードを<Value1 />枚以上使用している場合、このカードのコストは<Mana />。"
+    "Description": "敵全体に{{Damage}}ダメージを与え、<h>冷気</h>を与える。<br />このターンにカードを{{Value1}}枚以上使用している場合、このカードのコストは<Mana />。"
   },
   "ChooseFriend": {
     "Name": "待ち合わせ",
-    "Description": "ランダムな<Value1 />枚の<h>パートナー</h>カードから最大<Value2 />枚を選び、手札に加える。<br />それらのカードはどの色のマナでもコストを支払うことができる。"
+    "Description": "ランダムな{{Value1}}枚の<h>パートナー</h>カードから最大{{Value2}}枚を選び、手札に加える。<br />それらのカードはどの色のマナでもコストを支払うことができる。"
   },
   "LunaFriend": {
     "Name": "静かなる月の光、ルナ",
-    "PassiveDescription": "<Block /><h>ブロック</h>を得る。",
-    "ActiveDescription": "ランダムな敵に<Damage />攻撃ダメージを<Value1 />回与える。",
-    "UltimateDescription": "<h>天衣無縫</h><Value2 />を得る。"
+    "PassiveDescription": "{{Block}}<h>ブロック</h>を得る。",
+    "ActiveDescription": "ランダムな敵に{{Damage}}攻撃ダメージを{{Value1}}回与える。",
+    "UltimateDescription": "<h>天衣無縫</h>{{Value2}}を得る。"
   },
   "WhiteWorld": {
     "Name": "銀世界",
@@ -1203,113 +1203,113 @@
   },
   "PlayWithWaste": {
     "Name": "ドッキリ専門家",
-    "Description": "ランダムな<Value1 />枚のレアでない<h>道具</h>カードから1枚を選び、手札に加える。<br />それは<h>複製</h>と<h>消耗品【1】</h>を持つ。"
+    "Description": "ランダムな{{Value1}}枚のレアでない<h>道具</h>カードから1枚を選び、手札に加える。<br />それは<h>複製</h>と<h>消耗品【1】</h>を持つ。"
   },
   "StarFriend": {
     "Name": "降り注ぐ星の光、スター",
-    "PassiveDescription": "敵全体に<Damage />攻撃ダメージを与える。",
-    "ActiveDescription": "直ちにダメージを<Value1 />回与える。",
-    "UltimateDescription": "全ての<SelfName />がダメージを与える度、<h>ロックオン</h><Light />を与える。<br />直ちにダメージを<Value2 />回与える。"
+    "PassiveDescription": "敵全体に{{Damage}}攻撃ダメージを与える。",
+    "ActiveDescription": "直ちにダメージを{{Value1}}回与える。",
+    "UltimateDescription": "全ての<SelfName />がダメージを与える度、<h>ロックオン</h>{{Light}}を与える。<br />直ちにダメージを{{Value2}}回与える。"
   },
   "FairyTrick": {
     "Name": "妖精の悪戯",
-    "Description": "ライフを<Value1 />失う。<br />召喚済みの<he>三月精</he>3体のうちランダムな1枚を手札に、残りを山札に加える。",
-    "UpgradedDescription": "ライフを<Value1 />失う。<br />召喚済みの<he>三月精</he>4体のうちランダムな1枚を手札に、残りを山札に加える。"
+    "Description": "ライフを{{Value1}}失う。<br />召喚済みの<he>三月精</he>3体のうちランダムな1枚を手札に、残りを山札に加える。",
+    "UpgradedDescription": "ライフを{{Value1}}失う。<br />召喚済みの<he>三月精</he>4体のうちランダムな1枚を手札に、残りを山札に加える。"
   },
   "BrainOverclock": {
     "Name": "脳の過負荷",
-    "Description": "<Mana />を得る。<br />カードを<Value2 />枚引く。<br /><h>オーバードラフト</h><Value1 />。"
+    "Description": "<Mana />を得る。<br />カードを{{Value2}}枚引く。<br /><h>オーバードラフト</h>{{Value1}}。"
   },
   "SunnyFriend": {
     "Name": "輝ける日の光、サニー",
-    "PassiveDescription": "ランダムな敵に<Damage />攻撃ダメージを<Value1 />回与える。",
-    "ActiveDescription": "<h>光学迷彩</h><Light />を得る。",
-    "UltimateDescription": "直ちにダメージを<Value1 />回与える。<h>火力</h><Value2 />を得る。"
+    "PassiveDescription": "ランダムな敵に{{Damage}}攻撃ダメージを{{Value1}}回与える。",
+    "ActiveDescription": "<h>光学迷彩</h>{{Light}}を得る。",
+    "UltimateDescription": "直ちにダメージを{{Value1}}回与える。<h>火力</h>{{Value2}}を得る。"
   },
   "Xiguadao": {
     "Name": "スイカソード",
-    "Description": "ランダムな敵に<Damage />ダメージを<Value1 />回与える。<br />火力<Value2 />を得る。"
+    "Description": "ランダムな敵に{{Damage}}ダメージを{{Value1}}回与える。<br />火力{{Value2}}を得る。"
   },
   "ClownpieceFriend": {
     "Name": "狂気なる妖精、クラウンピース",
     "Description": "<StartMana />を得る。",
-    "PassiveDescription": "<h>臨時火力</h><Value2 />を得る。",
-    "ActiveDescription": "カードを<Value1 />枚引く。<h>狂気</h>を1枚捨て札に加える。",
-    "UpgradedActiveDescription": "カードを<Value1 />枚引く。",
+    "PassiveDescription": "<h>臨時火力</h>{{Value2}}を得る。",
+    "ActiveDescription": "カードを{{Value1}}枚引く。<h>狂気</h>を1枚捨て札に加える。",
+    "UpgradedActiveDescription": "カードを{{Value1}}枚引く。",
     "Active2Description": "<Mana />を得る。<h>狂気</h>を1枚捨て札に加える。"
   },
   "DayaojingTdm": {
     "Name": "かき氷の売り子、大妖精",
-    "PassiveDescription": "ランダムな敵に<Damage />攻撃ダメージを与える。",
-    "ActiveDescription": "<h>霧の湖のかき氷</h>を<Value1 />枚手札に加える。",
-    "UpgradedActiveDescription": "<h>霧の湖のかき氷</h>を<Value1 />枚手札に加え、その内1枚を<h>アップグレード</h>する。",
-    "UltimateDescription": "<h>フロストアーマー</h><Value2 />を得る。余剰の<h>支援度</h>の分、数値が増加する。"
+    "PassiveDescription": "ランダムな敵に{{Damage}}攻撃ダメージを与える。",
+    "ActiveDescription": "<h>霧の湖のかき氷</h>を{{Value1}}枚手札に加える。",
+    "UpgradedActiveDescription": "<h>霧の湖のかき氷</h>を{{Value1}}枚手札に加え、その内1枚を<h>アップグレード</h>する。",
+    "UltimateDescription": "<h>フロストアーマー</h>{{Value2}}を得る。余剰の<h>支援度</h>の分、数値が増加する。"
   },
   "SnowconeTdm": {
     "Name": "霧の湖のかき氷",
-    "Description": "<Damage />ダメージを与える。命中した場合、<h>冷気</h>を与える。<br />初めてその敵に<SelfName />を使用した時、<Value1 /><Money />を得る。"
+    "Description": "{{Damage}}ダメージを与える。命中した場合、<h>冷気</h>を与える。<br />初めてその敵に<SelfName />を使用した時、{{Value1}}<Money />を得る。"
   },
   "KoishiAttackG": {
     "Name": "二重らせん",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "KoishiBlockB": {
     "Name": "自閉",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "KoishiAttackB": {
     "Name": "溢れ出る愛",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "KoishiBlockG": {
     "Name": "百花繚乱",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "DefaultPassion": {
     "Name": "ロマンティック・ローズ",
-    "Description": "<Damage />ダメージを与える。<br /><h>熱情</h>に入る。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>熱情</h>に入る。"
   },
   "DefaultPeace": {
     "Name": "無我",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>平静</h>に入る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>平静</h>に入る。"
   },
   "KoishiKiss": {
     "Name": "投げキッス",
-    "Description": "<Damage />ダメージを与える。<br /><h>脱力</h><Value1 />を与える。<br /><h>追加攻撃</h>を行う。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>脱力</h>{{Value1}}を与える。<br /><h>追加攻撃</h>を行う。"
   },
   "BaseFollower": {
     "Name": "本能の愛",
-    "Description": "<Damage />ダメージを与える。<br />戦闘開始時及び山札をシャッフルした時、このカードを山札の底に置く。"
+    "Description": "{{Damage}}ダメージを与える。<br />戦闘開始時及び山札をシャッフルした時、このカードを山札の底に置く。"
   },
   "InspirationCard": {
     "Name": "閃いた！",
-    "Description": "<SelfName />が手札に加わった時、<Mana />と<h>閃き</h><Value1 />を得て<SelfName />を<h>廃棄</h>する。"
+    "Description": "<SelfName />が手札に加わった時、<Mana />と<h>閃き</h>{{Value1}}を得て<SelfName />を<h>廃棄</h>する。"
   },
   "KoishiUltimateToken": {
     "Name": "生命の開花",
-    "Description": "<Damage />ダメージを与える。<br /><Mana />を得る。<br />このカードが<h>保留</h>されるたびに、ダメージが<Value1 />増加し、得るマナが<Mana />増加する。"
+    "Description": "{{Damage}}ダメージを与える。<br /><Mana />を得る。<br />このカードが<h>保留</h>されるたびに、ダメージが{{Value1}}増加し、得るマナが<Mana />増加する。"
   },
   "KoishiDrawTop": {
     "Name": "出まかせ",
-    "Description_1.6.0": "カードを<Value1 />枚引く。<br />手札を<Value2 />枚山札の一番上に置く。",
-    "UpgradedDescription_1.6.0": "カードを<Value1 />枚引く。<br />手札を<Value2 />枚選び、<h>アップグレード</h>した後山札の一番上に置く。",
-    "Description": "カードを<Value1 />枚引く。<br />手札を<Value2 />枚選んで<h>アップグレード</h>し、それを山札の一番上に置く。"
+    "Description_1.6.0": "カードを{{Value1}}枚引く。<br />手札を{{Value2}}枚山札の一番上に置く。",
+    "UpgradedDescription_1.6.0": "カードを{{Value1}}枚引く。<br />手札を{{Value2}}枚選び、<h>アップグレード</h>した後山札の一番上に置く。",
+    "Description": "カードを{{Value1}}枚引く。<br />手札を{{Value2}}枚選んで<h>アップグレード</h>し、それを山札の一番上に置く。"
   },
   "LeaveMoodAttack": {
     "Name": "心の解放",
-    "Description": "<Damage />ダメージを与える。<br />現在の<h>心境</h>を解除する。"
+    "Description": "{{Damage}}ダメージを与える。<br />現在の<h>心境</h>を解除する。"
   },
   "LeaveMoodGraze": {
     "Name": "気配遮断",
-    "Description": "<h>グレイズ</h><Value1 />を得る。<br />現在の<h>心境</h>を解除する。"
+    "Description": "<h>グレイズ</h>{{Value1}}を得る。<br />現在の<h>心境</h>を解除する。"
   },
   "FlowerGone": {
     "Name": "色褪せた夢",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>平静</h>状態なら代わりに<Shield /><h>バリア</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>平静</h>状態なら代わりに{{Shield}}<h>バリア</h>を得る。"
   },
   "PassionDefense": {
     "Name": "控え目",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>熱情</h>状態なら追加で<Value1 /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>熱情</h>状態なら追加で{{Value1}}<h>ブロック</h>を得る。"
   },
   "PassionMemory": {
     "Name": "熱情の追憶",
@@ -1317,36 +1317,36 @@
   },
   "Claustrophobia": {
     "Name": "閉所恐怖症",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>直感</h>：追加で<Shield />バリアを得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>直感</h>：追加で{{Shield}}バリアを得る。"
   },
   "MultiFollower": {
     "Name": "ハートステップ",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br />戦闘開始時及び山札をシャッフルした時、このカードを山札の底に置く。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br />戦闘開始時及び山札をシャッフルした時、このカードを山札の底に置く。"
   },
   "ToAllFollower": {
     "Name": "高鳴る鼓動",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><h>無心</h>状態ならダメージを追加で1回与える。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><h>無心</h>状態ならダメージを追加で1回与える。"
   },
   "DefenseFollowAttack": {
     "Name": "被害妄想",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>追加攻撃</h>を行う。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>追加攻撃</h>を行う。"
   },
   "MoodAttack": {
     "Name": "心変わりの刃",
-    "Description": "<Damage />ダメージを与える。<br /><PlayerName />の<h>心境</h>が変化する度、捨て札の<SelfName />を手札に加える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><PlayerName />の<h>心境</h>が変化する度、捨て札の<SelfName />を手札に加える。"
   },
   "GrazeFollowAttack": {
     "Name": "サバイバル本能",
-    "Description": "<h>グレイズ</h><Value1 />を得る。<br /><h>追加攻撃</h>を行う。"
+    "Description": "<h>グレイズ</h>{{Value1}}を得る。<br /><h>追加攻撃</h>を行う。"
   },
   "KoishiZeroAttack": {
     "Name": "DNA転写",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "KoishiWake": {
     "Name": "我に返る",
-    "Description": "現在の<h>心境</h>を解除し、ライフを<Value1 />回復する。<br /><h>無心</h>状態なら追加で<Shield /><h>バリア</h>を得る。",
-    "Description_1.7.0": "<h>熱情</h>状態なら<h>追加攻撃</h>を行う。<br /><h>平静</h>状態なら<Shield /><h>バリア</h>を得る。<br /><h>無心</h>状態なら<h>無心</h>の発動回数を<Value1 />回増やし、<SelfName />を<h>廃棄</h>する。"
+    "Description": "現在の<h>心境</h>を解除し、ライフを{{Value1}}回復する。<br /><h>無心</h>状態なら追加で{{Shield}}<h>バリア</h>を得る。",
+    "Description_1.7.0": "<h>熱情</h>状態なら<h>追加攻撃</h>を行う。<br /><h>平静</h>状態なら{{Shield}}<h>バリア</h>を得る。<br /><h>無心</h>状態なら<h>無心</h>の発動回数を{{Value1}}回増やし、<SelfName />を<h>廃棄</h>する。"
   },
   "KoishiGainColorless": {
     "Name": "無の心",
@@ -1356,9 +1356,9 @@
   "PeaceEndTurn": {
     "Name": "一時の平穏",
     "Description": "<h>平静</h>に入る。<br /><PlayerName />のターンを終了する。",
-    "UpgradedDescription": "捨て札のカードを<Value1 />枚選んで手札に加え、それらをそのターン<h>保留</h>する。<br /><h>平静</h>に入る。<br /><PlayerName />のターンを終了する。",
-    "Description_1.7.0": "手札のカードを最大<Value1 />枚選び、それをそのターン<h>保留</h>する。<br /><h>平静</h>に入る。<br /><PlayerName />のターンを終了する。",
-    "UpgradedDescription1.7.0": "手札か捨て札のカードを最大<Value1 />枚選んで手札に加え、それをそのターン<h>保留</h>する。<br /><h>平静</h>に入る。<br /><PlayerName />のターンを終了する。"
+    "UpgradedDescription": "捨て札のカードを{{Value1}}枚選んで手札に加え、それらをそのターン<h>保留</h>する。<br /><h>平静</h>に入る。<br /><PlayerName />のターンを終了する。",
+    "Description_1.7.0": "手札のカードを最大{{Value1}}枚選び、それをそのターン<h>保留</h>する。<br /><h>平静</h>に入る。<br /><PlayerName />のターンを終了する。",
+    "UpgradedDescription1.7.0": "手札か捨て札のカードを最大{{Value1}}枚選んで手札に加え、それをそのターン<h>保留</h>する。<br /><h>平静</h>に入る。<br /><PlayerName />のターンを終了する。"
   },
   "PeaceMemory": {
     "Name": "平静の追憶",
@@ -1366,111 +1366,111 @@
   },
   "KoishiSpringOut": {
     "Name": "春の野遊び",
-    "Description": "<h>平静</h>状態ならカードを<Value1 />枚引く。<br />そうでないなら、<h>平静</h>に入る。"
+    "Description": "<h>平静</h>状態ならカードを{{Value1}}枚引く。<br />そうでないなら、<h>平静</h>に入る。"
   },
   "InspirationDefense": {
     "Name": "閃きの瞬間",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>閃き</h><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>閃き</h>{{Value1}}を得る。"
   },
   "KoishiFire": {
     "Name": "移り気",
-    "Description": "<h>火力</h><Value1 />を得る。<br /><h>熱情</h>状態なら追加で<h>火力</h><Value2 />を得る。<br /><h>平静</h>状態なら代わりに<h>霊力</h><Value1 />を得る。"
+    "Description": "<h>火力</h>{{Value1}}を得る。<br /><h>熱情</h>状態なら追加で<h>火力</h>{{Value2}}を得る。<br /><h>平静</h>状態なら代わりに<h>霊力</h>{{Value1}}を得る。"
   },
   "KoishiFlower": {
     "Name": "やんちゃな薔薇",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><Damage />ダメージを与える。<br /><h>真夏の花</h>を<Value1 />枚手札に加える。<br /><h>無心</h>状態なら代わりに<Value2 />枚加える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />{{Damage}}ダメージを与える。<br /><h>真夏の花</h>を{{Value1}}枚手札に加える。<br /><h>無心</h>状態なら代わりに{{Value2}}枚加える。"
   },
   "TheHermit": {
     "Name": "隠者のタロット",
-    "Description": "<h>占術</h><Scry />。<br /><Mana />を得る。<br /><h>無心</h>状態なら<SelfName />のコストは<Mana0 />。",
-    "UpgradedDescription": "<h>占術</h><Scry />。山札の一番上のカードを<h>アップグレード</h>する。<br /><Mana />を得る。<br /><h>無心</h>状態なら<SelfName />のコストは<Mana0 />。"
+    "Description": "<h>占術</h>{{Scry}}。<br /><Mana />を得る。<br /><h>無心</h>状態なら<SelfName />のコストは<Mana0 />。",
+    "UpgradedDescription": "<h>占術</h>{{Scry}}。山札の一番上のカードを<h>アップグレード</h>する。<br /><Mana />を得る。<br /><h>無心</h>状態なら<SelfName />のコストは<Mana0 />。"
   },
   "GainZeroAttack": {
     "Name": "DNAの瑕",
-    "Description": "<PlayerName />のターン開始時、<h>DNA転写</h>を<Value1 />枚手札に加える。それは<h>廃棄</h>と<h>虚無</h>を持つ。",
-    "UpgradedDescription": "<PlayerName />のターン開始時、<h>DNA転写</h>を<Value1 />枚手札に加える。それは<h>廃棄</h>と<h>虚無</h>を持つ。<br />使用時に<SelfName />のターン開始時の効果を1回発動する。"
+    "Description": "<PlayerName />のターン開始時、<h>DNA転写</h>を{{Value1}}枚手札に加える。それは<h>廃棄</h>と<h>虚無</h>を持つ。",
+    "UpgradedDescription": "<PlayerName />のターン開始時、<h>DNA転写</h>を{{Value1}}枚手札に加える。それは<h>廃棄</h>と<h>虚無</h>を持つ。<br />使用時に<SelfName />のターン開始時の効果を1回発動する。"
   },
   "KoishiDna": {
     "Name": "DNAの瑕",
     "Description": "<PlayerName />のターン開始時、山札の一番上のカードを使用する。",
     "Description_1.6.1": "山札の一番上のカードを使用する。<br /><PlayerName />のターン開始時、山札の一番上のカードを使用する。",
-    "Description_1.7.0": "<PlayerName />のターン開始時、<h>DNA転写</h>を<Value1 />枚手札に加える。",
-    "UpgradedDescription_1.7.0": "<PlayerName />のターン開始時、<h>DNA転写</h>を<Value1 />枚手札に加える。<br />使用時に<SelfName />のターン開始時の効果を1回発動する。"
+    "Description_1.7.0": "<PlayerName />のターン開始時、<h>DNA転写</h>を{{Value1}}枚手札に加える。",
+    "UpgradedDescription_1.7.0": "<PlayerName />のターン開始時、<h>DNA転写</h>を{{Value1}}枚手札に加える。<br />使用時に<SelfName />のターン開始時の効果を1回発動する。"
   },
   "KoishiDnaAttack": {
     "Name": "DNA転写",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "FindInspiration": {
     "Name": "天啓",
-    "Description": "<h>閃いた！</h>を<Value1 />枚山札に加える。"
+    "Description": "<h>閃いた！</h>を{{Value1}}枚山札に加える。"
   },
   "KoishiGrowAttack": {
     "Name": "いばらの舞",
-    "Description": "<Damage />ダメージを与える。<br /><h>成長</h>：ダメージが<Value1 />増加する。<br /><h>平静</h>状態なら<SelfName />のコストは<Mana />。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>成長</h>：ダメージが{{Value1}}増加する。<br /><h>平静</h>状態なら<SelfName />のコストは<Mana />。"
   },
   "KoishiDance": {
     "Name": "いばらの舞",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />敵全体に<Damage />ダメージを与える。<br /><h>追加攻撃</h>を行う。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />敵全体に{{Damage}}ダメージを与える。<br /><h>追加攻撃</h>を行う。"
   },
   "PassionVulnerable": {
     "Name": "眠れぬ夜",
-    "Description": "<h>熱情</h>状態なら敵全体に<h>弱体</h><Value1 />を与える。<br />そうでない場合、<h>熱情</h>に入る。",
-    "UpgradedDescription_1.7.0": "<h>熱情</h>状態なら敵全体に<h>弱体</h><Value1 />と<h>ロックオン</h><Value2 />を与える。<br />そうでない場合、<h>熱情</h>に入る。"
+    "Description": "<h>熱情</h>状態なら敵全体に<h>弱体</h>{{Value1}}を与える。<br />そうでない場合、<h>熱情</h>に入る。",
+    "UpgradedDescription_1.7.0": "<h>熱情</h>状態なら敵全体に<h>弱体</h>{{Value1}}と<h>ロックオン</h>{{Value2}}を与える。<br />そうでない場合、<h>熱情</h>に入る。"
   },
   "PlayDrawTop": {
     "Name": "無意識の行動",
     "Description": "山札の一番上のカードを使用する。",
-    "Description_1.7.0": "<Block /><h>ブロック</h>を得る。<br />山札の一番上のカードを使用する。"
+    "Description_1.7.0": "{{Block}}<h>ブロック</h>を得る。<br />山札の一番上のカードを使用する。"
   },
   "TheChariot": {
     "Name": "戦車のタロット",
-    "Description": "<h>占術</h><Scry />。<br /><PlayerName />の次のターン開始時、カードを<Value1 />枚引いて<h>熱情</h>に入る。"
+    "Description": "<h>占術</h>{{Scry}}。<br /><PlayerName />の次のターン開始時、カードを{{Value1}}枚引いて<h>熱情</h>に入る。"
   },
   "CloseEye": {
     "Name": "閉じた心",
-    "Description": "<Shield /><h>バリア</h>を得る。<br />次のターンの間、敵の行動予定を見ることができなくなる。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br />次のターンの間、敵の行動予定を見ることができなくなる。"
   },
   "PassionAttackToDraw": {
     "Name": "ローズケージ",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br /><h>熱情</h>に入る。<br /><SelfName />を山札に戻す。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br /><h>熱情</h>に入る。<br /><SelfName />を山札に戻す。"
   },
   "PassionDraw": {
     "Name": "両思いの恋煩い",
-    "Description": "<PlayerName />が<h>熱情</h>に入る度、カードを<Value1 />枚引く。"
+    "Description": "<PlayerName />が<h>熱情</h>に入る度、カードを{{Value1}}枚引く。"
   },
   "BabyDream": {
     "Name": "胎児の夢",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>夢見</h><Value1 />。",
-    "Description_1.6.1": "<Block /><h>ブロック</h>を得る。<br /><h>夢見</h><Value1 />を行い、最初に捨て札に送られた<h>追撃</h>カードを使用する。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>夢見</h>{{Value1}}。",
+    "Description_1.6.1": "{{Block}}<h>ブロック</h>を得る。<br /><h>夢見</h>{{Value1}}を行い、最初に捨て札に送られた<h>追撃</h>カードを使用する。"
   },
   "DuplicateFollower": {
     "Name": "孤独な心",
-    "Description": "<Damage />ダメージを与える。<br /><Mana />を得る。<br /><h>戦闘開始時</h>：このカードのコピーを<Value1 />枚山札に加える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><Mana />を得る。<br /><h>戦闘開始時</h>：このカードのコピーを{{Value1}}枚山札に加える。"
   },
   "AncestorDream": {
     "Name": "夢枕にご先祖総立ち",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><h>夢見</h><Value1 />。",
-    "Description_1.6.1": "敵全体に<Damage />ダメージを与える。<br /><h>夢見</h><Value1 />を行い、最初に捨て札に送られた<h>追撃</h>カードを使用する。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><h>夢見</h>{{Value1}}。",
+    "Description_1.6.1": "敵全体に{{Damage}}ダメージを与える。<br /><h>夢見</h>{{Value1}}を行い、最初に捨て札に送られた<h>追撃</h>カードを使用する。"
   },
   "YaoguaiLaser": {
     "Name": "妖怪サイコショック",
-    "Description": "<Damage />ダメージを与える。<br /><h>追加攻撃</h>を行う。<br /><h>直感</h>:もう1回<h>追加攻撃</h>を行う。",
-    "Description_1.7.0": "<Block /><h>ブロック</h>を得る。<br /><Damage />ダメージを与える。<br /><h>追加攻撃</h>を行う。<br /><h>直感</h>:もう1回<h>追加攻撃</h>を行う。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>追加攻撃</h>を行う。<br /><h>直感</h>:もう1回<h>追加攻撃</h>を行う。",
+    "Description_1.7.0": "{{Block}}<h>ブロック</h>を得る。<br />{{Damage}}ダメージを与える。<br /><h>追加攻撃</h>を行う。<br /><h>直感</h>:もう1回<h>追加攻撃</h>を行う。"
   },
   "LeaveMoodDraw": {
     "Name": "好奇心",
-    "Description": "カードを<Value1 />枚引く。<br />現在の<h>心境</h>を解除する。",
-    "Description_1.6.1": "現在の<h>心境</h>を解除する。<br />カードを<Value1 />枚引く。"
+    "Description": "カードを{{Value1}}枚引く。<br />現在の<h>心境</h>を解除する。",
+    "Description_1.6.1": "現在の<h>心境</h>を解除する。<br />カードを{{Value1}}枚引く。"
   },
   "MoodChangeBlock": {
     "Name": "A.T.フィールド",
-    "Description": "<PlayerName />が<h>心境</h>を変化させる度、<Value1 /><h>ブロック</h>を得る。"
+    "Description": "<PlayerName />が<h>心境</h>を変化させる度、{{Value1}}<h>ブロック</h>を得る。"
   },
   "KoishiDrawTopCards": {
     "Name": "弾幕のロールシャッハ",
-    "Description": "山札の上から<Value1 />枚のカードを見る。山札に残すカードを1枚選び、残りを全て引く。",
-    "Description_1.7.0": "山札の上から<Value1 />枚のカードを見る。山札に残すカードを1枚選び、残りを全て手札に加える。"
+    "Description": "山札の上から{{Value1}}枚のカードを見る。山札に残すカードを1枚選び、残りを全て引く。",
+    "Description_1.7.0": "山札の上から{{Value1}}枚のカードを見る。山札に残すカードを1枚選び、残りを全て手札に加える。"
   },
   "GainInspiration": {
     "Name": "考えさせて",
@@ -1478,16 +1478,16 @@
   },
   "KoishiMana": {
     "Name": "サブタレイニアンローズ",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><Mana />を得る。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><Mana />を得る。"
   },
   "PerfectCrime": {
     "Name": "完全犯罪",
-    "Description": "対象の<h>グレイズ</h>、<h>光学迷彩</h>、<h>光学迷彩</h>、<h>天衣無縫</h>を奪う。<br />対象の<h>火力</h>と<h>霊力</h>を最大で<Value1 />奪う。",
-    "Description_1.6.1": "対象の<h>バリア</h>、<h>グレイズ</h>、<h>光学迷彩</h>、<h>天衣無縫</h>を奪う。<br />対象の<h>火力</h>と<h>霊力</h>を最大で<Value1 />奪う。"
+    "Description": "対象の<h>グレイズ</h>、<h>光学迷彩</h>、<h>光学迷彩</h>、<h>天衣無縫</h>を奪う。<br />対象の<h>火力</h>と<h>霊力</h>を最大で{{Value1}}奪う。",
+    "Description_1.6.1": "対象の<h>バリア</h>、<h>グレイズ</h>、<h>光学迷彩</h>、<h>天衣無縫</h>を奪う。<br />対象の<h>火力</h>と<h>霊力</h>を最大で{{Value1}}奪う。"
   },
   "SelfControl": {
     "Name": "自我の完成",
-    "Description": "<h>チョイス</h>:<h>熱情</h>か<h>平静</h>に入る。<br /><PlayerName />のターン終了時、<h>熱情</h>状態なら<h>火力</h><Value1 />を得る。<h>平静</h>状態なら<Value2 /><h>ブロック</h>を得る。"
+    "Description": "<h>チョイス</h>:<h>熱情</h>か<h>平静</h>に入る。<br /><PlayerName />のターン終了時、<h>熱情</h>状態なら<h>火力</h>{{Value1}}を得る。<h>平静</h>状態なら{{Value2}}<h>ブロック</h>を得る。"
   },
   "PsycheLock": {
     "Name": "サイコ・ロック",
@@ -1496,35 +1496,35 @@
   },
   "BlackEpiphany": {
     "Name": "零れ落ちる意識",
-    "Description": "<h>無心</h>に入る。<br /><PlayerName />は次のターン、カードを<Value1 />枚しか使用できない。"
+    "Description": "<h>無心</h>に入る。<br /><PlayerName />は次のターン、カードを{{Value1}}枚しか使用できない。"
   },
   "KoishiTouying": {
     "Name": "恋の埋火",
-    "Description": "<Mana />を得る。<br /><Value1 />枚のランダムなカードから1枚を選び、山札の一番上に置く。それは<h>補充</h>、<h>廃棄</h>、<h>虚無</h>を得る。<br />選択肢となるのはマナ総量が<Value2 />以上のカードのみ。"
+    "Description": "<Mana />を得る。<br />{{Value1}}枚のランダムなカードから1枚を選び、山札の一番上に置く。それは<h>補充</h>、<h>廃棄</h>、<h>虚無</h>を得る。<br />選択肢となるのはマナ総量が{{Value2}}以上のカードのみ。"
   },
   "LoveFire": {
     "Name": "恋の埋火",
-    "Description": "<h>追加攻撃</h>を行う。<br /><PlayerName />のターン終了時、そのターンに<h>追加攻撃</h>が行われていたなら<h>火力</h><Value1 />を得る。"
+    "Description": "<h>追加攻撃</h>を行う。<br /><PlayerName />のターン終了時、そのターンに<h>追加攻撃</h>が行われていたなら<h>火力</h>{{Value1}}を得る。"
   },
   "KoishiPlayDiscard": {
     "Name": "嫌われ者のフィロソフィ",
-    "Description": "捨て札から<Value1 />枚までのカードを選び、それらを追加使用する。<br />使用した<h>追撃</h>を持たないカードを<h>廃棄</h>する。"
+    "Description": "捨て札から{{Value1}}枚までのカードを選び、それらを追加使用する。<br />使用した<h>追撃</h>を持たないカードを<h>廃棄</h>する。"
   },
   "KoishiPotential": {
     "Name": "潜在能力解放",
-    "Description": "山札の上から<Value1 />枚のカードを見て1枚選ぶ。そのカードを二回使用した後<h>廃棄</h>する。"
+    "Description": "山札の上から{{Value1}}枚のカードを見て1枚選ぶ。そのカードを二回使用した後<h>廃棄</h>する。"
   },
   "FakeBullet": {
     "Name": "仮想弾幕",
-    "Description": "<h>追加攻撃</h>を<Value1 />回行う。<br />山札の<h>追撃</h>カードが不足している場合、足りない枚数分ランダムな<h>追撃</h>カードの効果を発動する。"
+    "Description": "<h>追加攻撃</h>を{{Value1}}回行う。<br />山札の<h>追撃</h>カードが不足している場合、足りない枚数分ランダムな<h>追撃</h>カードの効果を発動する。"
   },
   "KoishiSpark": {
     "Name": "ロマンスの夜のラストコール",
-    "Description": "敵全体に<Damage />ダメージを与える。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。"
   },
   "TheFool": {
     "Name": "愚者のタロット",
-    "Description": "<h>占術</h><Scry />。<br />山札の一番上のカードを使用する。"
+    "Description": "<h>占術</h>{{Scry}}。<br />山札の一番上のカードを使用する。"
   },
   "KoishiUltimate": {
     "Name": "真我の目覚め",
@@ -1532,7 +1532,7 @@
   },
   "KoishiAttackX": {
     "Name": "ローズ地獄",
-    "Description": "<Mana2 /><h>ごとに</h>：敵全体に<Damage />ダメージを与え、<Mana />を得る。"
+    "Description": "<Mana2 /><h>ごとに</h>：敵全体に{{Damage}}ダメージを与え、<Mana />を得る。"
   },
   "Anatta": {
     "Name": "無我の境地",
@@ -1540,20 +1540,20 @@
   },
   "ButterflyDream": {
     "Name": "胡蝶の夢",
-    "Description": "<PlayerName />のターン開始時、<hp>完全ランダム</hp>なレアカードを<Value1 />枚手札に加える。それは<h>廃棄</h>と<h>虚無</h>を持ち、どの色のマナでもコストを支払うことができる。",
-    "Description_1.6.1": "<hp>完全ランダム</hp>なレアカードを<Value1 />枚山札の一番上に置く。それは<h>補充</h>、<h>廃棄</h>と<h>虚無</h>を持ち、どの色のマナでもコストを支払うことができる。<br /><PlayerName />のターン開始時、この効果を発動する。"
+    "Description": "<PlayerName />のターン開始時、<hp>完全ランダム</hp>なレアカードを{{Value1}}枚手札に加える。それは<h>廃棄</h>と<h>虚無</h>を持ち、どの色のマナでもコストを支払うことができる。",
+    "Description_1.6.1": "<hp>完全ランダム</hp>なレアカードを{{Value1}}枚山札の一番上に置く。それは<h>補充</h>、<h>廃棄</h>と<h>虚無</h>を持ち、どの色のマナでもコストを支払うことができる。<br /><PlayerName />のターン開始時、この効果を発動する。"
   },
   "KokoroFriend": {
     "Name": "ペルソナに目覚めし者、こころ",
-    "PassiveDescription": "<h>夢見</h><Value1 />。",
+    "PassiveDescription": "<h>夢見</h>{{Value1}}。",
     "ActiveDescription": "<h>熱情</h>に入る。",
     "Active2Description": "<h>平静</h>に入る。",
     "UltimateDescription": "<h>無心</h>に入る。"
   },
   "KoishiDive": {
     "Name": "意識潜行",
-    "Description": "<h>平静</h>に入る。<br /><h>夢見</h><Value1 />。<br />捨て札の<h>夢境</h>を持つカードを<Value2 />枚まで選び手札に戻す。",
-    "Description_1.7.0": "<h>夢見</h><Value1 />。<br />捨て札の<h>夢境</h>を持つカードを<Value2 />枚まで選び手札に戻す。"
+    "Description": "<h>平静</h>に入る。<br /><h>夢見</h>{{Value1}}。<br />捨て札の<h>夢境</h>を持つカードを{{Value2}}枚まで選び手札に戻す。",
+    "Description_1.7.0": "<h>夢見</h>{{Value1}}。<br />捨て札の<h>夢境</h>を持つカードを{{Value2}}枚まで選び手札に戻す。"
   },
   "EnterEpiphany": {
     "Name": "悟り",
@@ -1561,8 +1561,8 @@
   },
   "LunaticPassion": {
     "Name": "狂える愛",
-    "Description": "<h>熱情</h>による<PlayerName />が与えるダメージ補正が<Percentage />%になる。<br /><h>熱情</h>に入る。",
-    "Description_1.6.1": "<h>熱情</h>による<PlayerName />が与えるダメージ補正が<Percentage />%になり、<h>熱情</h>状態では攻撃カードによるダメージが<h>精密</h>を得る。<br /><h>熱情</h>に入る。"
+    "Description": "<h>熱情</h>による<PlayerName />が与えるダメージ補正が{{Percentage}}%になる。<br /><h>熱情</h>に入る。",
+    "Description_1.6.1": "<h>熱情</h>による<PlayerName />が与えるダメージ補正が{{Percentage}}%になり、<h>熱情</h>状態では攻撃カードによるダメージが<h>精密</h>を得る。<br /><h>熱情</h>に入る。"
   },
   "KoishiPhone": {
     "Name": "恐怖！可愛い電話の音",
@@ -1570,164 +1570,52 @@
   },
   "FollowAttackFiller": {
     "Name": "電話だよ！",
-    "Description": "<Damage />ダメージを与える。"
-  },
-  "AliceAttackU": {
-    "Name": "ドールランス",
-    "Description": "<Damage />ダメージを与える。"
-  },
-  "AliceAttackB": {
-    "Name": "サイドフラッシュ",
-    "Description": "<Damage />ダメージを与える。"
-  },
-  "AliceBlockU": {
-    "Name": "防御魔法",
-    "Description": "<Block /><h>ブロック</h>を得る。"
-  },
-  "AliceBlockB": {
-    "Name": "アリスB防御",
-    "Description": "<Block /><h>ブロック</h>を得る。"
-  },
-  "DeployShanghai": {
-    "Name": "人形修繕",
-    "Description": "<he>上海人形</he>を1体<h>配置</h>する。<br />または、人形を1体<h>昇格</h>する。"
-  },
-  "DeployPenglai": {
-    "Name": "乙女文楽",
-    "Description": "<he>蓬莱人形</he>を1体<h>配置</h>する。<br /><h>キッカー<KickerCost />：</h>もう1体<h>配置</h>する。"
-  },
-  "SacrificeDoll": {
-    "Name": "リターンイナニメトネス",
-    "Description": "人形を1体戦闘から除外し、敵全体に<Damage />ダメージを与える。<br /><h>キッカー<KickerCost />：</h>この処理をもう1回行う。"
-  },
-  "AliceKickerAttack": {
-    "Name": "キッカー攻撃",
-    "Description": "<Damage />ダメージを与える。<br /><h>キッカー<KickerCost />：</h>ダメージを2回与える。"
-  },
-  "DollBlock": {
-    "Name": "ドールシールド",
-    "Description": "(WIP) "
-  },
-  "StreetArt": {
-    "Name": "ストリートパフォーマンス",
-    "Description": "(WIP) "
-  },
-  "AutoHousework": {
-    "Name": "家事自動化",
-    "Description": "(WIP) "
-  },
-  "DollFangzhen": {
-    "Name": "人形方陣",
-    "Description": "(WIP) "
-  },
-  "DollFormation": {
-    "Name": "リトルレギオン",
-    "Description": "(WIP) "
-  },
-  "HailWeather": {
-    "Name": "雹の人形遣い",
-    "Description": "(WIP) "
-  },
-  "Qianqiang": {
-    "Name": "ファランクス",
-    "Description": "(WIP) "
-  },
-  "SacrificeBlock": {
-    "Name": "非情な身代わり",
-    "Description": "(WIP) "
-  },
-  "DollScry": {
-    "Name": "潜伏偵察",
-    "Description": "(WIP) "
-  },
-  "Zhendijianzao": {
-    "Name": "方陣形成",
-    "Description": "(WIP) "
-  },
-  "MansionNight": {
-    "Name": "恐怖の洋館の夜",
-    "Description": "(WIP) "
-  },
-  "WitchOfLovePotion": {
-    "Name": "魔女の媚薬",
-    "Description": "(WIP) "
-  },
-  "MagicianMeeting": {
-    "Name": "魔法使いの集い",
-    "Description": "(WIP) "
-  },
-  "DollFactory": {
-    "Name": "人形工房",
-    "Description": "(WIP) "
-  },
-  "KillerQueen": {
-    "Name": "キラークイーン",
-    "Description": "(WIP) "
-  },
-  "WanderlandAlice": {
-    "Name": "不思議の国のアリス",
-    "Description": "(WIP) "
-  },
-  "DollFire": {
-    "Name": "人形火葬",
-    "Description": "(WIP) "
-  },
-  "DoubleActiveTrigger": {
-    "Name": "ダブル起動",
-    "Description": "(WIP)"
-  },
-  "TriggerAllPassive": {
-    "Name": "全体自動発動",
-    "Description": "(WIP)"
-  },
-  "GainDollSlot": {
-    "Name": "人形維持上限を増加",
-    "Description": "(WIP)"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "YoumuAttack": {
     "Name": "心抄斬",
-    "Description": "<Damage />ダメージを与える。<br />手札のカードを1枚<h>廃棄</h>する。"
+    "Description": "{{Damage}}ダメージを与える。<br />手札のカードを1枚<h>廃棄</h>する。"
   },
   "YukariFlyObject": {
     "Name": "超高速飛行体",
-    "Description": "次のターン開始時、最もライフが多い敵に<Value1 />ダメージを与える。"
+    "Description": "次のターン開始時、最もライフが多い敵に{{Value1}}ダメージを与える。"
   },
   "BailianJingang": {
     "Name": "金剛身",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>反射</h><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>反射</h>{{Value1}}を得る。"
   },
   "YunyouShengdi": {
     "Name": "聖地巡礼",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />手札のカード1枚をこの戦闘中<h>アップグレード</h>する。",
-    "UpgradedDescription": "<Block /><h>ブロック</h>を得る。<br />手札のカード全てをこの戦闘中<h>アップグレード</h>する。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />手札のカード1枚をこの戦闘中<h>アップグレード</h>する。",
+    "UpgradedDescription": "{{Block}}<h>ブロック</h>を得る。<br />手札のカード全てをこの戦闘中<h>アップグレード</h>する。"
   },
   "NazrinBaota": {
     "Name": "宝塔の威光",
-    "Description": "敵全体に<Damage />ダメージを与える。<br />手札のランダムな<Value1 />枚のカードをこの戦闘中<h>アップグレード</h>する。（攻撃カードが優先的に選ばれる。）"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br />手札のランダムな{{Value1}}枚のカードをこの戦闘中<h>アップグレード</h>する。（攻撃カードが優先的に選ばれる。）"
   },
   "RingoJinghua": {
     "Name": "浄化活動",
-    "Description": "手札のカードを最大<Value1 />枚<h>廃棄</h>する。<br /><Power /><Value2 />を得る。",
-    "UpgradedDescription": "手札、山札、捨て札から最大<Value1 />枚のカードを<h>廃棄</h>する。<br /><Power /><Value2 />を得る。"
+    "Description": "手札のカードを最大{{Value1}}枚<h>廃棄</h>する。<br /><Power />{{Value2}}を得る。",
+    "UpgradedDescription": "手札、山札、捨て札から最大{{Value1}}枚のカードを<h>廃棄</h>する。<br /><Power />{{Value2}}を得る。"
   },
   "HuashanQingjing": {
     "Name": "静穏",
-    "Description": "<Block /><h>ブロック</h>を得る。",
-    "UpgradedDescription": "<Block /><h>ブロック</h>を得る。<br /><PlayerName />の<h>弱体</h>を解除する。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。",
+    "UpgradedDescription": "{{Block}}<h>ブロック</h>を得る。<br /><PlayerName />の<h>弱体</h>を解除する。"
   },
   "SanaeSpirit": {
     "Name": "信仰収集",
-    "Description": "<h>霊力</h><Value1 />を得る。"
+    "Description": "<h>霊力</h>{{Value1}}を得る。"
   },
   "BailianNingshen": {
     "Name": "瞑想",
-    "Description": "<Value1 />枚のランダムなコモンのカードから1枚選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。",
-    "UpgradedDescription": "<Value1 />枚のランダムなコモンのカードから1枚選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。<br /><h>初見</h>：<h>光明</h>を手札に加える。"
+    "Description": "{{Value1}}枚のランダムなコモンのカードから1枚選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。",
+    "UpgradedDescription": "{{Value1}}枚のランダムなコモンのカードから1枚選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。<br /><h>初見</h>：<h>光明</h>を手札に加える。"
   },
   "PrismriverWhite": {
     "Name": "メルラン・ソロライブ",
-    "Description": "<Mana />を得る。<br />カードを<Value1 />枚引く。<br /><h>日の照射</h>を<Light />枚捨て札に加える。",
-    "UpgradedDescription": "<Mana />を得る。<br />カードを<Value1 />枚引く。<br /><h>日の照射</h>を<Light />枚捨て札に加える。<br /><h>初見</h>：<Power /><Value2 />を得る。"
+    "Description": "<Mana />を得る。<br />カードを{{Value1}}枚引く。<br /><h>日の照射</h>を{{Light}}枚捨て札に加える。",
+    "UpgradedDescription": "<Mana />を得る。<br />カードを{{Value1}}枚引く。<br /><h>日の照射</h>を{{Light}}枚捨て札に加える。<br /><h>初見</h>：<Power />{{Value2}}を得る。"
   },
   "HuiyinRemove": {
     "Name": "歴史喰い",
@@ -1740,154 +1628,154 @@
   },
   "HuiyeMarblePhantasm": {
     "Name": "空想具現化",
-    "Description": "<Value1 />枚のランダムなコストが(X+1)のカードから1枚選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
+    "Description": "{{Value1}}枚のランダムなコストが(X+1)のカードから1枚選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
   },
   "YukariSwarm": {
     "Name": "飛光虫ネスト",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><h>廃棄場</h>に<Value1 />枚以上のカードがある場合、ダメージを2回与える。",
-    "UpgradedDescription": "手札を最大<Value2 />枚<h>廃棄</h>する。<br />敵全体に<Damage />ダメージを与える。<br /><h>廃棄場</h>に<Value1 />枚以上のカードがある場合、ダメージを2回与える。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><h>廃棄場</h>に{{Value1}}枚以上のカードがある場合、ダメージを2回与える。",
+    "UpgradedDescription": "手札を最大{{Value2}}枚<h>廃棄</h>する。<br />敵全体に{{Damage}}ダメージを与える。<br /><h>廃棄場</h>に{{Value1}}枚以上のカードがある場合、ダメージを2回与える。"
   },
   "YuetuInvincible": {
     "Name": "兎は地に落ちた",
-    "Description": "<Value1 />ターンの間<h>天衣無縫</h>を得る。<br />山札に<h>月の羽衣</h><Value2 />枚を加える。"
+    "Description": "{{Value1}}ターンの間<h>天衣無縫</h>を得る。<br />山札に<h>月の羽衣</h>{{Value2}}枚を加える。"
   },
   "YuetuYuyi": {
     "Name": "月の羽衣",
-    "Description": "<h>天衣無縫</h><Value1 />を得る。"
+    "Description": "<h>天衣無縫</h>{{Value1}}を得る。"
   },
   "BlueZeroAttack": {
     "Name": "激流",
-    "Description": "<Damage />ダメージを与える。",
-    "UpgradedDescription": "<Damage />ダメージを与える。<br />脱力<Value1 />を与える。"
+    "Description": "{{Damage}}ダメージを与える。",
+    "UpgradedDescription": "{{Damage}}ダメージを与える。<br />脱力{{Value1}}を与える。"
   },
   "PlayWithWater": {
     "Name": "水遊び",
-    "Description": "カードを<Value1 />枚引く。<br />手札を1枚捨てる。",
-    "UpgradedDescription": "カードを<Value1 />枚引く。<br />手札のカードを最大1枚まで捨てる。"
+    "Description": "カードを{{Value1}}枚引く。<br />手札を1枚捨てる。",
+    "UpgradedDescription": "カードを{{Value1}}枚引く。<br />手札のカードを最大1枚まで捨てる。"
   },
   "KokoroAttack": {
     "Name": "杞人地を憂う",
-    "Description": "敵全体に<Damage />ダメージを与える。<br />カードを<Value1 />枚引く。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br />カードを{{Value1}}枚引く。"
   },
   "QinglanAttack": {
     "Name": "兎は舞い降りた",
-    "Description": "<Damage />ダメージを与える。<br /><h>占術</h><Scry />。<br />カードを<Value2 />枚引く。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>占術</h>{{Scry}}。<br />カードを{{Value2}}枚引く。"
   },
   "NitoriUnderWater": {
     "Name": "ウォーターカーペット",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />カードを<Value1 />枚引く。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />カードを{{Value1}}枚引く。"
   },
   "ShuimiUnderWater": {
     "Name": "船底の念縛霊",
     "Description": "このカードを捨てるか<h>廃棄</h>した時、<Mana />を得る。"
   },
-  "HatateDiscard": {
-    "Name": "捏造報道",
-    "Description": "カードを<Value1 />枚捨てる。<br /><Mana />を得る。",
-    "UpgradedDescription": "<Value1 />または<Value2 />枚のカードを捨てる。<br /><Mana />を得る。"
-  },
   "QingeDraw": {
     "Name": "タオ胎動",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />カードを<Value1 />枚引く。引いたカードのうちマナ総量が1より大きいカードを捨てる。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />カードを{{Value1}}枚引く。引いたカードのうちマナ総量が1より大きいカードを捨てる。"
+  },
+  "HatateDiscard": {
+    "Name": "捏造報道",
+    "Description": "カードを{{Value1}}枚捨てる。<br /><Mana />を得る。",
+    "UpgradedDescription": "{{Value1}}または{{Value2}}枚のカードを捨てる。<br /><Mana />を得る。"
   },
   "HuiyinMoreDraw": {
     "Name": "伝道教示",
-    "Description": "ドローフェイズの時、カードを<Value1 />枚多く引く。"
+    "Description": "ドローフェイズの時、カードを{{Value1}}枚多く引く。"
   },
   "WaterPrincess": {
     "Name": "プリンセスウンディネ",
-    "Description": "<Shield /><h>バリア</h>を得る。<br />手札1枚につき得られる<h>バリア</h>が<Value1 />増える。<br /><h>初見</h>：<h>水沫</h>を手札に加える。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br />手札1枚につき得られる<h>バリア</h>が{{Value1}}増える。<br /><h>初見</h>：<h>水沫</h>を手札に加える。"
   },
   "TewiEscape": {
     "Name": "現代的詐術",
-    "Description": "ボスを除く現在の戦闘から逃走する。<br />その戦闘の報酬は<Money /><Value1 />のみとなる。"
+    "Description": "ボスを除く現在の戦闘から逃走する。<br />その戦闘の報酬は<Money />{{Value1}}のみとなる。"
   },
   "YonglinDraw": {
     "Name": "神代の記憶",
-    "Description": "カードを<Value1 />枚引く。それらの<h>臨時コスト</h>を<Mana />下げる。"
+    "Description": "カードを{{Value1}}枚引く。それらの<h>臨時コスト</h>を<Mana />下げる。"
   },
   "DoremyDuplicate": {
     "Name": "夢我夢中",
-    "Description": "手札を1枚選び、そのカードのコピーを<Value1 />枚手札に加える。"
+    "Description": "手札を1枚選び、そのカードのコピーを{{Value1}}枚手札に加える。"
   },
   "GuijiZaoxingYuan": {
     "Name": "真円造形術",
-    "Description": "<Damage />ダメージを与える。<br /><Block /><h>ブロック</h>を得る。<br />この戦闘の間、<SelfName />を他のランダムな<he>造形術</he>に変化させる。"
+    "Description": "{{Damage}}ダメージを与える。<br />{{Block}}<h>ブロック</h>を得る。<br />この戦闘の間、<SelfName />を他のランダムな<he>造形術</he>に変化させる。"
   },
   "GuijiZaoxingFang": {
     "Name": "方形造形術",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br />この戦闘の間、<SelfName />を他のランダムな<he>造形術</he>に変化させる。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br />この戦闘の間、<SelfName />を他のランダムな<he>造形術</he>に変化させる。"
   },
   "GuijiZaoxingHu": {
     "Name": "弧形造形術",
-    "Description": "<Damage />ダメージを与える。<br />カードを<Value1 />枚引く。<br />この戦闘の間、<SelfName />を他のランダムな<he>造形術</he>に変化させる。"
+    "Description": "{{Damage}}ダメージを与える。<br />カードを{{Value1}}枚引く。<br />この戦闘の間、<SelfName />を他のランダムな<he>造形術</he>に変化させる。"
   },
   "YonglinCard": {
     "Name": "賢者の帰依",
-    "Description": "<PlayerName />のターン終了時、<h>偽物の月</h>を<Value1 />枚山札に加える。",
-    "UpgradedDescription": "<PlayerName />のターン終了時、<h>偽物の月</h>を<Value1 />枚山札に加える。<br /><h>偽物の月</h>を<Value2 />枚山札の一番上に置く。"
+    "Description": "<PlayerName />のターン終了時、<h>偽物の月</h>を{{Value1}}枚山札に加える。",
+    "UpgradedDescription": "<PlayerName />のターン終了時、<h>偽物の月</h>を{{Value1}}枚山札に加える。<br /><h>偽物の月</h>を{{Value2}}枚山札の一番上に置く。"
   },
   "FakeMoon": {
     "Name": "偽物の月",
-    "Description": "手札を1枚選び、そのカードの<h>臨時コスト</h><Mana />かつ<h>廃棄</h>と<h>虚無</h>を持つコピーを<Value1 />枚手札に加える。<br />対象が<h>能力</h>カードまたは<h>廃棄</h>を持つカードである場合、選んだカードにも<h>複製</h>を与える。"
+    "Description": "手札を1枚選び、そのカードの<h>臨時コスト</h><Mana />かつ<h>廃棄</h>と<h>虚無</h>を持つコピーを{{Value1}}枚手札に加える。<br />対象が<h>能力</h>カードまたは<h>廃棄</h>を持つカードである場合、選んだカードにも<h>複製</h>を与える。"
   },
   "Shadow": {
     "Name": "暗闇"
   },
   "RumiaBlock": {
     "Name": "遮光",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>暗闇</h>を<Value1 />枚手札に加える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>暗闇</h>を{{Value1}}枚手札に加える。"
   },
   "YuyukoDebuff": {
     "Name": "无寿の夢",
-    "Description": "<h>脱力</h><Value1 />を与える。<br /><h>弱体</h><Value1 />を与える。"
+    "Description": "<h>脱力</h>{{Value1}}を与える。<br /><h>弱体</h>{{Value1}}を与える。"
   },
   "ShannvAttack": {
     "Name": "フィルドミアズマ",
-    "Description": "<Damage />ダメージを与える。<br /><h>毒</h><Value1 />を与える。",
-    "UpgradedDescription": "<Damage />ダメージを与える。<br />敵全体に<h>毒</h><Value1 />を与える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>毒</h>{{Value1}}を与える。",
+    "UpgradedDescription": "{{Damage}}ダメージを与える。<br />敵全体に<h>毒</h>{{Value1}}を与える。"
   },
   "SatoriAttack": {
     "Name": "咲いた心",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><h>直感</h>：攻撃を予定している敵がいる場合、<Block /><h>ブロック</h>を得る。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><h>直感</h>：攻撃を予定している敵がいる場合、{{Block}}<h>ブロック</h>を得る。"
   },
   "MystiaSing": {
     "Name": "夜雀の歌",
-    "Description": "敵全体に<h>臨時火力ダウン</h><Value1 />を与える。<br /><Power /><Value1 />を得る。<br /><h>暗闇</h>を<Value2 />枚手札に加える。"
+    "Description": "敵全体に<h>臨時火力ダウン</h>{{Value1}}を与える。<br /><Power />{{Value1}}を得る。<br /><h>暗闇</h>を{{Value2}}枚手札に加える。"
   },
   "SatoriMemory": {
     "Name": "深層記憶",
-    "Description": "捨て札のランダムなカード<Value1 />枚から1枚選んで手札に戻す。<br /><h>直感</h>：そのカードの<h>臨時コスト</h>を<Mana />にする。"
+    "Description": "捨て札のランダムなカード{{Value1}}枚から1枚選んで手札に戻す。<br /><h>直感</h>：そのカードの<h>臨時コスト</h>を<Mana />にする。"
   },
   "ShannvAbility": {
     "Name": "原因不明の熱病",
-    "Description": "<PlayerName />のターン終了時、敵全体に<h>毒</h><Value1 />を与える。"
+    "Description": "<PlayerName />のターン終了時、敵全体に<h>毒</h>{{Value1}}を与える。"
   },
   "XiaoemoBook": {
     "Name": "悪魔の典籍",
-    "Description": "手札を1枚<h>廃棄</h>する。<br />カードを<Value1 />枚引く。<br /><h>初見</h>：<h>怪奇</h>を1枚手札に加える。"
+    "Description": "手札を1枚<h>廃棄</h>する。<br />カードを{{Value1}}枚引く。<br /><h>初見</h>：<h>怪奇</h>を1枚手札に加える。"
   },
   "PrismriverBlack": {
     "Name": "ルナサ・ソロライブ",
-    "Description": "<Mana />を得る。<br />カードを<Value1 />枚引く。<br /><h>月の静寂</h>を<Light />枚捨て札に加える。",
-    "UpgradedDescription": "<Mana />を得る。<br />カードを<Value1 />枚引く。<br /><h>月の静寂</h>を<Light />枚捨て札に加える。<br /><h>初見</h>:<Power /><Value2 />を得る。"
+    "Description": "<Mana />を得る。<br />カードを{{Value1}}枚引く。<br /><h>月の静寂</h>を{{Light}}枚捨て札に加える。",
+    "UpgradedDescription": "<Mana />を得る。<br />カードを{{Value1}}枚引く。<br /><h>月の静寂</h>を{{Light}}枚捨て札に加える。<br /><h>初見</h>:<Power />{{Value2}}を得る。"
   },
   "BlackHorseZui": {
     "Name": "ブラックペガサスの罪",
-    "Description": "ライフを<Value1 />失う。<br />敵全体に<Damage />ダメージを<Value2 />回与える。"
+    "Description": "ライフを{{Value1}}失う。<br />敵全体に{{Damage}}ダメージを{{Value2}}回与える。"
   },
   "HinaAttack": {
     "Name": "ミスフォーチュンズホイール",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br /><SelfName />の攻撃回数はデッキの<h>厄災</h>の枚数分増加する。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br /><SelfName />の攻撃回数はデッキの<h>厄災</h>の枚数分増加する。"
   },
   "YukariKill": {
     "Name": "八雲紫の神隠し",
-    "Description": "対象の敵を撃破する。<br />ボスやエリートに対しては代わりに<Value1 />ダメージを与える。"
+    "Description": "対象の敵を撃破する。<br />ボスやエリートに対しては代わりに{{Value1}}ダメージを与える。"
   },
   "RemiliaFate": {
     "Name": "運命操作",
-    "Description": "手札を最大<Value1 />枚まで捨てる。<br />山札からランダムに選ばれた元々のマナ総量が1から3のカードを1枚ずつ手札に加える。",
-    "UpgradedDescription": "手札を最大<Value1 />枚まで捨てる。<br />山札からランダムに選ばれた元々のマナ総量が1から5のカードを1枚ずつ手札に加える。"
+    "Description": "手札を最大{{Value1}}枚まで捨てる。<br />山札からランダムに選ばれた元々のマナ総量が1から3のカードを1枚ずつ手札に加える。",
+    "UpgradedDescription": "手札を最大{{Value1}}枚まで捨てる。<br />山札からランダムに選ばれた元々のマナ総量が1から5のカードを1枚ずつ手札に加える。"
   },
   "BailianBlack": {
     "Name": "闇の抱擁",
@@ -1895,68 +1783,68 @@
   },
   "GrimoireStudy": {
     "Name": "魔導書読解",
-    "Description": "ライフを<Value2 />失う。<br />ランダムなカードを<Value1 />枚手札に加える。<br />それらは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
+    "Description": "ライフを{{Value2}}失う。<br />ランダムなカードを{{Value1}}枚手札に加える。<br />それらは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
   },
   "DreamExpress": {
     "Name": "ドリームエクスプレス",
-    "Description": "<PlayerName />のターン終了時、<h>夢見</h><Value1 />。その後、敵全体にそれらのカードの元々のマナ総量の合計の2倍のダメージを与える。"
+    "Description": "<PlayerName />のターン終了時、<h>夢見</h>{{Value1}}。その後、敵全体にそれらのカードの元々のマナ総量の合計の2倍のダメージを与える。"
   },
   "TrueMoon": {
     "Name": "真実の満月",
-    "Description": "<Shield /><h>バリア</h>を得る。<br /><h>火力</h><Value1 />を得る。<br /><Value2 />枚のカードをプレイした後、<PlayerName />に即死ダメージを与える。<br /><h>充填</h>：<Mana />を得る。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br /><h>火力</h>{{Value1}}を得る。<br />{{Value2}}枚のカードをプレイした後、<PlayerName />に即死ダメージを与える。<br /><h>充填</h>：<Mana />を得る。"
   },
   "YinglangHowl": {
     "Name": "満月の咆哮",
-    "Description": "敵全体に<h>臨時火力ダウン</h><Value1 />を与える。<br /><h>弱体</h><Value2 />を与える。"
+    "Description": "敵全体に<h>臨時火力ダウン</h>{{Value1}}を与える。<br /><h>弱体</h>{{Value2}}を与える。"
   },
   "RemiliaJizao": {
     "Name": "焦燥",
-    "Description": "カードを<Value1 />枚引く。<br />このターンの間、追加でカードを引くことができない。"
+    "Description": "カードを{{Value1}}枚引く。<br />このターンの間、追加でカードを引くことができない。"
   },
   "MeihongAttack": {
     "Name": "鳳翼天翔",
-    "Description": "ライフを<Value1 />失う。<br /><Damage />ダメージを<Value2 />回与える。"
+    "Description": "ライフを{{Value1}}失う。<br />{{Damage}}ダメージを{{Value2}}回与える。"
   },
   "LeiguAttack": {
     "Name": "重低音バスドラム",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><h>バリア</h>または<h>ブロック</h>を持つ敵はダメージを2回受ける。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><h>バリア</h>または<h>ブロック</h>を持つ敵はダメージを2回受ける。"
   },
   "HuaBlock": {
     "Name": "作戦姿勢",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>臨時火力</h><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>臨時火力</h>{{Value1}}を得る。"
   },
   "BailianPower": {
     "Name": "肉体強化",
-    "Description": "<h>火力</h><Value1 />を得る。"
+    "Description": "<h>火力</h>{{Value1}}を得る。"
   },
   "SuikaBigball": {
     "Name": "元鬼玉",
-    "Description": "<Damage />ダメージを与える。他の敵にその半分のダメージを与える。<br /><h>火力</h><Value1 />を失う。"
+    "Description": "{{Damage}}ダメージを与える。他の敵にその半分のダメージを与える。<br /><h>火力</h>{{Value1}}を失う。"
   },
   "MeihongFire": {
     "Name": "無差別発火の符",
-    "Description": "<PlayerName />のターン終了時、敵全体に<Value1 />ダメージを与える。<br />この効果は<h>厄災</h>または<h>状態異常</h>を引いた際にも発動する。"
+    "Description": "<PlayerName />のターン終了時、敵全体に{{Value1}}ダメージを与える。<br />この効果は<h>厄災</h>または<h>状態異常</h>を引いた際にも発動する。"
   },
   "MeilingBlock": {
     "Name": "紅内勁",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><Shield /><h>バリア</h>を得る。<br /><SelfName />の効果は<h>火力</h>によって増加する。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />{{Shield}}<h>バリア</h>を得る。<br /><SelfName />の効果は<h>火力</h>によって増加する。"
   },
   "PrismriverRed": {
     "Name": "リリカ・ソロライブ",
-    "Description": "<Mana />を得る。<br />カードを<Value1 />枚引く。<br /><h>星の煌めき</h>を<Light />枚捨て札に加える。",
-    "UpgradedDescription": "<Mana />を得る。<br />カードを<Value1 />枚引く。<br /><h>星の煌めき</h>を<Light />枚捨て札に加える。<br /><h>初見</h>:<Power /><Value2 />を得る。"
+    "Description": "<Mana />を得る。<br />カードを{{Value1}}枚引く。<br /><h>星の煌めき</h>を{{Light}}枚捨て札に加える。",
+    "UpgradedDescription": "<Mana />を得る。<br />カードを{{Value1}}枚引く。<br /><h>星の煌めき</h>を{{Light}}枚捨て札に加える。<br /><h>初見</h>:<Power />{{Value2}}を得る。"
   },
   "RemiliaMidnight": {
     "Name": "クイーン・オブ・ミッドナイト",
-    "Description": "<Damage />ダメージを<Value1 />回与える。最後の1回は敵全体を対象にする。<br />クリアした章の数だけ元々のマナコストが減少する。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。最後の1回は敵全体を対象にする。<br />クリアした章の数だけ元々のマナコストが減少する。"
   },
   "YongyiAttack": {
     "Name": "鬼気怒濤",
-    "Description": "全ての敵に<Damage />ダメージを<Value1 />回与える。<br /><PlayerName />が<h>臨時火力</h>を得ている場合、追加で1回ダメージを与える。"
+    "Description": "全ての敵に{{Damage}}ダメージを{{Value1}}回与える。<br /><PlayerName />が<h>臨時火力</h>を得ている場合、追加で1回ダメージを与える。"
   },
   "RemiliaBat": {
     "Name": "蝙蝠変化",
-    "Description": "<h>臨時火力</h><Value1 />を得る。<br /><h>グレイズ</h><Value2 />を得る。"
+    "Description": "<h>臨時火力</h>{{Value1}}を得る。<br /><h>グレイズ</h>{{Value2}}を得る。"
   },
   "FlanFirepower": {
     "Name": "そして誰もいなくなるか？",
@@ -1964,15 +1852,15 @@
   },
   "MeihongPower": {
     "Name": "不死の炎",
-    "Description": "<PlayerName />のターン開始時、<h>火力</h><Value1 />を得る。<br />戦闘終了時、<PlayerName /> のライフが半分以下の場合、ライフを<Value2 />回復する。"
+    "Description": "<PlayerName />のターン開始時、<h>火力</h>{{Value1}}を得る。<br />戦闘終了時、<PlayerName /> のライフが半分以下の場合、ライフを{{Value2}}回復する。"
   },
   "SummerFlower": {
     "Name": "真夏の花",
-    "Description": "<Damage />ダメージを与える。<br />この戦闘中、全ての<SelfName />のダメージが<Value1 />増加する。"
+    "Description": "{{Damage}}ダメージを与える。<br />この戦闘中、全ての<SelfName />のダメージが{{Value1}}増加する。"
   },
   "PatchouliGreenAttack": {
     "Name": "春色の閃光",
-    "Description": "<Damage />ダメージを与える。<br />このカードは現在のマナの総数がマナ基盤のマナの総数より多い時のみ使用できる。"
+    "Description": "{{Damage}}ダメージを与える。<br />このカードは現在のマナの総数がマナ基盤のマナの総数より多い時のみ使用できる。"
   },
   "RangziSeed": {
     "Name": "春植えざれば秋実らず",
@@ -1981,46 +1869,46 @@
   },
   "AhongMana": {
     "Name": "桜色の海",
-    "Description": "このカードが手札に加えられた時、<h>活力</h>を<Value1 />枚手札に加えて<SelfName />を<h>廃棄</h>する。",
-    "UpgradedDescription": "このカードが手札に加えられた時、<h>活力</h>を<Value1 />枚手札に加えた後手札のランダムなカード<Value2 />枚を<h>アップグレード</h>し、<SelfName />を<h>廃棄</h>する。"
+    "Description": "このカードが手札に加えられた時、<h>活力</h>を{{Value1}}枚手札に加えて<SelfName />を<h>廃棄</h>する。",
+    "UpgradedDescription": "このカードが手札に加えられた時、<h>活力</h>を{{Value1}}枚手札に加えた後手札のランダムなカード{{Value2}}枚を<h>アップグレード</h>し、<SelfName />を<h>廃棄</h>する。"
   },
   "RangziFanshu": {
     "Name": "スイートポテトルーム",
-    "Description": "戦闘終了時、ライフを<Value1 />回復する。"
+    "Description": "戦闘終了時、ライフを{{Value1}}回復する。"
   },
   "SunflowerDefense": {
     "Name": "太陽の畑",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>真夏の花</h>を<Value1 />枚手札に加える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>真夏の花</h>を{{Value1}}枚手札に加える。"
   },
   "YouxiangMoon": {
     "Name": "花鳥風月",
-    "Description": "<PlayerName />のターン開始時に、<Mana />を得る。<br /><h>真夏の花</h>を<Value1 />枚手札に加える。"
+    "Description": "<PlayerName />のターン開始時に、<Mana />を得る。<br /><h>真夏の花</h>を{{Value1}}枚手札に加える。"
   },
   "DizangLove": {
     "Name": "即席菩薩",
-    "Description_1.5.1": "コモンカードをプレイするたび、<PlayerName />は<h>臨時火力</h><Value1 />を得る。",
-    "UpgradedDescription_1.5.1": "コモンカードをプレイするたび、<PlayerName />は<h>臨時火力</h><Value1 />を得る。<br /><h>活力</h>を1枚手札に加える。",
-    "Description_1.6.1": "最大ライフを<Value1 />増やす。<br />全ての<SelfName />の効果は各戦闘で1回しか発動しない。"
+    "Description_1.5.1": "コモンカードをプレイするたび、<PlayerName />は<h>臨時火力</h>{{Value1}}を得る。",
+    "UpgradedDescription_1.5.1": "コモンカードをプレイするたび、<PlayerName />は<h>臨時火力</h>{{Value1}}を得る。<br /><h>活力</h>を1枚手札に加える。",
+    "Description_1.6.1": "最大ライフを{{Value1}}増やす。<br />全ての<SelfName />の効果は各戦闘で1回しか発動しない。"
   },
   "YuyukoSing": {
     "Name": "蝶の羽風",
-    "Description": "<Damage />ダメージを与える。<br />このカードは複数回<h>アップグレード</h>できる。"
+    "Description": "{{Damage}}ダメージを与える。<br />このカードは複数回<h>アップグレード</h>できる。"
   },
   "DanmuJade": {
     "Name": "弾幕の玉繭",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><h>幻虹</h>を<Value1 />枚手札に加える。<br /><h><Mana />につき</h>：<h>火力</h><Value2 />と<h>霊力</h><Value2 />を得る。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><h>幻虹</h>を{{Value1}}枚手札に加える。<br /><h><Mana />につき</h>：<h>火力</h>{{Value2}}と<h>霊力</h>{{Value2}}を得る。"
   },
   "YouxiangAttack": {
     "Name": "幻想郷の開花",
-    "Description": "<Damage />ダメージを与える。<br /><h>追加の<Mana />につき</h>：与えるダメージを<Value1 />増やす。<br /><Value2 />点以上のマナを支払って使用している場合、<h>精密</h>を持つ。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>追加の<Mana />につき</h>：与えるダメージを{{Value1}}増やす。<br />{{Value2}}点以上のマナを支払って使用している場合、<h>精密</h>を持つ。"
   },
   "TakaneDefense": {
     "Name": "最奥の森域",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>追加の<Mana />につき</h>：得る<h>ブロック</h>が<Value1 />増加する。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>追加の<Mana />につき</h>：得る<h>ブロック</h>が{{Value1}}増加する。"
   },
   "YonglinBurst": {
     "Name": "胡蝶夢丸",
-    "Description": "このターンの間与える攻撃ダメージが倍になる。<br />カードを<Value1 />枚引き、<Mana />を得る。<h>オーバードラフト</h><Value2 />。"
+    "Description": "このターンの間与える攻撃ダメージが倍になる。<br />カードを{{Value1}}枚引き、<Mana />を得る。<h>オーバードラフト</h>{{Value2}}。"
   },
   "GreenLotus": {
     "Name": "月明かりの水蓮",
@@ -2028,31 +1916,31 @@
   },
   "LimaoSchool": {
     "Name": "狸の化け学校",
-    "Description": "ランダムな<Value1 />枚の<h>弾幕変化</h>から<Value2 />枚を選び、その効果を得る。"
+    "Description": "ランダムな{{Value1}}枚の<h>弾幕変化</h>から{{Value2}}枚を選び、その効果を得る。"
   },
   "MorphBird": {
     "Name": "延羽化弾幕変化",
-    "Description": "<h>グレイズ</h><Value1 />を得る。"
+    "Description": "<h>グレイズ</h>{{Value1}}を得る。"
   },
   "MorphDog": {
     "Name": "肉食化弾幕変化",
-    "Description": "<h>火力</h><Value1 />を得る。"
+    "Description": "<h>火力</h>{{Value1}}を得る。"
   },
   "MorphFrog": {
     "Name": "両生化弾幕変化",
-    "Description": "最大ライフ<Value1 />を得る。"
+    "Description": "最大ライフ{{Value1}}を得る。"
   },
   "MorphMan": {
     "Name": "霊長化弾幕変化",
-    "Description": "<Power /><Value1 />を得る。"
+    "Description": "<Power />{{Value1}}を得る。"
   },
   "HuiyeAttack": {
     "Name": "蓬莱の樹海",
-    "Description": "<h>支払ったマナの色1種類につき</h>：敵全体に<Damage />ダメージを与える。<br /><Value2 />点以上のマナを支払って使用した場合、<h>廃棄</h>したカードを最大<Value1 />枚手札に戻す。"
+    "Description": "<h>支払ったマナの色1種類につき</h>：敵全体に{{Damage}}ダメージを与える。<br />{{Value2}}点以上のマナを支払って使用した場合、<h>廃棄</h>したカードを最大{{Value1}}枚手札に戻す。"
   },
   "HuiyeMana": {
     "Name": "竹取物語",
-    "Description": "<PlayerName />のターン開始時にランダムなマナ<Value1 />点を得る。ターン毎に得るマナが<Value1 />点増える。"
+    "Description": "<PlayerName />のターン開始時にランダムなマナ{{Value1}}点を得る。ターン毎に得るマナが{{Value1}}点増える。"
   },
   "WManaCard": {
     "Name": "光明",
@@ -2084,27 +1972,27 @@
   },
   "Astrology": {
     "Name": "星占い",
-    "Description": "<h>占術</h><Scry />。<br />カードを<Value1 />枚引く。"
+    "Description": "<h>占術</h>{{Scry}}。<br />カードを{{Value1}}枚引く。"
   },
   "Xiaozhuo": {
     "Name": "ちょい飲み",
-    "Description": "<h>臨時火力</h><Value1 />を得る。"
+    "Description": "<h>臨時火力</h>{{Value1}}を得る。"
   },
   "Shoot": {
     "Name": "ショット",
-    "Description": "<Damage />ダメージを与える。"
+    "Description": "{{Damage}}ダメージを与える。"
   },
   "Boundary": {
     "Name": "結界",
-    "Description": "<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。"
   },
   "ShopAttack": {
     "Name": "きゅうりミサイル",
-    "Description": "<Damage />ダメージを与える。<br />カードを<Value1 />枚引く。"
+    "Description": "{{Damage}}ダメージを与える。<br />カードを{{Value1}}枚引く。"
   },
   "ShopDefense": {
     "Name": "クリーンエネルギー",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />カードを<Value1 />枚引く。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />カードを{{Value1}}枚引く。"
   },
   "ShopSearch": {
     "Name": "個人用レーダー",
@@ -2112,27 +2000,27 @@
   },
   "MoonSea": {
     "Name": "静かの海（裏）",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>純粋</h>を1枚手札に加える。",
-    "UpgradedDescription": "<Block /><h>ブロック</h>を得る。<br /><h>純粋</h>と<h>水沫</h>のうち1枚を選んで手札に加える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>純粋</h>を1枚手札に加える。",
+    "UpgradedDescription": "{{Block}}<h>ブロック</h>を得る。<br /><h>純粋</h>と<h>水沫</h>のうち1枚を選んで手札に加える。"
   },
   "CommonFire": {
     "Name": "弱者の力",
-    "Description": "コモンカードを使用する度、<PlayerName />は<h>臨時火力</h><Value1 />を得る。",
-    "UpgradedDescription": "コモンカードを使用する度、<PlayerName />は<h>臨時火力</h><Value1 />を得る。<br /><h>純粋</h>を1枚手札に加える。"
+    "Description": "コモンカードを使用する度、<PlayerName />は<h>臨時火力</h>{{Value1}}を得る。",
+    "UpgradedDescription": "コモンカードを使用する度、<PlayerName />は<h>臨時火力</h>{{Value1}}を得る。<br /><h>純粋</h>を1枚手札に加える。"
   },
   "FengjiAttack": {
     "Name": "分解の風",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><ManaC /><h>ごとに</h>：ダメージを<Value1 />増やす。",
-    "UpgradedDescription": "敵全体に<Damage />ダメージを<Value2 />回与える。<br /><ManaC /><h>ごとに</h>：ダメージを<Value1 />増やす。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><ManaC /><h>ごとに</h>：ダメージを{{Value1}}増やす。",
+    "UpgradedDescription": "敵全体に{{Damage}}ダメージを{{Value2}}回与える。<br /><ManaC /><h>ごとに</h>：ダメージを{{Value1}}増やす。"
   },
   "YijiSkill": {
     "Name": "神降ろし",
-    "Description": "ランダムな<Value1 />つの<he>神力</he>から1つを選び、その効果を得る。",
-    "UpgradedDescription": "ランダムな<Value1 />つの<he>神力</he>から1つを選び、その効果を得る。<br />レアな効果が出現する。"
+    "Description": "ランダムな{{Value1}}つの<he>神力</he>から1つを選び、その効果を得る。",
+    "UpgradedDescription": "ランダムな{{Value1}}つの<he>神力</he>から1つを選び、その効果を得る。<br />レアな効果が出現する。"
   },
   "MoonWorld": {
     "Name": "穢れ無き世界",
-    "Description": "<PlayerName />のターン開始時、手札のランダムなカード<Value1 />枚に<h>浄化</h>を付与しコストから有色のマナシンボルを取り除く。"
+    "Description": "<PlayerName />のターン開始時、手札のランダムなカード{{Value1}}枚に<h>浄化</h>を付与しコストから有色のマナシンボルを取り除く。"
   },
   "MarisaShopTwnm": {
     "Name": "万引き",
@@ -2140,7 +2028,7 @@
   },
   "YijiEarthSpike": {
     "Name": "祗園様の力",
-    "Description": "敵全体に<Damage />ダメージを与え、<h>脱力</h><Value1 />を付与する。"
+    "Description": "敵全体に{{Damage}}ダメージを与え、<h>脱力</h>{{Value1}}を付与する。"
   },
   "YijiPurify": {
     "Name": "伊豆能売の禊",
@@ -2148,48 +2036,48 @@
   },
   "YijiGraze": {
     "Name": "天宇受賣命の舞",
-    "Description": "<h>グレイズ</h><Value1 />を得る。<br />カードを<Value2 />枚引く。"
+    "Description": "<h>グレイズ</h>{{Value1}}を得る。<br />カードを{{Value2}}枚引く。"
   },
   "YijiFirepower": {
     "Name": "愛宕様の火",
-    "Description": "<h>火力</h><Value1 />と<h>臨時火力</h><Value1 />を得る。<br /><Value2 />枚のランダムなコモンの攻撃カードを手札に加える。<br />それらは<h>廃棄</h>、<h>虚無</h>、<h>浄化</h>を持つ。"
+    "Description": "<h>火力</h>{{Value1}}と<h>臨時火力</h>{{Value1}}を得る。<br />{{Value2}}枚のランダムなコモンの攻撃カードを手札に加える。<br />それらは<h>廃棄</h>、<h>虚無</h>、<h>浄化</h>を持つ。"
   },
   "HuiyinAttack": {
     "Name": "水戸の光圀",
-    "Description": "<Damage />ダメージを与える。<br />手札のカードを最大 <Value1 /> 枚まで捨てる。捨てた枚数分だけカードを引く。"
+    "Description": "{{Damage}}ダメージを与える。<br />手札のカードを最大 {{Value1}} 枚まで捨てる。捨てた枚数分だけカードを引く。"
   },
   "Panzi": {
     "Name": "水皿",
-    "Description": "<Damage />ダメージを与える。<br /><h>手札に加わった時</h>：<SelfName />のコピーを１枚手札に加える。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>手札に加わった時</h>：<SelfName />のコピーを１枚手札に加える。"
   },
   "ReadBook": {
     "Name": "本読み",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>初見</h>：<Value1 />枚のランダムな青か白、またはその2色のカードから1枚を選び、手札に加える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>初見</h>：{{Value1}}枚のランダムな青か白、またはその2色のカードから1枚を選び、手札に加える。"
   },
   "ShuimuBlock": {
     "Name": "石積み",
-    "Description": "<Block /><h>ブロック</h>を得る。このカードのブロック値を永久に<Value1 />増加させる。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。このカードのブロック値を永久に{{Value1}}増加させる。"
   },
   "TiangouOrder": {
     "Name": "大天狗の号令",
-    "Description": "<Damage />ダメージを与える。<br />その敵が攻撃によるダメージを受ける度、<PlayerName />は<Value1 /><h>ブロック</h>を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br />その敵が攻撃によるダメージを受ける度、<PlayerName />は{{Value1}}<h>ブロック</h>を得る。"
   },
   "TianziRock": {
     "Name": "有頂天の絶壁",
-    "Description": "<PlayerName />が受ける攻撃ダメージを<Value1 />減らす。<br />この効果は重複しない。<br /><PlayerName />の<h>ロックオン</h>を全て取り除く。",
-    "UpgradedDescription": "<PlayerName />が受ける攻撃ダメージを<Value1 />減らす。<br />この効果は重複しない。<br /><PlayerName />は<h>ロックオン</h>を受けない。"
+    "Description": "<PlayerName />が受ける攻撃ダメージを{{Value1}}減らす。<br />この効果は重複しない。<br /><PlayerName />の<h>ロックオン</h>を全て取り除く。",
+    "UpgradedDescription": "<PlayerName />が受ける攻撃ダメージを{{Value1}}減らす。<br />この効果は重複しない。<br /><PlayerName />は<h>ロックオン</h>を受けない。"
   },
   "YijiuDraw": {
     "Name": "竜宮の遣い",
-    "Description": "<h>占術</h><Scry />。<br />カードを<Value1 />枚引く。"
+    "Description": "<h>占術</h>{{Scry}}。<br />カードを{{Value1}}枚引く。"
   },
   "SeeFengshui": {
     "Name": "風水の洞察",
-    "Description": "<PlayerName />のターン開始時、<h>占術</h><Value1 />。<br />この<h>占術</h>で捨てた防御カード1枚につき<Value2 /><h>ブロック</h>を得る。"
+    "Description": "<PlayerName />のターン開始時、<h>占術</h>{{Value1}}。<br />この<h>占術</h>で捨てた防御カード1枚につき{{Value2}}<h>ブロック</h>を得る。"
   },
   "LanCard": {
     "Name": "式神の護り",
-    "Description": "<Value1 />枚のランダムなアンコモンカードから1枚を選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
+    "Description": "{{Value1}}枚のランダムなアンコモンカードから1枚を選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
   },
   "RainbowMarket": {
     "Name": "月虹市場",
@@ -2197,11 +2085,11 @@
   },
   "NiuqiDefense": {
     "Name": "ストーンベイビー",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />捨て札のカード1枚につき得る<h>ブロック</h>が<Value1 />増える。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />捨て札のカード1枚につき得る<h>ブロック</h>が{{Value1}}増える。"
   },
   "XiaodingKill": {
     "Name": "脱魂の儀",
-    "Description": "ライフが<Value1 />以下の対象を即死させる。"
+    "Description": "ライフが{{Value1}}以下の対象を即死させる。"
   },
   "SijiCard": {
     "Name": "白黒はっきり",
@@ -2209,11 +2097,11 @@
   },
   "YukariAttack": {
     "Name": "生と死の境界",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br /><h>成長</h>：ダメージを<Value2 />増やす。<br /><h>ターン終了時</h>：<PlayerName />のライフがこのターン中に増減していた場合、捨て札から<SelfName />を<h>臨時コスト</h>を<Mana />にして手札に戻す。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br /><h>成長</h>：ダメージを{{Value2}}増やす。<br /><h>ターン終了時</h>：<PlayerName />のライフがこのターン中に増減していた場合、捨て札から<SelfName />を<h>臨時コスト</h>を<Mana />にして手札に戻す。"
   },
   "KokoroDance": {
     "Name": "暗黒能楽",
-    "Description": "敵がデバフを受ける度、その敵に<Value1 />ダメージを与える。<br />敵全体に<h>臨時火力ダウン</h><Value2 />を与える。"
+    "Description": "敵がデバフを受ける度、その敵に{{Value1}}ダメージを与える。<br />敵全体に<h>臨時火力ダウン</h>{{Value2}}を与える。"
   },
   "FutoLight": {
     "Name": "大物忌正餐",
@@ -2221,11 +2109,11 @@
   },
   "HuiyeTime": {
     "Name": "永遠と須臾",
-    "Description": "手札を最大<Value1 />枚まで選び、このターンの間<h>保留</h>する。<br /><PlayerName />のターンを終了し、追加ターンを得る。<br />そのターン、<PlayerName />はカードを<Value1 />枚しか使用できない。"
+    "Description": "手札を最大{{Value1}}枚まで選び、このターンの間<h>保留</h>する。<br /><PlayerName />のターンを終了し、追加ターンを得る。<br />そのターン、<PlayerName />はカードを{{Value1}}枚しか使用できない。"
   },
   "QingeUpgrade": {
     "Name": "邪仙の秘法",
-    "Description": "<Damage />ダメージを与える。<br /><h>退治</h>：カードを1枚永久に<h>アップグレード</h>する。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>退治</h>：カードを1枚永久に<h>アップグレード</h>する。"
   },
   "TannvCard": {
     "Name": "逆転する運命",
@@ -2233,19 +2121,19 @@
   },
   "SanaeMiracle": {
     "Name": "白昼の客星",
-    "Description": "敵全体に<Damage />ダメージを<Value1 />回与える。<br />山札が0枚の場合、このカードのコストは<Mana />。"
+    "Description": "敵全体に{{Damage}}ダメージを{{Value1}}回与える。<br />山札が0枚の場合、このカードのコストは<Mana />。"
   },
   "ChengDefense": {
     "Name": "天仙鳴動",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />次の<PlayerName />のターン開始時に<Block /><h>ブロック</h>を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />次の<PlayerName />のターン開始時に{{Block}}<h>ブロック</h>を得る。"
   },
   "MogongAttack": {
     "Name": "埴輪の造形",
-    "Description": "<Damage />ダメージを与える。<br /><Block /><h>ブロック</h>を得る。<br /><SelfName />が与えるダメージや<h>ブロック</h>の値は、<SelfName />が手札にある間に使用した他のカードのダメージや<h>ブロック</h>の最大値になる。"
+    "Description": "{{Damage}}ダメージを与える。<br />{{Block}}<h>ブロック</h>を得る。<br /><SelfName />が与えるダメージや<h>ブロック</h>の値は、<SelfName />が手札にある間に使用した他のカードのダメージや<h>ブロック</h>の最大値になる。"
   },
   "SanaeStar": {
     "Name": "星落とし",
-    "Description": "カードを<Value1 />枚引く。<br /><h>神恩</h><Value2 />を得る。"
+    "Description": "カードを{{Value1}}枚引く。<br /><h>神恩</h>{{Value2}}を得る。"
   },
   "TianziMana": {
     "Name": "天人飛翔",
@@ -2253,35 +2141,35 @@
   },
   "HappyNewYear": {
     "Name": "初詣",
-    "Description": "3枚のランダムな攻撃または防御カードから1枚を手札に加える。<br />攻撃カードの場合<h>火力</h><Value1 />を得る。<br />防御カードの場合<h>霊力</h><Value1 />を得る。"
+    "Description": "3枚のランダムな攻撃または防御カードから1枚を手札に加える。<br />攻撃カードの場合<h>火力</h>{{Value1}}を得る。<br />防御カードの場合<h>霊力</h>{{Value1}}を得る。"
   },
   "HuashanDefense": {
     "Name": "務光の雷弾",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />このターン、<h>帯電</h><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />このターン、<h>帯電</h>{{Value1}}を得る。"
   },
   "ZhenmiaowanAttack": {
     "Name": "一寸法師の末裔",
-    "Description": "<Damage />ダメージを与える。<br />このターン、スキルカードのコストを<Mana />減らす。",
-    "UpgradedDescription": "<Damage />ダメージを与える。<br />このターン、全てのカードのコストを<Mana />減らす。"
+    "Description": "{{Damage}}ダメージを与える。<br />このターン、スキルカードのコストを<Mana />減らす。",
+    "UpgradedDescription": "{{Damage}}ダメージを与える。<br />このターン、全てのカードのコストを<Mana />減らす。"
   },
   "XingMoney": {
     "Name": "レイディアントトレジャーガン",
-    "Description": "<Damage />ダメージを与える。<br /><h>退治</h>：<Value1 /><Money />を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>退治</h>：{{Value1}}<Money />を得る。"
   },
   "SanaeSummonGod": {
     "Name": "サモンタケミナカタ",
-    "Description": "2ターン後の<PlayerName />のターン開始時、<h>火力</h>と<h>霊力</h>を<Value1 />得る。",
-    "UpgradedDescription": "次の<PlayerName />のターン開始時、<h>火力</h>と<h>霊力</h>を<Value1 />得る。",
-    "Description_1.6.1": "<h>神恩</h><Value2 />を得る。<br />2ターン後の<PlayerName />のターン開始時、<h>火力</h>と<h>霊力</h>を<Value1 />得る。",
-    "UpgradedDescription_1.6.1": "<h>神恩</h><Value2 />を得る。<br />次の<PlayerName />のターン開始時、<h>火力</h>と<h>霊力</h>を<Value1 />得る。"
+    "Description": "2ターン後の<PlayerName />のターン開始時、<h>火力</h>と<h>霊力</h>を{{Value1}}得る。",
+    "UpgradedDescription": "次の<PlayerName />のターン開始時、<h>火力</h>と<h>霊力</h>を{{Value1}}得る。",
+    "Description_1.6.1": "<h>神恩</h>{{Value2}}を得る。<br />2ターン後の<PlayerName />のターン開始時、<h>火力</h>と<h>霊力</h>を{{Value1}}得る。",
+    "UpgradedDescription_1.6.1": "<h>神恩</h>{{Value2}}を得る。<br />次の<PlayerName />のターン開始時、<h>火力</h>と<h>霊力</h>を{{Value1}}得る。"
   },
   "PoorAttack": {
     "Name": "貧困化",
-    "Description": "<Value1 /><Money />を失う。<br /><Damage />ダメージを2回与える。"
+    "Description": "{{Value1}}<Money />を失う。<br />{{Damage}}ダメージを2回与える。"
   },
   "AliceAttack": {
     "Name": "デヴィリーライトレイ",
-    "Description": "<Damage />ダメージを与える。<br /><Mana />を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br /><Mana />を得る。"
   },
   "BaitianCard": {
     "Name": "稗田の転生",
@@ -2290,11 +2178,11 @@
   },
   "YukariBox": {
     "Name": "開いた玉匣",
-    "Description": "<h>占術</h><Scry />、カードを<Value1 />枚引く。<br />捨て札を山札に加え、山札をシャッフルする。"
+    "Description": "<h>占術</h>{{Scry}}、カードを{{Value1}}枚引く。<br />捨て札を山札に加え、山札をシャッフルする。"
   },
   "MeilingWater": {
     "Name": "背水の陣",
-    "Description": "<h>火力</h><Value1 />を得る。<br />山札からランダムな<Value2 />枚の攻撃カードを手札に加え、<h>臨時コスト</h>を<Mana />にする。<br /><PlayerName />のターン開始時、ライフを<Value2 />失う。"
+    "Description": "<h>火力</h>{{Value1}}を得る。<br />山札からランダムな{{Value2}}枚の攻撃カードを手札に加え、<h>臨時コスト</h>を<Mana />にする。<br /><PlayerName />のターン開始時、ライフを{{Value2}}失う。"
   },
   "NueExile": {
     "Name": "平安のダーククラウド",
@@ -2302,28 +2190,28 @@
   },
   "HuiyinRetain": {
     "Name": "一条戻り橋",
-    "Description": "捨て札から<Value1 />枚までのカードを選び手札に加える。それらを1ターンの間<h>保留</h>する。<br />このターンを終了し、追加ターンを開始する。<br /><h>時間制限</h><Mana />。"
+    "Description": "捨て札から{{Value1}}枚までのカードを選び手札に加える。それらを1ターンの間<h>保留</h>する。<br />このターンを終了し、追加ターンを開始する。<br /><h>時間制限</h><Mana />。"
   },
   "JunkoNightmare": {
     "Name": "震え凍える悪夢",
-    "Description": "敵全体に<Damage />ダメージを<Value1 />回与える 。<br />すべての手札を廃棄し、同じ数の<h>純粋</h>を手札に加える。",
-    "UpgradedDescription": "<Value2 />枚までの手札を選択する。<br />敵全体に<Damage />ダメージを<Value1 />回与える。<br />選んだカード以外の手札を<h>廃棄</h>し、同じ数の<h>純粋</h>を手札に加える 。"
+    "Description": "敵全体に{{Damage}}ダメージを{{Value1}}回与える 。<br />すべての手札を廃棄し、同じ数の<h>純粋</h>を手札に加える。",
+    "UpgradedDescription": "{{Value2}}枚までの手札を選択する。<br />敵全体に{{Damage}}ダメージを{{Value1}}回与える。<br />選んだカード以外の手札を<h>廃棄</h>し、同じ数の<h>純粋</h>を手札に加える 。"
   },
   "XiaosanReflect": {
     "Name": "反撃の弾幕",
-    "Description": "<Shield /><h>バリア</h>を得る。<br /><h>反射</h><Value1 />を得る。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br /><h>反射</h>{{Value1}}を得る。"
   },
   "SuikaDraw": {
     "Name": "酒鬼による雲集",
-    "Description": "手札が<Value1 />枚になるまでカードを引く。"
+    "Description": "手札が{{Value1}}枚になるまでカードを引く。"
   },
   "FourFlan": {
     "Name": "フォーオブアカインド",
-    "Description": "<Damage />ダメージを与える。<br /><h>火力</h><Value1 />を得る。<br /><h>戦闘開始時</h>：このカードのコピーを<Value2 />枚山札に加える。<br />それらは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>火力</h>{{Value1}}を得る。<br /><h>戦闘開始時</h>：このカードのコピーを{{Value2}}枚山札に加える。<br />それらは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
   },
   "YijiuAttack": {
     "Name": "龍神の稲光り",
-    "Description": "<Damage />ダメージを与える。<br /><SelfName />で敵を撃破した場合、<SelfName />を<h>廃棄</h>した後<h>天衣無縫</h><Value1 />を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br /><SelfName />で敵を撃破した場合、<SelfName />を<h>廃棄</h>した後<h>天衣無縫</h>{{Value1}}を得る。"
   },
   "ReisenMana": {
     "Name": "幻視調律",
@@ -2331,39 +2219,39 @@
   },
   "BailianMagic": {
     "Name": "魔神復誦",
-    "Description": "このターン中に次に使用する<h>能力</h>カード<Value1 />枚は二回使用される。"
+    "Description": "このターン中に次に使用する<h>能力</h>カード{{Value1}}枚は二回使用される。"
   },
   "HekaHellRain": {
     "Name": "地獄の雨",
-    "Description": "ターン終了時、敵全体にそのターンにプレイしたカードの枚数の<Value1 />倍のダメージを与える。"
+    "Description": "ターン終了時、敵全体にそのターンにプレイしたカードの枚数の{{Value1}}倍のダメージを与える。"
   },
   "ReisenAttack": {
     "Name": "狂乱の夢",
-    "Description": "<h><Mana />につき</h>：敵全体に<Damage />ダメージを与える。"
+    "Description": "<h><Mana />につき</h>：敵全体に{{Damage}}ダメージを与える。"
   },
   "FlanPlayAlone": {
     "Name": "ひとり遊び",
-    "Description": "<h>臨時火力</h><Value1 />を得る。<br />攻撃カード以外のカードをすべて捨てる。"
+    "Description": "<h>臨時火力</h>{{Value1}}を得る。<br />攻撃カード以外のカードをすべて捨てる。"
   },
   "FangxiangHeal": {
     "Name": "スコアデザイアイーター",
-    "Description": "ランダムな<Value1 />枚の捨て札を<h>廃棄</h>する。<h>廃棄</h>したカード一枚ごとにライフを<Value2 />回復する。"
+    "Description": "ランダムな{{Value1}}枚の捨て札を<h>廃棄</h>する。<h>廃棄</h>したカード一枚ごとにライフを{{Value2}}回復する。"
   },
   "HehuanAttack": {
     "Name": "浮世の関を超える山姥",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br />カードを<Value2 />枚引く。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br />カードを{{Value2}}枚引く。"
   },
   "QingeHeal": {
     "Name": "死霊術",
-    "Description": "<h>臨時火力</h><Value1 />を得る。<br />ライフを<Value2 />回復して、次の<PlayerName />のターン、ライフを<Value2 />失う。"
+    "Description": "<h>臨時火力</h>{{Value1}}を得る。<br />ライフを{{Value2}}回復して、次の<PlayerName />のターン、ライフを{{Value2}}失う。"
   },
   "RinDraw": {
     "Name": "怨霊支配",
-    "Description": "状態異常を引くたび、カードを<Value1 />枚引く。"
+    "Description": "状態異常を引くたび、カードを{{Value1}}枚引く。"
   },
   "CloseEyeShoot": {
     "Name": "クローズアイショット",
-    "Description": "ランダムな敵に<Damage />ダメージを<Value1 />回与える。"
+    "Description": "ランダムな敵に{{Damage}}ダメージを{{Value1}}回与える。"
   },
   "KongMana": {
     "Name": "炉心融解",
@@ -2371,70 +2259,70 @@
   },
   "Shengyan": {
     "Name": "祝宴",
-    "Description": "<Damage />ダメージを与える。<br /><h>退治</h>：最大ライフ<Value1 />を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>退治</h>：最大ライフ{{Value1}}を得る。"
   },
   "ModuoluoFire": {
     "Name": "穢那の火",
-    "Description": "<ManaP />を支払う度、敵全体に<Value1 />ダメージを与える。"
+    "Description": "<ManaP />を支払う度、敵全体に{{Value1}}ダメージを与える。"
   },
   "Zhulianshen": {
     "Name": "山の神の加護",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>庇護</h><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>庇護</h>{{Value1}}を得る。"
   },
   "LilyChun": {
     "Name": "春ですよー！",
-    "Description": "ランダムなマナ総量が1のカードを<Value1 />枚手札に加える。それらは<h>廃棄</h>と<h>虚無</h>を得る。",
-    "UpgradedDescription": "ランダムなマナ総量が1のカードを<Value1 />枚手札に加える。それらは<h>臨時コスト</h><Mana />と<h>廃棄</h>、<h>虚無</h>を得る。"
+    "Description": "ランダムなマナ総量が1のカードを{{Value1}}枚手札に加える。それらは<h>廃棄</h>と<h>虚無</h>を得る。",
+    "UpgradedDescription": "ランダムなマナ総量が1のカードを{{Value1}}枚手札に加える。それらは<h>臨時コスト</h><Mana />と<h>廃棄</h>、<h>虚無</h>を得る。"
   },
   "XiangziEcho": {
     "Name": "マウンテンエコー",
-    "Description": "手札からカードを<Value1 />枚まで選び、<h>反復</h>を与える。"
+    "Description": "手札からカードを{{Value1}}枚まで選び、<h>反復</h>を与える。"
   },
   "YoumuHybrid": {
     "Name": "半人半霊",
-    "Description": "<ManaW /><h>につき</h>：手札のカードを最大<Value1 />枚<h>廃棄</h>する。<br /><ManaG /><h>につき</h>：<h>グレイズ</h><Value2 />を得る。",
-    "UpgradedDescription": "<ManaW /><h>につき</h>：手札、山札、捨て札からカードを最大<Value1 />枚<h>廃棄</h>する。<br /><ManaG /><h>につき</h>：<h>グレイズ</h><Value2 />を得る。"
+    "Description": "<ManaW /><h>につき</h>：手札のカードを最大{{Value1}}枚<h>廃棄</h>する。<br /><ManaG /><h>につき</h>：<h>グレイズ</h>{{Value2}}を得る。",
+    "UpgradedDescription": "<ManaW /><h>につき</h>：手札、山札、捨て札からカードを最大{{Value1}}枚<h>廃棄</h>する。<br /><ManaG /><h>につき</h>：<h>グレイズ</h>{{Value2}}を得る。"
   },
   "YonglinUpgrade": {
     "Name": "仙香玉兎",
-    "Description": "ライフを<Value2 />回復する。<br />ターン開始時に、ランダムな手札のカードを<Value1 />枚<h>アップグレード</h>する。"
+    "Description": "ライフを{{Value2}}回復する。<br />ターン開始時に、ランダムな手札のカードを{{Value1}}枚<h>アップグレード</h>する。"
   },
   "SanaeRice": {
     "Name": "五穀豊穣ライスシャワー",
-    "Description": "<PlayerName />のデバフをすべて削除する。<br />ライフを<Value1 />回復する。"
+    "Description": "<PlayerName />のデバフをすべて削除する。<br />ライフを{{Value1}}回復する。"
   },
   "SakuraBlade": {
     "Name": "桜花閃々",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br /><h>ロックオン</h><Value1 />を与える。<br /><h>グレイズ</h><Value1 />を得る。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br /><h>ロックオン</h>{{Value1}}を与える。<br /><h>グレイズ</h>{{Value1}}を得る。"
   },
   "YouxiangWake": {
     "Name": "定時起床",
-    "Description": "<Shield /><h>バリア</h>を得る。<br />2ターン後のターン開始時、<h>火力</h><Value1 />を得て、山札からランダムな<Value2 />枚の攻撃カードを手札に加える。<br />それらの<h>臨時コスト</h>は<Mana />。",
-    "UpgradedDescription": "<Shield /><h>バリア</h>を得る。<br />次のターン開始時、<h>火力</h><Value1 />を得て、山札からランダムな<Value2 />枚の攻撃カードを手札に加える。<br />それらの<h>臨時コスト</h>は<Mana />。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br />2ターン後のターン開始時、<h>火力</h>{{Value1}}を得て、山札からランダムな{{Value2}}枚の攻撃カードを手札に加える。<br />それらの<h>臨時コスト</h>は<Mana />。",
+    "UpgradedDescription": "{{Shield}}<h>バリア</h>を得る。<br />次のターン開始時、<h>火力</h>{{Value1}}を得て、山札からランダムな{{Value2}}枚の攻撃カードを手札に加える。<br />それらの<h>臨時コスト</h>は<Mana />。"
   },
   "LongArm": {
     "Name": "のびーるアーム",
-    "Description": "<Damage />ダメージを与える。<br />使用時の手札が<Value1 />枚以上なら、<Mana />を得る。"
+    "Description": "{{Damage}}ダメージを与える。<br />使用時の手札が{{Value1}}枚以上なら、<Mana />を得る。"
   },
   "HatateShot": {
     "Name": "フルパノラマショット",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />残ったマナ1つにつき<Value1 /><h>ブロック</h>追加する。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br />残ったマナ1つにつき{{Value1}}<h>ブロック</h>追加する。"
   },
   "ZoufangWater": {
     "Name": "諏訪清水",
-    "Description": "<Damage />ダメージを<Value1 />回与える。<br />この戦闘中に使用した<h>能力</h>カード1枚につきダメージが<Value2 />増加する。"
+    "Description": "{{Damage}}ダメージを{{Value1}}回与える。<br />この戦闘中に使用した<h>能力</h>カード1枚につきダメージが{{Value2}}増加する。"
   },
   "MeilingRain": {
     "Name": "極彩沛雨",
-    "Description": "敵全体に<Damage />ダメージを<AttackTimes />回与える。<br /><h><Mana />につき</h>：追加で1回ダメージを与える。"
+    "Description": "敵全体に{{Damage}}ダメージを{{AttackTimes}}回与える。<br /><h><Mana />につき</h>：追加で1回ダメージを与える。"
   },
   "RuowujiCard": {
     "Name": "逆鱗の荒波",
-    "Description": "敵全体に<Damage />ダメージを与え、<h>溺水</h><Value1 />を与える。<br /><h>溺水</h>は重複しない。"
+    "Description": "敵全体に{{Damage}}ダメージを与え、<h>溺水</h>{{Value1}}を与える。<br /><h>溺水</h>は重複しない。"
   },
   "SkyWater": {
     "Name": "お天水の奇跡",
-    "Description": "<Shield /><h>バリア</h>を得る。<br />手札上限に達するまでカードを引く。"
+    "Description": "{{Shield}}<h>バリア</h>を得る。<br />手札上限に達するまでカードを引く。"
   },
   "LifeGame": {
     "Name": "生命遊戯-ライフゲーム-",
@@ -2443,73 +2331,73 @@
   },
   "PoisonTeaParty": {
     "Name": "疑惑のティーパーティー",
-    "Description": "<PlayerName />はライフを<Value1 />回復し、<h>毒</h><Value1 />を受ける。<br /><h>毒</h><Value2 />を与える。"
+    "Description": "<PlayerName />はライフを{{Value1}}回復し、<h>毒</h>{{Value1}}を受ける。<br /><h>毒</h>{{Value2}}を与える。"
   },
   "LigeluCard": {
     "Name": "蛍光の夜",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><Power /><Value1 />を得る。"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><Power />{{Value1}}を得る。"
   },
   "PaluxiCurse": {
     "Name": "丑の刻参り",
-    "Description": "<Damage />ダメージを与える。<br /><h>脱力</h><Value1 />を与える。<br /><h>弱体</h><Value1 />を与える。<br />ランダムな<h>厄災</h>を捨て札に加える。（その戦闘中のみ）"
+    "Description": "{{Damage}}ダメージを与える。<br /><h>脱力</h>{{Value1}}を与える。<br /><h>弱体</h>{{Value1}}を与える。<br />ランダムな<h>厄災</h>を捨て札に加える。（その戦闘中のみ）"
   },
   "BlackPoison": {
     "Name": "暗闇演舞",
-    "Description": "<PlayerName />が攻撃で敵のライフを減らす度、<h>毒</h><Value1 />を与える。"
+    "Description": "<PlayerName />が攻撃で敵のライフを減らす度、<h>毒</h>{{Value1}}を与える。"
   },
   "KisumeAttack": {
     "Name": "釣瓶落としの怪",
-    "Description": "<Damage /><h>ダメージ</h>を与える。<br /><Block /><h>ブロック</h>を得る。<br /><SelfName />がターンの最初に使用されたカードである場合、<h>ロックオン</h><Value1 />を与える。"
+    "Description": "{{Damage}}<h>ダメージ</h>を与える。<br />{{Block}}<h>ブロック</h>を得る。<br /><SelfName />がターンの最初に使用されたカードである場合、<h>ロックオン</h>{{Value1}}を与える。"
   },
   "MedicineGarden": {
     "Name": "鈴蘭の花園",
-    "Description": "敵全体のライフを<Value1 />回復する。<br />敵全体に<h>毒</h><Value1 />を与える。"
+    "Description": "敵全体のライフを{{Value1}}回復する。<br />敵全体に<h>毒</h>{{Value1}}を与える。"
   },
   "ZoufangSnake": {
     "Name": "土着神崇拝",
-    "Description": "ライフを<Value1 />失う。<br /><Value2 />枚のランダムな共通の<h>能力</h>レアカードから1枚選び、<h>臨時コスト</h><Mana />にして手札に加える。"
+    "Description": "ライフを{{Value1}}失う。<br />{{Value2}}枚のランダムな共通の<h>能力</h>レアカードから1枚選び、<h>臨時コスト</h><Mana />にして手札に加える。"
   },
   "YachieDefend": {
     "Name": "亀甲地獄",
-    "Description": "次の<Value1 />回、<PlayerName />がライフを失うときそれを無効化する。<br />その発生源が敵である場合、その敵に無効化した数値分のダメージを与える。"
+    "Description": "次の{{Value1}}回、<PlayerName />がライフを失うときそれを無効化する。<br />その発生源が敵である場合、その敵に無効化した数値分のダメージを与える。"
   },
   "JingyeGraze": {
     "Name": "狂いの落葉",
-    "Description": "<h>グレイズ</h><Value1 />を得る。<br /><PlayerName />が持つ<h>グレイズ</h>の<Value2 />倍の<h>臨時火力</h>を得る。"
+    "Description": "<h>グレイズ</h>{{Value1}}を得る。<br /><PlayerName />が持つ<h>グレイズ</h>の{{Value2}}倍の<h>臨時火力</h>を得る。"
   },
   "FangxiangAttack": {
     "Name": "ポイズンレイズ",
-    "Description": "<Damage />ダメージを<Value2 />回与える。<br />対象が<h>毒</h>を受けていない場合、代わりに<h>毒</h><Value1 />を与える。"
+    "Description": "{{Damage}}ダメージを{{Value2}}回与える。<br />対象が<h>毒</h>を受けていない場合、代わりに<h>毒</h>{{Value1}}を与える。"
   },
   "MeilingAbility": {
     "Name": "烈虹真拳",
-    "Description": "<PlayerName />は<h>火力</h>や<h>臨時火力</h>を本来の倍得る。<br /><h>火力</h><Value1 />を得る。"
+    "Description": "<PlayerName />は<h>火力</h>や<h>臨時火力</h>を本来の倍得る。<br /><h>火力</h>{{Value1}}を得る。"
   },
   "LimaoAttack": {
     "Name": "満月のポンポコリン",
-    "Description": "敵全体に<Damage />ダメージを与える、<Mana />を得る。<br /><h>成長</h>：追加の <Mana /> を得る。"
+    "Description": "敵全体に{{Damage}}ダメージを与える、<Mana />を得る。<br /><h>成長</h>：追加の <Mana /> を得る。"
   },
   "TodayYesterday": {
     "Name": "今昔幻想郷",
-    "Description": "<PlayerName />が敵の攻撃を<h>グレイズ</h>したとき<h>火力</h><Value1 />を得る。<br /><h>グレイズ</h><Value2 />を得る。"
+    "Description": "<PlayerName />が敵の攻撃を<h>グレイズ</h>したとき<h>火力</h>{{Value1}}を得る。<br /><h>グレイズ</h>{{Value2}}を得る。"
   },
   "AyaExtraTurn": {
     "Name": "幻想風靡",
-    "Description": "<PlayerName />のターンを終了し、追加ターンを得る。<br />次のターン開始時、<h>グレイズ</h><Value1 />を得る。<br /><h>時間制限</h><Mana />。",
-    "Description_1.7.0": "<h>グレイズ</h><Value1 />を得る。<br /><PlayerName />のターンを終了し、追加ターンを得る。<br /><h>時間制限</h><Mana />。"
+    "Description": "<PlayerName />のターンを終了し、追加ターンを得る。<br />次のターン開始時、<h>グレイズ</h>{{Value1}}を得る。<br /><h>時間制限</h><Mana />。",
+    "Description_1.7.0": "<h>グレイズ</h>{{Value1}}を得る。<br /><PlayerName />のターンを終了し、追加ターンを得る。<br /><h>時間制限</h><Mana />。"
   },
   "AyaWindGirl": {
     "Name": "風神少女",
-    "Description": "<h>風神少女</h><Value1 />を得る。"
+    "Description": "<h>風神少女</h>{{Value1}}を得る。"
   },
   "PatchouliLibrary": {
     "Name": "動かない大図書館",
-    "Description": "<Mana />を得る。<br /><Value1 />枚のランダムなレアカードから1枚を選んで手札に加える。そのカードは<h>廃棄</h>と<h>虚無</h>を得る。",
-    "UpgradedDescription": "<Mana />を得る。<br /><Value1 />枚のランダムなレアカードと<Value2 />枚のアンコモンカードから1枚を選んで手札に加える。そのカードは<h>廃棄</h>と<h>虚無</h>を得る。"
+    "Description": "<Mana />を得る。<br />{{Value1}}枚のランダムなレアカードから1枚を選んで手札に加える。そのカードは<h>廃棄</h>と<h>虚無</h>を得る。",
+    "UpgradedDescription": "<Mana />を得る。<br />{{Value1}}枚のランダムなレアカードと{{Value2}}枚のアンコモンカードから1枚を選んで手札に加える。そのカードは<h>廃棄</h>と<h>虚無</h>を得る。"
   },
   "SanaeRestart": {
     "Name": "海が割れる日",
-    "Description": "任意の枚数の手札と全ての捨て札を山札に戻し、山札をシャッフルする。<br />カードを<Value1 />枚引く。<br /><Mana />を得る。"
+    "Description": "任意の枚数の手札と全ての捨て札を山札に戻し、山札をシャッフルする。<br />カードを{{Value1}}枚引く。<br /><Mana />を得る。"
   },
   "JinziDoppelganger": {
     "Name": "世紀のダブルエスパー",
@@ -2517,17 +2405,17 @@
   },
   "JinziSuperExtraTurn": {
     "Name": "世紀のダブルエスパー",
-    "Description": "<PlayerName />が<h>通常ターン</h>を終了する度、<h>追加ターン</h>を開始する。<br />この効果で得た追加ターンでは<h>ブロック</h>と<h>グレイズ</h>が失われず、カードを<Value1 />枚しか使用できない。"
+    "Description": "<PlayerName />が<h>通常ターン</h>を終了する度、<h>追加ターン</h>を開始する。<br />この効果で得た追加ターンでは<h>ブロック</h>と<h>グレイズ</h>が失われず、カードを{{Value1}}枚しか使用できない。"
   },
   "AnimalSpirit": {
     "Name": "地獄の畜生道",
     "Description": "手札の他のカードが動物霊に憑依され、以下の効果の内の一つをランダムで得る。<br /><hr>オオカミ霊</hr>：<h>反復</h>を得る。<br /><hg>カワウソ霊</hg>：<h>補充</h>を得る。<br /><hp>オオワシ霊</hp>：臨時コスト<Mana />になる。",
-    "UpgradedDescription": "カードを<Value1 />枚引く。<br />手札のカードが動物霊に憑依され、以下の効果の内の一つをランダムで得る。<br /><hr>オオカミ霊</hr>：<h>反復</h>を得る。<br /><hg>カワウソ霊</hg>：<h>補充</h>を得る。<br /><hp>オオワシ霊</hp>：臨時コスト<Mana />になる。"
+    "UpgradedDescription": "カードを{{Value1}}枚引く。<br />手札のカードが動物霊に憑依され、以下の効果の内の一つをランダムで得る。<br /><hr>オオカミ霊</hr>：<h>反復</h>を得る。<br /><hg>カワウソ霊</hg>：<h>補充</h>を得る。<br /><hp>オオワシ霊</hp>：臨時コスト<Mana />になる。"
   },
   "PrismriverAll": {
     "Name": "合葬「プリズムコンチェルト」",
     "Description": "<Mana />を得る。<br />この戦闘中、<PlayerName />が得るマナは全て<ManaP />になる。<br />捨て札に<h>日の照射</h>、<h>月の静寂</h>、<h>星の煌めき</h>を加える。",
-    "UpgradedDescription": "<Mana />を得る。カードを<Value1 />枚引く。<br />この戦闘中、<PlayerName />が得るマナは全て<ManaP />になる。<br />捨て札に<h>日の照射</h>、<h>月の静寂</h>、<h>星の煌めき</h>を加える。"
+    "UpgradedDescription": "<Mana />を得る。カードを{{Value1}}枚引く。<br />この戦闘中、<PlayerName />が得るマナは全て<ManaP />になる。<br />捨て札に<h>日の照射</h>、<h>月の静寂</h>、<h>星の煌めき</h>を加える。"
   },
   "ZhenmiaowanAbility": {
     "Name": "小槌の魔力",
@@ -2535,13 +2423,13 @@
   },
   "HuiyeSuperExtraTurn": {
     "Name": "「永夜返し」",
-    "Description": "<PlayerName />が<h>通常ターン</h>を終了する度、追加ターンを開始する。この効果で得た追加ターンでは<h>ブロック</h>と<h>グレイズ</h>を失わず、カードを<Value1 />枚しか使用できない。",
-    "Description_1.7.0": "<PlayerName />が<h>通常ターン</h>を終了する度、追加ターンを開始する。この効果で得た追加ターンでは<h>ブロック</h>を失わず、カードを<Value1 />枚しか使用できない。"
+    "Description": "<PlayerName />が<h>通常ターン</h>を終了する度、追加ターンを開始する。この効果で得た追加ターンでは<h>ブロック</h>と<h>グレイズ</h>を失わず、カードを{{Value1}}枚しか使用できない。",
+    "Description_1.7.0": "<PlayerName />が<h>通常ターン</h>を終了する度、追加ターンを開始する。この効果で得た追加ターンでは<h>ブロック</h>を失わず、カードを{{Value1}}枚しか使用できない。"
   },
   "ModuoluoSeasons": {
     "Name": "暴走の季節",
     "Description": "<h>水沫</h>、<h>火焔</h>、<h>真夏の花</h>を手札上限に達するまでランダムに手札に加える。",
-    "UpgradedDescription": "<h>火力</h><Value1 />を得る。<br /><h>水沫</h>、<h>火焔</h>、<h>真夏の花</h>を手札上限に達するまでランダムに手札に加える。"
+    "UpgradedDescription": "<h>火力</h>{{Value1}}を得る。<br /><h>水沫</h>、<h>火焔</h>、<h>真夏の花</h>を手札上限に達するまでランダムに手札に加える。"
   },
   "YukariFriend": {
     "Name": "幻想の境界、八雲紫",
@@ -2556,75 +2444,75 @@
   },
   "ToolDraw": {
     "Name": "バックパック",
-    "Description": "カードを<Value1 />枚引く。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "カードを{{Value1}}枚引く。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolHeal": {
     "Name": "缶詰",
-    "Description": "ライフを<Value1 />回復する。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "ライフを{{Value1}}回復する。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolWeak": {
     "Name": "フラッシュ",
-    "Description": "<h>脱力</h><Value1 />を与える。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<h>脱力</h>{{Value1}}を与える。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolVulnerable": {
     "Name": "電子ドラム",
-    "Description": "<h>弱体</h><Value1 />を与える。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<h>弱体</h>{{Value1}}を与える。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolAttack": {
     "Name": "水鉄砲",
-    "Description": "<Damage />攻撃ダメージを与える。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "{{Damage}}攻撃ダメージを与える。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolBlock": {
     "Name": "ライオットシールド",
-    "Description": "<Block /><h>ブロック</h>を得る。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "{{Block}}<h>ブロック</h>を得る。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolAmulet": {
     "Name": "使い捨ての護符",
-    "Description": "<h>加護</h><Value1 />を得る。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<h>加護</h>{{Value1}}を得る。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolMana": {
     "Name": "エナジードリンク",
-    "Description": "<Mana />を得る。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<Mana />を得る。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolMicai": {
     "Name": "光学迷彩スーツ",
-    "Description": "<h>光学迷彩</h><Value1 />を得る。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<h>光学迷彩</h>{{Value1}}を得る。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolUpgrade": {
     "Name": "フロッピーディスク",
-    "Description": "手札のカードを全てこの戦闘中<h>アップグレード</h>する。<br />消耗品【<DeckCounter />】"
+    "Description": "手札のカードを全てこの戦闘中<h>アップグレード</h>する。<br />消耗品【{{DeckCounter}}】"
   },
   "ToolFirstAid": {
     "Name": "救急箱",
-    "Description": "<PlayerName />のデバフを全て解除する。<br />ライフを<Value1 />回復する。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<PlayerName />のデバフを全て解除する。<br />ライフを{{Value1}}回復する。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolExile": {
     "Name": "ロボット掃除機",
-    "Description": "手札のカードを任意の枚数選び<h>廃棄</h>する。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "手札のカードを任意の枚数選び<h>廃棄</h>する。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolInvincible": {
     "Name": "天女の羽衣",
-    "Description": "<h>天衣無縫</h><Value1 />を得る。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<h>天衣無縫</h>{{Value1}}を得る。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolMaxHp": {
     "Name": "きゅうり",
-    "Description": "最大ライフを<Value1 />増加させる。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "最大ライフを{{Value1}}増加させる。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolDroneBlock": {
     "Name": "メカニカルコア",
-    "Description": "<h>ディフェンスマトリックス</h><Value1 />を得る。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<h>ディフェンスマトリックス</h>{{Value1}}を得る。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolRandomTool": {
     "Name": "戦術無線",
-    "Description": "<Value1 />枚のランダムな道具カードから1枚選び、手札に加える。<br />それは<h>複製</h>を持ち、1回しか使用できない。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "{{Value1}}枚のランダムな道具カードから1枚選び、手札に加える。<br />それは<h>複製</h>を持ち、1回しか使用できない。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "VampireShoot1": {
     "Name": "吸血ショット",
-    "Description": "<Damage />ダメージを与える。<br />ライフを<Value1 />回復する。"
+    "Description": "{{Damage}}ダメージを与える。<br />ライフを{{Value1}}回復する。"
   },
   "VampireShoot2": {
     "Name": "吸血レイン",
-    "Description": "<Damage />ダメージを与える。<br />ライフを<Value1 />回復する。"
+    "Description": "{{Damage}}ダメージを与える。<br />ライフを{{Value1}}回復する。"
   },
   "WanderingSoul": {
     "Name": "彷徨う魂",
@@ -2632,11 +2520,11 @@
   },
   "RabbitFoot": {
     "Name": "幸運うさぎの足",
-    "Description": "戦闘終了時にこのカードが<h>廃棄</h>されていない場合、<Value1 /><Money />を得る。"
+    "Description": "戦闘終了時にこのカードが<h>廃棄</h>されていない場合、{{Value1}}<Money />を得る。"
   },
   "GainTreasure": {
     "Name": "一攫千金",
-    "Description": "<Value1 /><Money />を得る。"
+    "Description": "{{Value1}}<Money />を得る。"
   },
   "MoonPurify": {
     "Name": "穢れの浄化",
@@ -2650,98 +2538,98 @@
   },
   "LilyoftheValley": {
     "Name": "鈴蘭",
-    "Description": "<Mana />を得る。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<Mana />を得る。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "NewsPositive": {
     "Name": "プラスニュース",
-    "Description": "<Power /><Value1 />を得る。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<Power />{{Value1}}を得る。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "NewsNegative": {
     "Name": "マイナスニュース",
-    "Description": "<Power /><Value1 />を失う。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<Power />{{Value1}}を失う。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "NewsEntertainment": {
     "Name": "芸能ニュース",
-    "Description": "手札の上限に達するまでカードを引く。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "手札の上限に達するまでカードを引く。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "NewsTidbit": {
     "Name": "ゴシップニュース",
-    "Description": "<h>ロックオン</h><Value1 />を受ける。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<h>ロックオン</h>{{Value1}}を受ける。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "WolfFur": {
     "Name": "今泉影狼の毛",
-    "Description": "<h>消耗品【<DeckCounter />】</h>"
+    "Description": "<h>消耗品【{{DeckCounter}}】</h>"
   },
   "EmpCard": {
     "Name": "電磁パルス銃",
-    "Description": "<Damage />攻撃ダメージを与える。<br />対象が<h>ドローン</h>なら、それは<Value1 />ターン行動できなくなる。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "{{Damage}}攻撃ダメージを与える。<br />対象が<h>ドローン</h>なら、それは{{Value1}}ターン行動できなくなる。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "LarvaCure": {
     "Name": "解毒薬",
-    "Description": "<PlayerName />の<h>毒</h>を取り除く。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<PlayerName />の<h>毒</h>を取り除く。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "MoonTipsBag": {
     "Name": "錦嚢の計・月",
-    "Description": "<Value1 />つの<hc>月対策の計</hc>から1つを選ぶ。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "{{Value1}}つの<hc>月対策の計</hc>から1つを選ぶ。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "MoonTipsAttack": {
     "Name": "弾幕補充",
-    "Description": "<h>ショット</h>を<Value1 />枚山札に加え、<h>補充</h>を与える。"
+    "Description": "<h>ショット</h>を{{Value1}}枚山札に加え、<h>補充</h>を与える。"
   },
   "MoonTipsDefense": {
     "Name": "強化結界",
-    "Description": "<Value1 /><h>バリア</h>を得る。"
+    "Description": "{{Value1}}<h>バリア</h>を得る。"
   },
   "MoonTipsHeal": {
     "Name": "傷癒やし",
-    "Description": "ライフを<Value1 />回復する。"
+    "Description": "ライフを{{Value1}}回復する。"
   },
   "QiannianShenqiCard": {
     "Name": "俺のターン",
-    "Description": "この戦闘中、<he>ピラミッド型のパズル</he>の上限枚数に達してもカードを引くことができる。<br />制限枚数を超えてカードを1枚引くごとにライフを<Value1 />失う。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "この戦闘中、<he>ピラミッド型のパズル</he>の上限枚数に達してもカードを引くことができる。<br />制限枚数を超えてカードを1枚引くごとにライフを{{Value1}}失う。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "MeilingLianhua": {
     "Name": "彩光乱舞",
-    "Description": "敵全体に<Damage />ダメージを与える。<br /><h>火力</h><Value1 />を得る。"
+    "Description": "敵全体に{{Damage}}ダメージを与える。<br /><h>火力</h>{{Value1}}を得る。"
   },
   "AyaNews": {
     "Name": "文々。新聞",
-    "Description": "ランダムな敵に<Damage />攻撃ダメージを与える。"
+    "Description": "ランダムな敵に{{Damage}}攻撃ダメージを与える。"
   },
   "HatateNews": {
     "Name": "花果子念報"
   },
   "AyaNewsReimuSp": {
     "Name": "文々。新聞　『博麗霊夢』特集",
-    "Description": "<h>ターン終了時</h>：霊力<Value1 />を失う。"
+    "Description": "<h>ターン終了時</h>：霊力{{Value1}}を失う。"
   },
   "AyaNewsMarisaSp": {
     "Name": "文々。新聞　『霧雨魔理沙』特集",
-    "Description": "<h>ターン終了時</h>：霊力<Value1 />を失う。"
+    "Description": "<h>ターン終了時</h>：霊力{{Value1}}を失う。"
   },
   "AyaNewsSakuyaSp": {
     "Name": "文々。新聞　『十六夜咲夜』特集",
-    "Description": "<h>ターン終了時</h>：霊力<Value1 />を失う。"
+    "Description": "<h>ターン終了時</h>：霊力{{Value1}}を失う。"
   },
   "AyaNewsCirnoSp": {
     "Name": "文々。新聞　『チルノ』特集",
-    "Description": "<h>ターン終了時</h>：霊力<Value1 />を失う。"
+    "Description": "<h>ターン終了時</h>：霊力{{Value1}}を失う。"
   },
   "AyaNewsKoishiSp": {
     "Name": "文々。新聞　『古明地こいし』特集",
-    "Description": "<h>ターン終了時</h>：霊力<Value1 />を失う。"
+    "Description": "<h>ターン終了時</h>：霊力{{Value1}}を失う。"
   },
   "AyaNewsAliceSp": {
     "Name": "文々。新聞　『アリス・マーガトロイド』特集",
-    "Description": "<h>ターン終了時</h>：霊力<Value1 />を失う。"
+    "Description": "<h>ターン終了時</h>：霊力{{Value1}}を失う。"
   },
   "Riguang": {
     "Name": "日の照射",
-    "Description": "<h>ターン終了時</h>：<Value1 />ダメージを受ける。"
+    "Description": "<h>ターン終了時</h>：{{Value1}}ダメージを受ける。"
   },
   "Yueguang": {
     "Name": "月の静寂",
-    "Description": "このカードを引いた時、ランダムなマナ<Value1 />点を失う。"
+    "Description": "このカードを引いた時、ランダムなマナ{{Value1}}点を失う。"
   },
   "Xingguang": {
     "Name": "星の煌めき"
@@ -2751,7 +2639,7 @@
   },
   "CirnoFreeze": {
     "Name": "マナ凍結",
-    "Description": "<SelfName />が手札にある間、全てのカードのマナコストが<Mana />増える。<br />カードを<FreezeTimes />枚使用した時、<SelfName />を1枚<h>廃棄</h>する。"
+    "Description": "<SelfName />が手札にある間、全てのカードのマナコストが<Mana />増える。<br />カードを{{FreezeTimes}}枚使用した時、<SelfName />を1枚<h>廃棄</h>する。"
   },
   "KoishiDiscard": {
     "Name": "無意識な物忘れ",
@@ -2764,7 +2652,7 @@
   },
   "BlackResidue": {
     "Name": "残留思念",
-    "Description": "<h>ターン終了時</h>：ライフを<Value1 />失う。"
+    "Description": "<h>ターン終了時</h>：ライフを{{Value1}}失う。"
   },
   "SakuyaLock": {
     "Name": "タイムロック",
@@ -2772,47 +2660,47 @@
   },
   "Wushuai": {
     "Name": "剣閃",
-    "Description": "このカードを引いた時、<h>ロックオン</h><Value1 />を受ける。その後、<SelfName />を<h>廃棄</h>する。"
+    "Description": "このカードを引いた時、<h>ロックオン</h>{{Value1}}を受ける。その後、<SelfName />を<h>廃棄</h>する。"
   },
   "Payment": {
     "Name": "送金",
-    "Description": "<MoneyCost /><Money />を払う。<br /><color=#b7646b>いたずらウサギ</color>が戦闘から離脱する。"
+    "Description": "{{MoneyCost}}<Money />を払う。<br /><heFraudRabbit>いたずらウサギ</heFraudRabbit>が戦闘から離脱する。"
   },
   "LoveLetter": {
     "Name": "恋文",
-    "Description": "<color=#eab8bf>恋する乙女</color>にあげると喜ぶだろう。"
+    "Description": "<heLoveGirl>恋する乙女</heLoveGirl>にあげると喜ぶだろう。"
   },
   "Lunatic": {
     "Name": "狂気",
-    "Description": "<PlayerName />のターン終了時に <SelfName />が手札、山札、捨て札に合計で<Value1 />枚以上ある場合、すべての<SelfName />を<h>廃棄</h>し、ライフを<Value2 />失う。"
+    "Description": "<PlayerName />のターン終了時に <SelfName />が手札、山札、捨て札に合計で{{Value1}}枚以上ある場合、すべての<SelfName />を<h>廃棄</h>し、ライフを{{Value2}}失う。"
   },
   "Chunguang": {
     "Name": "純粋なる輝き",
-    "Description": "このカードを引いた時、<h>純化</h><Value1 />。"
+    "Description": "このカードを引いた時、<h>純化</h>{{Value1}}。"
   },
   "Bribery": {
     "Name": "袖の下",
-    "Description": "<MoneyCost /><Money />を払う。<br /><color=#4f6e97>龍</color>が手を抜いてくれる。"
+    "Description": "{{MoneyCost}}<Money />を払う。<br /><heLong>龍</heLong>が手を抜いてくれる。"
   },
   "Nightmare": {
     "Name": "悪夢",
-    "Description": "<SelfName />が手札、山札、捨て札に合計で<Value1 />枚存在する場合、それらを全て<h>廃棄</h>する。その後、<PlayerName />は敗北する。"
+    "Description": "<SelfName />が手札、山札、捨て札に合計で{{Value1}}枚存在する場合、それらを全て<h>廃棄</h>する。その後、<PlayerName />は敗北する。"
   },
   "NightMana1": {
     "Name": "永き夜：子の刻",
-    "Description": "<SelfName />が手札にある間、全てのカードのマナコストが<Mana />増える。<br /><FreezeTimes />枚のカードをプレイした後、<SelfName />を<h>廃棄</h>する。"
+    "Description": "<SelfName />が手札にある間、全てのカードのマナコストが<Mana />増える。<br />{{FreezeTimes}}枚のカードをプレイした後、<SelfName />を<h>廃棄</h>する。"
   },
   "NightMana2": {
     "Name": "永き夜：丑の刻",
-    "Description": "<SelfName />が手札にある間、全てのカードのマナコストが<Mana />増える。<br /><FreezeTimes />枚のカードをプレイした後、<SelfName />を<h>廃棄</h>する。"
+    "Description": "<SelfName />が手札にある間、全てのカードのマナコストが<Mana />増える。<br />{{FreezeTimes}}枚のカードをプレイした後、<SelfName />を<h>廃棄</h>する。"
   },
   "NightMana3": {
     "Name": "永き夜：寅の刻",
-    "Description": "<SelfName />が手札にある間、全てのカードのマナコストが<Mana />増える。<br /><FreezeTimes />枚のカードをプレイした後、<SelfName />を<h>廃棄</h>する。"
+    "Description": "<SelfName />が手札にある間、全てのカードのマナコストが<Mana />増える。<br />{{FreezeTimes}}枚のカードをプレイした後、<SelfName />を<h>廃棄</h>する。"
   },
   "NightMana4": {
     "Name": "永き夜：卯の刻",
-    "Description": "<SelfName />が手札にある間、全てのカードのマナコストが<Mana />増える。<br /><FreezeTimes />枚のカードをプレイした後、<SelfName />を<h>廃棄</h>する。"
+    "Description": "<SelfName />が手札にある間、全てのカードのマナコストが<Mana />増える。<br />{{FreezeTimes}}枚のカードをプレイした後、<SelfName />を<h>廃棄</h>する。"
   },
   "Regret": {
     "Name": "怨恨"
@@ -2825,113 +2713,53 @@
   },
   "XiaosanJingxia": {
     "Name": "仰天",
-    "Description": "<h>ターン終了時</h>：<h>脱力</h><Value1 />を受ける。"
+    "Description": "<h>ターン終了時</h>：<h>脱力</h>{{Value1}}を受ける。"
   },
   "MarisaForget": {
     "Name": "ど忘れ",
-    "Description": "<h>ターン終了時</h>：<h>脆弱化</h><Value1 />を受ける。"
+    "Description": "<h>ターン終了時</h>：<h>脆弱化</h>{{Value1}}を受ける。"
   },
   "Yuebiao": {
     "Name": "静かの海",
-    "Description": "このカードを引いた時、<h>純化</h><Value1 />。"
+    "Description": "このカードを引いた時、<h>純化</h>{{Value1}}。"
   },
   "BuyPeace": {
     "Name": "財禍",
-    "Description": "<h>ターン終了時</h>：<Value1 /><Money />を失い、ライフを<Value2 />回復する。"
+    "Description": "<h>ターン終了時</h>：{{Value1}}<Money />を失い、ライフを{{Value2}}回復する。"
   },
   "SweetPoison": {
     "Name": "スイートポイズン",
-    "Description": "<h>ターン終了時</h>：<h>毒</h><Value1 />を受ける。"
+    "Description": "<h>ターン終了時</h>：<h>毒</h>{{Value1}}を受ける。"
   },
   "Pressure": {
     "Name": "無言の圧力",
-    "Description": "<h>ターン終了時</h>：<Power /><Value1 />を失う。"
+    "Description": "<h>ターン終了時</h>：<Power />{{Value1}}を失う。"
   },
   "Misfortune": {
     "Name": "不幸",
-    "Description": "<h>ターン終了時</h>：所持している100<Money />につきライフを<Value1 />失う。"
+    "Description": "<h>ターン終了時</h>：所持している100<Money />につきライフを{{Value1}}失う。"
   },
   "YuyukoMisfortune": {
     "Name": "忍び寄る飢餓",
-    "Description": "<h>手札にある間</h>：<PlayerName />はカードをプレイする度、ライフを<Value1 />失う。"
+    "Description": "<h>手札にある間</h>：<PlayerName />はカードをプレイする度、ライフを{{Value1}}失う。"
   },
   "Drunk": {
     "Name": "泥酔",
-    "Description": "<h>手札にある間</h>：1ターンに<Value1 />枚しかカードを使用できない。"
+    "Description": "<h>手札にある間</h>：1ターンに{{Value1}}枚しかカードを使用できない。"
   },
   "Zhukeling": {
     "Name": "立ち退き命令"
   },
   "Psychedelic": {
     "Name": "迷幻",
-    "Description": "<h>ターン終了時</h>：ライフを<Value1 />失い、<Power /><Value2 />を得る。"
+    "Description": "<h>ターン終了時</h>：ライフを{{Value1}}失い、<Power />{{Value2}}を得る。"
   },
   "FanzhuanChongdong": {
     "Name": "反転衝動",
-    "Description": "<h>ターン終了時</h>：このターンにライフを得ていなかった場合、ライフを<Value1 />失う。"
-  },
-  "FakeCard": {
-    "Name": "竹取物語（偽）",
-    "Description": "このカードはまだ開発中です。<br />今後のアップデートをお楽しみに。"
+    "Description": "<h>ターン終了時</h>：このターンにライフを得ていなかった場合、ライフを{{Value1}}失う。"
   },
   "HistoryCard": {
     "Name": "削除されたカード",
     "Description": "このカードは現在のバージョンでは削除されています。<br />Card Id: <CardId />"
-  },
-  "FlanBlack": {
-    "Name": "悪魔化",
-    "Description": "<hd>このカードは未実装です。<br />アップデートをお楽しみに。</hd>"
-  },
-  "ShenziWake": {
-    "Name": "屍解からの目覚め",
-    "Description": "<Value1 />枚のランダムなコストが(X+1)のカードから1枚選び、手札に加える。<br />それは<h>臨時コスト</h><Mana />となり、<h>廃棄</h>と<h>虚無</h>を持つ。"
-  },
-  "AttackX": {
-    "Name": "対象撃破後攻撃継続",
-    "Description": "<Mana /><h>ごとに</h>：<Damage />ダメージを与える。<br />対象を撃破した後攻撃回数が残っている場合、他のランダムな敵を新たな対象として攻撃を続ける。"
-  },
-  "DebugExileDrawDiscard": {
-    "Name": "山札・捨て札廃棄",
-    "Description": "テスト用：山札と捨て札を全て廃棄する。"
-  },
-  "DebugAddRandomCards": {
-    "Name": "ランダムカード追加",
-    "Description": "テスト用：山札と捨て札にランダムな<Value1 />枚のカードを加える。"
-  },
-  "DebugAddRandomCardsSlow": {
-    "Name": "ランダムカード追加（遅）",
-    "Description": "テスト用：山札と捨て札にランダムな<Value1 />枚のカードを徐々に加える。"
-  },
-  "DebugAddRandomCardsToExile": {
-    "Name": "廃棄場にランダムカード追加",
-    "Description": "テスト用：ランダムなカード<Value1 />枚を廃棄場に加える。"
-  },
-  "DebugAddRandomCardsToExileSlow": {
-    "Name": "廃棄場にランダムカード追加（遅）",
-    "Description": "テスト用：ランダムなカード<Value1 />枚を徐々に廃棄場に加える。"
-  },
-  "DebugAddDeckCards": {
-    "Name": "デッキカード追加",
-    "Description": "テスト用：デッキにランダムなカード<Value1 />枚を加える。"
-  },
-  "DebugAddHandCards": {
-    "Name": "手札廃棄・カード追加",
-    "Description": "テスト用：手札を全て廃棄し、ランダムなカード<Value1 />枚を手札に加える。"
-  },
-  "DebugRemoveHand": {
-    "Name": "手札削除",
-    "Description": "テスト用：任意の枚数の手札を選び、この戦闘から取り除く。"
-  },
-  "DebugRemoveAllHandWhenDraw": {
-    "Name": "ドロー時手札除外",
-    "Description": "テスト用：このカードを引いた時、これ以外の手札を戦闘から取り除く。"
-  },
-  "DebugUpgradeAllZone": {
-    "Name": "山札、捨て札アップグレード",
-    "Description": "テスト用：山札と捨て札の上から<Value1 />枚のカードをアップグレードする。"
-  },
-  "DebugPlaySelectCard": {
-    "Name": "フィールドのカード使用",
-    "Description": "テスト用：フィールドのカードを<Value1 />枚まで選んで使用する。<br />順序：手札、山札、捨て札、廃棄場の順。"
   }
 }
