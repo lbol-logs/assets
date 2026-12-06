@@ -1725,7 +1725,7 @@
   },
   "WaterPrincess": {
     "Name": "Princess Undine",
-    "Description": "Gain {{Shield}} <h>Barrier</h>.<br />For each card in the hand, increase <SelfName />'s <h>Barrier</h> by {{Value1}}.<br /><h>Debut</h>: Add a <h>Splash</h> to the hand."
+    "Description": "For each card in the hand, gain {{Value1}} <h>Barrier</h>.<br /><h>Debut</h>: Add a <h>Splash</h> to the hand."
   },
   "TewiEscape": {
     "Name": "Modern Duper",
@@ -1889,7 +1889,7 @@
   },
   "FlanFirepower": {
     "Name": "And Then Will There Be None?",
-    "Description": "Each card in the hand gains <h>Ethereal</h>. Gain <h>Firepower</h> equal to the number of cards in the hand."
+    "Description": "Each card in the hand gains <h>Ethereal</h>. Gain <h>Firepower</h> equal to the number of cards in hand."
   },
   "MeihongPower": {
     "Name": "The Immortal Flame",
@@ -2704,7 +2704,7 @@
   },
   "Lunatic": {
     "Name": "Lunacy",
-    "Description": "At the end of <PlayerName />'s turn, if there are a total of {{Value1}} <SelfName />s in the hand, draw pile and/or discard pile, <h>Exile</h> them and lose {{Value2}} life."
+    "Description": "At the end of <PlayerName />'s turn, if there are a total of {{Value1}} <SelfName />s in the hand, draw pile and discard pile, <h>Exile</h> them and lose {{Value2}} life."
   },
   "Chunguang": {
     "Name": "Pure Radiance",
