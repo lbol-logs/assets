@@ -1,184 +1,185 @@
 {
   "subjects": {
     "It": "它",
-    "-It_other": "它們"
+    "It_other": "它們"
   },
+
   "ReimuAttackR": {
     "Name": "博麗護符",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "ReimuBlockW": {
     "Name": "彈幕庇護",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "ReimuAttackW": {
     "Name": "札彈射擊",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "ReimuBlockR": {
     "Name": "退治彈幕",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "YaoguaiBuster": {
     "Name": "妖怪破壞者",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br />施加 <Value2 /> 回合<h>虛弱</h>。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br />施加 {{Value2}} 回合<h>虛弱</h>。"
   },
   "DoubleJiejie": {
     "Name": "二重結界",
-    "Description": "造成 <Damage /> 點傷害。<br />如果<PlayerName />擁有<h>護盾</h>，造成 <Value1 /> 次傷害。"
+    "Description": "造成 {{Damage}} 點傷害。<br />如果<PlayerName />擁有<h>護盾</h>，造成 {{Value1}} 次傷害。"
   },
   "Fengmozhen": {
     "Name": "封魔針",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "Shenyuzha": {
     "Name": "神域札",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "YinyangCard": {
     "Name": "陰陽玉",
-    "Description": "造成 <Damage /> 點傷害。<br />獲得 <Shield /> 點<h>護盾</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />獲得 {{Shield}} 點<h>護盾</h>。"
   },
   "ShengtianKick": {
     "Name": "升天腳",
-    "Description": "抽 <Value1 /> 張牌。<br />獲得 <Value2 /> 點<h>暫得火力</h>。"
+    "Description": "抽 {{Value1}} 張牌。<br />獲得 {{Value2}} 點<h>暫得火力</h>。"
   },
   "MengzhiYuzha": {
     "Name": "夢之御札",
-    "Description": "造成 <Damage /> 點傷害。<br />將一張<h>封魔針</h>加入手中。"
+    "Description": "造成 {{Damage}} 點傷害。<br />將一張<h>封魔針</h>加入手中。"
   },
   "Fengmozhen4": {
     "Name": "封魔陣",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。",
-    "UpgradedDescription": "對所有敵人造成 <Damage /> 點傷害 <Value1 /> 次。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。",
+    "UpgradedDescription": "對所有敵人造成 {{Damage}} 點傷害 {{Value1}} 次。"
   },
   "WunvKongwu": {
     "Name": "巫女空舞",
-    "Description": "獲得 <Value1 /> 層<h>閃避</h>。<br />抽 <Value2 /> 張牌。"
+    "Description": "獲得 {{Value1}} 層<h>閃避</h>。<br />抽 {{Value2}} 張牌。"
   },
   "SmallPanding": {
     "Name": "小型判定",
-    "Description": "獲得 <Value1 /> 層<h>閃避</h>。<br />受到 <Value2 /> 回合<h>易傷</h>。",
-    "UpgradedDescription": "獲得 <Value1 /> 層<h>閃避</h>。"
+    "Description": "獲得 {{Value1}} 層<h>閃避</h>。<br />受到 {{Value2}} 回合<h>易傷</h>。",
+    "UpgradedDescription": "獲得 {{Value1}} 層<h>閃避</h>。"
   },
   "TuimofuLuanwu": {
     "Name": "退魔符亂舞",
-    "Description": "隨機對敵人造成 <Damage /> 點傷害 <Value1 /> 次。"
+    "Description": "隨機對敵人造成 {{Damage}} 點傷害 {{Value1}} 次。"
   },
   "SuikaOut": {
     "Name": "驅邪除瘟",
-    "Description": "選擇一張手牌<h>放逐</h>。<br />獲得 <Value1 /> 層<h>庇護</h>。"
+    "Description": "選擇一張手牌<h>放逐</h>。<br />獲得 {{Value1}} 層<h>庇護</h>。"
   },
   "Jinfuzhen": {
     "Name": "緊縛陣",
-    "Description": "造成 <Damage /> 點傷害。<br />如果<PlayerName />擁有<h>護盾</h>，施加 <Value1 /> 回合<h>易傷</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />如果<PlayerName />擁有<h>護盾</h>，施加 {{Value1}} 回合<h>易傷</h>。"
   },
   "LingfuHuti": {
     "Name": "靈符護體",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />將一張<h>神域札</h>加入手中。",
-    "UpgradedDescription": "獲得 <Shield /> 點<h>護盾</h>。<br />將一張<h>神域札</h>加入手中。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />將一張<h>神域札</h>加入手中。",
+    "UpgradedDescription": "獲得 {{Shield}} 點<h>護盾</h>。<br />將一張<h>神域札</h>加入手中。"
   },
   "JingshenYishi": {
     "Name": "淨身儀式",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />選擇一張手牌<h>放逐</h>。",
-    "Description_1.6.1": "抽 <Value1 /> 張牌。<br />獲得 <Value2 /> 點<h>神恩</h>。"
+    "Description_1.6.1": "抽 {{Value1}} 張牌。<br />獲得 {{Value2}} 點<h>神恩</h>。",
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />選擇一張手牌<h>放逐</h>。"
   },
   "YinyangBaoyu": {
     "Name": "陰陽寶玉",
-    "Description": "造成 <Damage /> 點傷害。<br />將一張<h>陰陽玉</h>加入手中。"
+    "Description": "造成 {{Damage}} 點傷害。<br />將一張<h>陰陽玉</h>加入手中。"
   },
   "ReimuWeiyan": {
     "Name": "真正的威嚴",
-    "Description": "對所有敵人施加 <Value1 /> 回合<h>虛弱</h>。"
+    "Description": "對所有敵人施加 {{Value1}} 回合<h>虛弱</h>。"
   },
   "ZhujiThreeGod": {
     "Name": "住吉三神",
-    "Description": "抽 <Value1 /> 張牌。<br />抽到每張攻擊牌獲得 <Value2 /> 點<h>暫得火力</h>，每張防禦牌獲得 <Value2 /> 點<h>暫得靈力</h>。"
+    "Description": "抽 {{Value1}} 張牌。<br />抽到每張攻擊牌獲得 {{Value2}} 點<h>暫得火力</h>，每張防禦牌獲得 {{Value2}} 點<h>暫得靈力</h>。"
   },
   "OverJingjie": {
     "Name": "境界上空",
-    "Description": "從 <Value1 /> 張隨機的攻擊牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />。"
+    "Description": "從 {{Value1}} 張隨機的攻擊牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />。"
   },
   "ReimuFestival": {
     "Name": "神櫻之舞",
-    "Description": "獲得 <Value1 /> 點<h>暫得火力</h>。<br /><PlayerName />的回合開始時獲得 <Value1 /> 點<h>暫得火力</h>。"
+    "Description": "獲得 {{Value1}} 點<h>暫得火力</h>。<br /><PlayerName />的回合開始時獲得 {{Value1}} 點<h>暫得火力</h>。"
   },
   "Zhuizongfu": {
     "Name": "追蹤符",
-    "Description": "隨機對敵人造成 <Damage /> 點傷害 <Value1 /> 次。<br />如果<PlayerName />擁有<h>暫得火力</h>，獲得<Mana />。",
-    "Description_1.6.1": "隨機對敵人造成 <Damage /> 點傷害 <Value1 /> 次。<br />下回合開始時獲得<Mana />。"
+    "Description": "隨機對敵人造成 {{Damage}} 點傷害 {{Value1}} 次。<br />如果<PlayerName />擁有<h>暫得火力</h>，獲得<Mana />。",
+    "Description_1.6.1": "隨機對敵人造成 {{Damage}} 點傷害 {{Value1}} 次。<br />下回合開始時獲得<Mana />。"
   },
   "FengyinYaomo": {
     "Name": "龍殺陣",
-    "Description": "造成 <Damage /> 點傷害。<br />施加 <Value1 /> 回合的<h>虛弱</h>及<h>易傷</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />施加 {{Value1}} 回合的<h>虛弱</h>及<h>易傷</h>。"
   },
   "DanmuDuijue": {
     "Name": "彈幕對決",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Value1 /> 點<h>反射</h>。<br /><SelfName />亦受<h>火力</h>加成。",
-    "UpgradedDescription": "獲得 <Shield /> 點<h>護盾</h>。<br />獲得 <Value1 /> 點<h>反射</h>。<br /><SelfName />亦受<h>火力</h>加成。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Value1}} 點<h>反射</h>。<br /><SelfName />亦受<h>火力</h>加成。",
+    "UpgradedDescription": "獲得 {{Shield}} 點<h>護盾</h>。<br />獲得 {{Value1}} 點<h>反射</h>。<br /><SelfName />亦受<h>火力</h>加成。"
   },
   "ReimuHeavyAttack": {
     "Name": "博麗神拳",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>火力</h>對<SelfName />效果提升為 <Value1 /> 倍。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>火力</h>對<SelfName />效果提升為 {{Value1}} 倍。"
   },
   "ReverseJiejie": {
     "Name": "逆轉結界",
-    "Description": "當<PlayerName />失去一個正面效果時，獲得 <Value1 /> 點<h>護盾</h>。"
+    "Description": "當<PlayerName />失去一個正面效果時，獲得 {{Value1}} 點<h>護盾</h>。"
   },
   "Changzhizhen": {
     "Name": "常置陣",
-    "Description": "<h>回合結束時</h>：對隨機敵人造成 <Value1 /> 點傷害。<br /><h>手牌中</h>：當<PlayerName />失去一個正面效果時，傷害提高 <Value2 /> 點。"
+    "Description": "<h>回合結束時</h>：對隨機敵人造成 {{Value1}} 點傷害。<br /><h>手牌中</h>：當<PlayerName />失去一個正面效果時，傷害提高 {{Value2}} 點。"
   },
   "ReimuLucky": {
     "Name": "吉簽開運",
-    "Description": "獲得 <Value1 /> 層<h>護身符</h>。<br />獲得 <Value2 /> 點<Money />。"
+    "Description": "獲得 {{Value1}} 層<h>護身符</h>。<br />獲得 {{Value2}} 點<Money />。"
   },
   "ShensheRichang": {
     "Name": "神社日常",
-    "Description": "恢復 <Value1 /> 點生命。<br />將所有<h>格擋</h>轉換為等量的<h>護盾</h>。"
+    "Description": "恢復 {{Value1}} 點生命。<br />將所有<h>格擋</h>轉換為等量的<h>護盾</h>。"
   },
   "TwoBalls": {
     "Name": "平衡之玉",
-    "Description": "將 <Value1 /> 張<h>陰陽玉</h>加入手中。",
-    "UpgradedDescription": "將 <Value1 /> 張<h>陰陽玉</h>加入手中，它們的費用<h>暫時降低</h><Mana />。"
+    "Description": "將 {{Value1}} 張<h>陰陽玉</h>加入手中。",
+    "UpgradedDescription": "將 {{Value1}} 張<h>陰陽玉</h>加入手中，它們的費用<h>暫時降低</h><Mana />。"
   },
   "MojingShanjie": {
     "Name": "魔淨閃結",
-    "Description": "從 <Value1 /> 張隨機的防禦牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />。"
+    "Description": "從 {{Value1}} 張隨機的防禦牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />。"
   },
   "ReimuShrine": {
     "Name": "博麗廟會",
-    "Description": "獲得 <Value1 /> 點<h>暫得靈力</h>。<br /><PlayerName />的回合開始時獲得 <Value1 /> 點<h>暫得靈力</h>。"
+    "Description": "獲得 {{Value1}} 點<h>暫得靈力</h>。<br /><PlayerName />的回合開始時獲得 {{Value1}} 點<h>暫得靈力</h>。"
   },
   "JiejieAttack": {
     "Name": "結界猛擊",
-    "Description": "造成 <Damage /> 點傷害。<br />額外造成相當於<PlayerName /><h>護盾</h>值的傷害。"
+    "Description": "造成 {{Damage}} 點傷害。<br />額外造成相當於<PlayerName /><h>護盾</h>值的傷害。"
   },
   "DoubleDajiejie": {
     "Name": "二重大結界",
-    "Description": "獲得 <Block /> 點<h>格擋</h>及 <Shield /> 點<h>護盾</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>及 {{Shield}} 點<h>護盾</h>。"
   },
   "HuanxiangBlock": {
     "Name": "幻想邊境",
-    "Description": "每當一張牌被<h>放逐</h>時，<PlayerName />獲得 <Value1 /> 點<h>格擋</h>。"
+    "Description": "每當一張牌被<h>放逐</h>時，<PlayerName />獲得 {{Value1}} 點<h>格擋</h>。"
   },
   "MingzhuAntou": {
     "Name": "明珠暗投",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />從 <Value1 /> 張<h>虹龍陰陽玉</h>中選擇一張加入手中。<br /><h>戰場</h>中每存在一張<h>陰陽玉牌</h>，<SelfName />費用降低<Mana />。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />從 {{Value1}} 張<h>虹龍陰陽玉</h>中選擇一張加入手中。<br /><h>戰場</h>中每存在一張<h>陰陽玉牌</h>，<SelfName />費用降低<Mana />。"
   },
   "YakongDianxue": {
     "Name": "亞空點穴",
-    "Description": "造成 <Damage /> 點傷害。<br />當<PlayerName />失去一個正面效果時，從棄牌堆回到手中。"
+    "Description": "造成 {{Damage}} 點傷害。<br />當<PlayerName />失去一個正面效果時，從棄牌堆回到手中。"
   },
   "ReimuDrink": {
     "Name": "御神酒",
-    "Description_1.5.1": "恢復 <Value1 /> 點生命。<br />將 <Value2 /> 張<h>小酌怡情</h>加入手中。",
-    "UpgradedDescription_1.5.1": "恢復 <Value1 /> 點生命。<br />獲得 <Value1 /> 點<h>暫得火力</h>。<br />將 <Value2 /> 張<h>小酌怡情</h>加入手中。",
-    "Description_1.6.1": "獲得 <Value1 /> 點<h>神恩</h>。"
+    "Description_1.5.1": "恢復 {{Value1}} 點生命。<br />將 {{Value2}} 張<h>小酌怡情</h>加入手中。",
+    "UpgradedDescription_1.5.1": "恢復 {{Value1}} 點生命。<br />獲得 {{Value1}} 點<h>暫得火力</h>。<br />將 {{Value2}} 張<h>小酌怡情</h>加入手中。",
+    "Description_1.6.1": "獲得 {{Value1}} 點<h>神恩</h>。"
   },
   "QinggeManwu": {
     "Name": "清歌曼舞",
-    "Description": "抽 <Value1 /> 張牌，<h>升級</h>它們直到本場戰鬥結束。<br />如果抽到的牌已<h>升級</h>，改為獲得 <Value2 /> 點<h>護盾</h>。"
+    "Description": "抽 {{Value1}} 張牌，<h>升級</h>它們直到本場戰鬥結束。<br />如果抽到的牌已<h>升級</h>，改為獲得 {{Value2}} 點<h>護盾</h>。"
   },
   "FreeFly": {
     "Name": "自由飛行",
@@ -186,24 +187,24 @@
   },
   "YinyangXueyin": {
     "Name": "陰陽血印",
-    "Description": "失去 <Value2 /> 點生命。<br />將一張<h>陰陽玉</h>加入手中。<br />打出<h>陰陽玉牌</h>後獲得 <Value1 /> 點<h>暫得火力</h>及<h>暫得靈力</h>。"
+    "Description": "失去 {{Value2}} 點生命。<br />將一張<h>陰陽玉</h>加入手中。<br />打出<h>陰陽玉牌</h>後獲得 {{Value1}} 點<h>暫得火力</h>及<h>暫得靈力</h>。"
   },
   "ReimuFreeAttack": {
     "Name": "幻想一重",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />下 <Value1 /> 張攻擊牌費用為<Mana />。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />下 {{Value1}} 張攻擊牌費用為<Mana />。"
   },
   "EvilTuiZhi": {
     "Name": "妖邪退治",
-    "Description": "下 <Value1 /> 張攻擊牌造成雙倍傷害。",
-    "Description_1.6.0": "本回合內，下 <Value1 /> 張攻擊牌會打出兩次。"
+    "Description": "下 {{Value1}} 張攻擊牌造成雙倍傷害。",
+    "Description_1.6.0": "本回合內，下 {{Value1}} 張攻擊牌會打出兩次。"
   },
   "MomentPower": {
     "Name": "刹那亞空穴",
-    "Description": "每當<PlayerName />獲得<h>暫得火力</h>或<h>暫得靈力</h>時，其中 <Value1 /> 點轉化為<h>火力</h>或<h>靈力</h>。"
+    "Description": "每當<PlayerName />獲得<h>暫得火力</h>或<h>暫得靈力</h>時，其中 {{Value1}} 點轉化為<h>火力</h>或<h>靈力</h>。"
   },
   "Wunvyu": {
     "Name": "最凶惡的巫女玉",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。 <br /><h>手牌中</h>：抽牌階段外每抽一張牌，本場戰鬥中傷害提高 <Value2 /> 。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。 <br /><h>手牌中</h>：抽牌階段外每抽一張牌，本場戰鬥中傷害提高 {{Value2}} 。"
   },
   "TaijiLiangyi": {
     "Name": "太極生兩儀",
@@ -211,28 +212,28 @@
   },
   "ReimuInstant": {
     "Name": "「夢想封印 瞬」",
-    "Description": "造成 <Damage /> 點傷害。<br />結束<PlayerName />的回合，進行一個額外的回合。<br /><h>時間有限</h><Mana />。"
+    "Description": "造成 {{Damage}} 點傷害。<br />結束<PlayerName />的回合，進行一個額外的回合。<br /><h>時間有限</h><Mana />。"
   },
   "ReimuSilence": {
     "Name": "「夢想封印 寂」",
-    "Description": "抽牌階段外每抽 <Value1 /> 張牌，對所有敵人造成 <Damage /> 點攻擊傷害。<br />抽 <Value1 /> 張牌。"
+    "Description": "抽牌階段外每抽 {{Value1}} 張牌，對所有敵人造成 {{Damage}} 點攻擊傷害。<br />抽 {{Value1}} 張牌。"
   },
   "ChuanyueJiejie": {
     "Name": "穿越結界",
-    "Description": "獲得 <Shield /> 點<h>護盾</h>。<br />從<h>放逐</h>區選擇一張牌移回手中。"
+    "Description": "獲得 {{Shield}} 點<h>護盾</h>。<br />從<h>放逐</h>區選擇一張牌移回手中。"
   },
   "HuanxiangTouying": {
     "Name": "幻想投影",
-    "Description": "獲得<Mana />。<br />從 <Value1 /> 張卡牌中選擇一張加入手中，它具有<h>放逐</h>、<h>虛無</h>。<br />這些卡牌的費用總數分別為一二三。",
-    "UpgradedDescription": "獲得<Mana />。<br />從 <Value1 /> 張卡牌中選擇一張加入手中，它具有<h>放逐</h>、<h>虛無</h>。<br />這些卡牌的費用總數分別為一二三四五。"
+    "Description": "獲得<Mana />。<br />從 {{Value1}} 張卡牌中選擇一張加入手中，它具有<h>放逐</h>、<h>虛無</h>。<br />這些卡牌的費用總數分別為一二三。",
+    "UpgradedDescription": "獲得<Mana />。<br />從 {{Value1}} 張卡牌中選擇一張加入手中，它具有<h>放逐</h>、<h>虛無</h>。<br />這些卡牌的費用總數分別為一二三四五。"
   },
   "OutInGap": {
     "Name": "出入境界",
-    "Description": "從 <Value1 /> 張<hp>完全隨機</hp>的卡牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
+    "Description": "從 {{Value1}} 張<hp>完全隨機</hp>的卡牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
   },
   "Jiangshen": {
     "Name": "降神修行",
-    "Description": "本場戰鬥中，所有臨時獲得的卡牌都會<h>升級</h>。<br />將 <Value1 /> 張<h>陰陽玉</h>加入手中。"
+    "Description": "本場戰鬥中，所有臨時獲得的卡牌都會<h>升級</h>。<br />將 {{Value1}} 張<h>陰陽玉</h>加入手中。"
   },
   "BoliDajiejie": {
     "Name": "博麗大結界",
@@ -240,16 +241,16 @@
   },
   "ReimuGrace": {
     "Name": "博麗的眷顧",
-    "Description": "獲得 <Value1 /> 點<h>神恩</h>。<br /><PlayerName />的回合開始時獲得 <Value1 /> 點<h>神恩</h>。"
+    "Description": "獲得 {{Value1}} 點<h>神恩</h>。<br /><PlayerName />的回合開始時獲得 {{Value1}} 點<h>神恩</h>。"
   },
   "HuijuQiankun": {
     "Name": "匯聚乾坤",
-    "Description": "將一張<h>陰陽玉</h>加入手中。<br /><h>放逐</h>所有其它手牌，每<h>放逐</h>一張牌，<h>陰陽玉</h>傷害提高 <Value1 /> 點。",
-    "UpgradedDescription": "將一張<h>陰陽玉</h>加入手中。<br /><h>放逐</h>所有其它手牌，每<h>放逐</h>一張牌，<h>陰陽玉</h>傷害提高 <Value1 /> 點，<h>護盾</h>提高 <Value2 /> 點。"
+    "Description": "將一張<h>陰陽玉</h>加入手中。<br /><h>放逐</h>所有其它手牌，每<h>放逐</h>一張牌，<h>陰陽玉</h>傷害提高 {{Value1}} 點。",
+    "UpgradedDescription": "將一張<h>陰陽玉</h>加入手中。<br /><h>放逐</h>所有其它手牌，每<h>放逐</h>一張牌，<h>陰陽玉</h>傷害提高 {{Value1}} 點，<h>護盾</h>提高 {{Value2}} 點。"
   },
   "DoubleLianhuadie": {
     "Name": "二色蓮花蝶",
-    "Description": "每當<PlayerName />獲得<h>格擋</h>或<h>護盾</h>時，對一名隨機的敵人造成 <Value1 /> 點傷害。"
+    "Description": "每當<PlayerName />獲得<h>格擋</h>或<h>護盾</h>時，對一名隨機的敵人造成 {{Value1}} 點傷害。"
   },
   "BoliPhantom": {
     "Name": "博麗幻影",
@@ -257,7 +258,7 @@
   },
   "KuosanJiejie": {
     "Name": "擴散結界",
-    "Description": "<h>每支付</h><ManaW />：獲得 <Block /> 點<h>格擋</h>。<br /><h>每支付</h><ManaR />：對所有敵人造成 <Damage /> 點傷害。"
+    "Description": "<h>每支付</h><ManaW />：獲得 {{Block}} 點<h>格擋</h>。<br /><h>每支付</h><ManaR />：對所有敵人造成 {{Damage}} 點傷害。"
   },
   "QiqingYishi": {
     "Name": "祈晴儀式",
@@ -266,178 +267,178 @@
   },
   "KuosanLingfu": {
     "Name": "擴散靈符",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />造成未被阻擋的傷害時，獲得等量的<h>護盾</h>。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />造成未被阻擋的傷害時，獲得等量的<h>護盾</h>。"
   },
   "DanceAroundLake": {
     "Name": "池邊起舞",
-    "Description": "每<h>放逐</h>一張牌，就抽 <Value1 /> 張牌。"
+    "Description": "每<h>放逐</h>一張牌，就抽 {{Value1}} 張牌。"
   },
   "ReimuHuashan": {
     "Name": "接受指教",
-    "Description": "選擇手中的一張牌<h>放逐</h>，獲得 <Value2 /> 點<Power />。<br />選擇<h>能力</h>牌時額外獲得 <Value1 /> 點最大生命值。（每場戰鬥中只能生效一次）",
-    "Description_1.6.1": "下一場戰鬥開始時，放逐<SelfName />，獲得 <Value1 /> 點<h>火力</h>。<br />每場戰鬥中，只有第一張<SelfName />生效。"
+    "Description": "選擇手中的一張牌<h>放逐</h>，獲得 {{Value2}} 點<Power />。<br />選擇<h>能力</h>牌時額外獲得 {{Value1}} 點最大生命值。（每場戰鬥中只能生效一次）",
+    "Description_1.6.1": "下一場戰鬥開始時，放逐<SelfName />，獲得 {{Value1}} 點<h>火力</h>。<br />每場戰鬥中，只有第一張<SelfName />生效。"
   },
   "AutoQumobang": {
     "Name": "暴走驅魔棒",
-    "Description": "<h>手牌中</h>：回合開始時多抽 <Value1 /> 張牌。<br />生效 <Value2 /> 次後<h>放逐</h>自身。",
-    "Description_1.6.1": "<h>進入手中時</h>：<h>放逐</h><SelfName />，後續 <Value2 /> 回合的抽牌階段多抽 <Value1 /> 張牌。"
+    "Description": "<h>手牌中</h>：回合開始時多抽 {{Value1}} 張牌。<br />生效 {{Value2}} 次後<h>放逐</h>自身。",
+    "Description_1.6.1": "<h>進入手中時</h>：<h>放逐</h><SelfName />，後續 {{Value2}} 回合的抽牌階段多抽 {{Value1}} 張牌。"
   },
   "Qingshan": {
     "Name": "人至之處的青山",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />隨機<h>放逐</h> <Value1 /> 張手中的<h>厄運</h>或狀態牌。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />隨機<h>放逐</h> {{Value1}} 張手中的<h>厄運</h>或狀態牌。"
   },
   "ReimuEvilTerminator": {
     "Name": "除魔專家",
-    "Description": "每當一名敵人被擊敗，獲得<Mana />。<br />獲得 <Value1 /> 層<h>庇護</h>。"
+    "Description": "每當一名敵人被擊敗，獲得<Mana />。<br />獲得 {{Value1}} 層<h>庇護</h>。"
   },
   "GapLady": {
     "Name": "隙間女子",
-    "Description": "失去 <Value1 /> 點生命。<br />獲得<Mana />。<br />抽 <Value2 /> 張牌。"
+    "Description": "失去 {{Value1}} 點生命。<br />獲得<Mana />。<br />抽 {{Value2}} 張牌。"
   },
   "ChunseXiaojing": {
     "Name": "春色小徑",
-    "Description": "獲得<Mana />。<br />抽 <Value1 /> 張牌。<br /><h>透支</h> <Value2 /> 。"
+    "Description": "獲得<Mana />。<br />抽 {{Value1}} 張牌。<br /><h>透支</h> {{Value2}} 。"
   },
   "ReimuSakura": {
     "Name": "夢想櫻花封印",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />恢復 <Value1 /> 點生命。<br /><h>成長</h>：費用降低<Mana />，直到戰鬥結束。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />恢復 {{Value1}} 點生命。<br /><h>成長</h>：費用降低<Mana />，直到戰鬥結束。"
   },
   "SenluoJiejie": {
     "Name": "森羅結界",
-    "Description": "獲得 <Shield /> 點<h>護盾</h>。<br />下回合開始時，失去全部<h>護盾</h>，對所有敵人造成相當於<h>護盾</h>值的傷害。"
+    "Description": "獲得 {{Shield}} 點<h>護盾</h>。<br />下回合開始時，失去全部<h>護盾</h>，對所有敵人造成相當於<h>護盾</h>值的傷害。"
   },
   "YinyangQueen": {
     "Name": "能工巧匠魅須丸",
-    "PassiveDescription": "獲得 <Value2 /> 點<h>格擋</h>及<h>護盾</h>。",
-    "ActiveDescription": "將 <Value1 /> 張隨機的<h>虹龍陰陽玉</h>加入手中。",
+    "PassiveDescription": "獲得 {{Value2}} 點<h>格擋</h>及<h>護盾</h>。",
+    "ActiveDescription": "將 {{Value1}} 張隨機的<h>虹龍陰陽玉</h>加入手中。",
     "UltimateDescription": "本場戰鬥中，所有<h>陰陽玉牌</h>的基礎效果提高一倍。立刻獲得一次<h>虹龍陰陽玉</h>。"
   },
   "ShuihuoCard": {
     "Name": "水火玉",
-    "Description": "造成 <Damage /> 點傷害。<br />獲得 <Block /> 點<h>格擋</h>。<br /><h>被保留時</h>：傷害及<h>格擋</h>提高 <Value1 /> 點，直到戰鬥結束。"
+    "Description": "造成 {{Damage}} 點傷害。<br />獲得 {{Block}} 點<h>格擋</h>。<br /><h>被保留時</h>：傷害及<h>格擋</h>提高 {{Value1}} 點，直到戰鬥結束。"
   },
   "FengleiCard": {
     "Name": "風雷玉",
-    "Description": "對所有敵人造成 <Damage /> 點傷害 <Value1 /> 次。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害 {{Value1}} 次。"
   },
   "ShanyuCard": {
     "Name": "山雨玉",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Shield /> 點<h>護盾</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Shield}} 點<h>護盾</h>。"
   },
   "MarisaAttackB": {
     "Name": "幻象激光",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "MarisaBlockR": {
     "Name": "掃把防禦",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "MarisaAttackR": {
     "Name": "熱星衝擊",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "MarisaBlockB": {
     "Name": "星塵防禦",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "CraftPotion": {
     "Name": "精煉魔藥",
-    "Description": "將 <Value1 /> 張<h>不穩定魔藥</h>洗入抽牌堆。<br />抽 <Value2 /> 張牌。",
-    "UpgradedDescription": "將 <Value1 /> 張<h>不穩定魔藥</h>洗入抽牌堆。<br />抽 <Value2 /> 張牌。<br /><h>初見</h>：額外抽一張牌。"
+    "Description": "將 {{Value1}} 張<h>不穩定魔藥</h>洗入抽牌堆。<br />抽 {{Value2}} 張牌。",
+    "UpgradedDescription": "將 {{Value1}} 張<h>不穩定魔藥</h>洗入抽牌堆。<br />抽 {{Value2}} 張牌。<br /><h>初見</h>：額外抽一張牌。"
   },
   "RedLaser": {
     "Name": "灼熱射線",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>超載 <Value2 /> </h>：改為造成 <UpgradeDamage /> 點傷害 <AttackTimes /> 次，施加 <Value1 /> 回合<h>易傷</h>。",
-    "UpgradedDescription": "造成 <Damage /> 點傷害 <AttackTimes /> 次。<br />施加 <Value1 /> 回合<h>易傷</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>超載 {{Value2}} </h>：改為造成 {{UpgradeDamage}} 點傷害 {{AttackTimes}} 次，施加 {{Value1}} 回合<h>易傷</h>。",
+    "UpgradedDescription": "造成 {{Damage}} 點傷害 {{AttackTimes}} 次。<br />施加 {{Value1}} 回合<h>易傷</h>。"
   },
   "Potion": {
     "Name": "不穩定魔藥",
-    "Description": "<h>進入手中時</h>：獲得<Mana />，對一個隨機敵人造成 <Damage /> 點傷害，<h>放逐</h><SelfName />。"
+    "Description": "<h>進入手中時</h>：獲得<Mana />，對一個隨機敵人造成 {{Damage}} 點傷害，<h>放逐</h><SelfName />。"
   },
   "SatelliteIllusion": {
     "Name": "衛星幻覺",
-    "Description": "造成 <Damage /> 點傷害。<br />將 <Value1 /> 張<h>占星</h>加入手中。"
+    "Description": "造成 {{Damage}} 點傷害。<br />將 {{Value1}} 張<h>占星</h>加入手中。"
   },
   "DropBook": {
     "Name": "離經叛道",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />將 <Value1 /> 張<h>占星</h>加入手中。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />將 {{Value1}} 張<h>占星</h>加入手中。"
   },
   "MarisaDraw": {
     "Name": "隨機應變",
-    "Description": "抽 <Value1 /> 張牌。<br />如果<PlayerName />處於<h>爆發</h>，獲得<Mana />。"
+    "Description": "抽 {{Value1}} 張牌。<br />如果<PlayerName />處於<h>爆發</h>，獲得<Mana />。"
   },
   "DarkSatellite": {
     "Name": "至暗衛星",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />如果本場戰鬥打出的上一張牌包含黑色：抽 <Value1 /> 張牌。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />如果本場戰鬥打出的上一張牌包含黑色：抽 {{Value1}} 張牌。"
   },
   "MarisaEat": {
     "Name": "大快朵頤",
-    "Description": "獲得 <Value1 /> 層<h>專注</h>。<br />恢復 <Value2 /> 點生命。"
+    "Description": "獲得 {{Value1}} 層<h>專注</h>。<br />恢復 {{Value2}} 點生命。"
   },
   "ReadyForBurst": {
     "Name": "蓄勢待發",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Value1 /> 層<h>充能</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Value1}} 層<h>充能</h>。"
   },
   "BulletStudy": {
     "Name": "彈幕筆記",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br /><h>超載 <Value2 /> </h>：獲得 <Shield /> 點<h>護盾</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>超載 {{Value2}} </h>：獲得 {{Shield}} 點<h>護盾</h>。"
   },
   "AsteroidBelt": {
     "Name": "小行星帶",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br />如果本場戰鬥打出的上一張牌包含紅色：獲得 <Value2 /> 層<h>充能</h>。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br />如果本場戰鬥打出的上一張牌包含紅色：獲得 {{Value2}} 層<h>充能</h>。"
   },
   "HuojianSaoba": {
     "Name": "火箭掃把",
-    "Description": "獲得 <Value1 /> 層<h>閃避</h>。<br />獲得 <Value2 /> 層<h>充能</h>。"
+    "Description": "獲得 {{Value1}} 層<h>閃避</h>。<br />獲得 {{Value2}} 層<h>充能</h>。"
   },
   "JinjiBlock": {
     "Name": "緊急防禦",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "Alioth": {
     "Name": "玉衡星",
-    "Description": "<h>占卜</h> <Scry /> ，抽 <Value1 /> 張牌。<br />獲得 <Value2 /> 層<h>充能</h>。"
+    "Description": "<h>占卜</h> {{Scry}} ，抽 {{Value1}} 張牌。<br />獲得 {{Value2}} 層<h>充能</h>。"
   },
   "ScryAttack": {
     "Name": "導航之星",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>占卜</h>時從棄牌堆回到手中。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>占卜</h>時從棄牌堆回到手中。"
   },
   "MarisaSteal": {
     "Name": "借來一用",
-    "Description": "將 <Value1 /> 張<h>幻虹</h>加入手中。<br /><h>透支</h> <Value2 /> 。",
-    "UpgradedDescription": "將 <Value1 /> 張<h>幻虹</h>加入手中。"
+    "Description": "將 {{Value1}} 張<h>幻虹</h>加入手中。<br /><h>透支</h> {{Value2}} 。",
+    "UpgradedDescription": "將 {{Value1}} 張<h>幻虹</h>加入手中。"
   },
   "NightSeeStar": {
     "Name": "夜觀星象",
-    "Description": "<h>占卜</h> <Scry /> 。<br />抽 <Value1 /> 張牌。"
+    "Description": "<h>占卜</h> {{Scry}} 。<br />抽 {{Value1}} 張牌。"
   },
   "ScryBlock": {
     "Name": "早有預謀",
-    "Description": "每次<h>占卜</h>時，<PlayerName />獲得 <Value1 /> 點<h>格擋</h>。"
+    "Description": "每次<h>占卜</h>時，<PlayerName />獲得 {{Value1}} 點<h>格擋</h>。"
   },
   "ShibaiChanwu": {
     "Name": "失敗產物",
-    "Description": "將 <Value1 /> 張<h>不穩定魔藥</h>洗入抽牌堆。<br />將 <Value2 /> 張<h>暗影</h>加入手中。"
+    "Description": "將 {{Value1}} 張<h>不穩定魔藥</h>洗入抽牌堆。<br />將 {{Value2}} 張<h>暗影</h>加入手中。"
   },
   "ShinningPotion": {
     "Name": "夜光蘑菇",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />將一張<h>不穩定魔藥</h>洗入抽牌堆。<br /><h>超載 <Value2 /> </h>：改為 <Value1 /> 張。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />將一張<h>不穩定魔藥</h>洗入抽牌堆。<br /><h>超載 {{Value2}} </h>：改為 {{Value1}} 張。"
   },
   "ShiningPotion": {
     "Name": "夜光蘑菇",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />將一張<h>不穩定魔藥</h>洗入抽牌堆。<br /><h>超載 <Value2 /> </h>：改為 <Value1 /> 張。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />將一張<h>不穩定魔藥</h>洗入抽牌堆。<br /><h>超載 {{Value2}} </h>：改為 {{Value1}} 張。"
   },
   "Yinhe": {
     "Name": "銀河",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br /><h>被保留時</h>：<h>格擋</h>提高 <Value1 /> 點，直到戰鬥結束。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>被保留時</h>：<h>格擋</h>提高 {{Value1}} 點，直到戰鬥結束。"
   },
   "StarSky": {
     "Name": "璀璨星空",
-    "Description": "獲得 <Value1 /> 層<h>充能</h>。"
+    "Description": "獲得 {{Value1}} 層<h>充能</h>。"
   },
   "PoisonPotion": {
     "Name": "魔女坩堝",
-    "Description": "<h>不穩定魔藥</h>還會施加 <Value1 /> 層<h>中毒</h>。<br />將 <Value2 /> 張<h>不穩定魔藥</h>洗入抽牌堆。"
+    "Description": "<h>不穩定魔藥</h>還會施加 {{Value1}} 層<h>中毒</h>。<br />將 {{Value2}} 張<h>不穩定魔藥</h>洗入抽牌堆。"
   },
   "LearnAstrology": {
     "Name": "天文研修",
@@ -445,19 +446,19 @@
   },
   "PotionJungle": {
     "Name": "熒光森林",
-    "Description": "<PlayerName />的回合結束時，將 <Value1 /> 張<h>不穩定魔藥</h>洗入棄牌堆。"
+    "Description": "<PlayerName />的回合結束時，將 {{Value1}} 張<h>不穩定魔藥</h>洗入棄牌堆。"
   },
   "AccuracyLaser": {
     "Name": "定向激光",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br /><h>被保留時</h>：費用降低<Mana />，直到戰鬥結束。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br /><h>被保留時</h>：費用降低<Mana />，直到戰鬥結束。"
   },
   "RainbowStar": {
     "Name": "虹星衝擊",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>每支付</h><Mana1 />：傷害提高 <Value1 /> 點。<br /><h>每支付</h><ManaP />：傷害提高 <Value2 /> 點。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>每支付</h><Mana1 />：傷害提高 {{Value1}} 點。<br /><h>每支付</h><ManaP />：傷害提高 {{Value2}} 點。"
   },
   "WinterWarm": {
     "Name": "冬日溫暖",
-    "Description": "選擇至多 <Value1 /> 張手牌<h>放逐</h>，獲得等量的<h>專注</h>。<br />抽 <Value2 /> 張牌。"
+    "Description": "選擇至多 {{Value1}} 張手牌<h>放逐</h>，獲得等量的<h>專注</h>。<br />抽 {{Value2}} 張牌。"
   },
   "CollectionDefense": {
     "Name": "大而不倒",
@@ -466,63 +467,63 @@
   },
   "BurstDraw": {
     "Name": "速度對決",
-    "Description": "進入<h>爆發</h>時抽 <Value1 /> 張牌。"
+    "Description": "進入<h>爆發</h>時抽 {{Value1}} 張牌。"
   },
   "StarFantasy": {
     "Name": "星塵幻想",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>被保留時</h>：傷害提高 <Value1 /> 點，直到戰鬥結束。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>被保留時</h>：傷害提高 {{Value1}} 點，直到戰鬥結束。"
   },
   "StarShower": {
     "Name": "沐浴星塵",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Value1 /> 層<h>充能</h>；如果<PlayerName />沒有<h>充能</h>，改為 <Value2 /> 層。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Value1}} 層<h>充能</h>；如果<PlayerName />沒有<h>充能</h>，改為 {{Value2}} 層。"
   },
   "MarisaHoldCard": {
     "Name": "難以割捨",
-    "Description": "選擇至多 <Value1 /> 張手牌，<h>保留</h>一回合。<br />獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "選擇至多 {{Value1}} 張手牌，<h>保留</h>一回合。<br />獲得 {{Block}} 點<h>格擋</h>。"
   },
   "ThrowBigStar": {
     "Name": "赤星炸裂",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br /><h>超載 <Value2 /> </h>：造成兩次傷害。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br /><h>超載 {{Value2}} </h>：造成兩次傷害。"
   },
   "FireUpBagualu": {
     "Name": "點燃爐火",
-    "Description": "獲得 <Value1 /> 層<h>充能</h>。<br />獲得 <Value2 /> 點<h>火力</h>，此效果受到<h>爆發</h>加成。"
+    "Description": "獲得 {{Value1}} 層<h>充能</h>。<br />獲得 {{Value2}} 點<h>火力</h>，此效果受到<h>爆發</h>加成。"
   },
   "ShootMoon": {
     "Name": "射月",
-    "Description": "造成 <Damage /> 點傷害 <AttackTimes /> 次。<br /><h>超載 <Value2 /> </h>：獲得 <Value1 /> 層<h>閃避</h>。"
+    "Description": "造成 {{Damage}} 點傷害 {{AttackTimes}} 次。<br /><h>超載 {{Value2}} </h>：獲得 {{Value1}} 層<h>閃避</h>。"
   },
   "RunAway": {
     "Name": "逃離現場",
-    "Description": "棄掉所有手牌，這些牌的費用<h>暫時降低</h><Mana />。<br />獲得 <Value1 /> 層<h>閃避</h>。",
-    "UpgradedDescription": "棄掉所有手牌，這些牌的費用<h>暫時降低</h><Mana />。<br />獲得 <Value1 /> 層<h>閃避</h>。<br />抽 <Value2 /> 張牌。"
+    "Description": "棄掉所有手牌，這些牌的費用<h>暫時降低</h><Mana />。<br />獲得 {{Value1}} 層<h>閃避</h>。",
+    "UpgradedDescription": "棄掉所有手牌，這些牌的費用<h>暫時降低</h><Mana />。<br />獲得 {{Value1}} 層<h>閃避</h>。<br />抽 {{Value2}} 張牌。"
   },
   "MixAndShake": {
     "Name": "花火魔藥",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />抽牌堆及棄牌堆中每有一張<h>不穩定魔藥</h>，傷害提高 <Value1 /> 點。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />抽牌堆及棄牌堆中每有一張<h>不穩定魔藥</h>，傷害提高 {{Value1}} 點。"
   },
   "WizardStudy": {
     "Name": "魔力轉化器",
-    "Description": "獲得 <Value1 /> 點<h>火力</h>及<h>靈力</h>。<br /><h>法力凍結</h><Mana />。"
+    "Description": "獲得 {{Value1}} 點<h>火力</h>及<h>靈力</h>。<br /><h>法力凍結</h><Mana />。"
   },
   "ExilePotion": {
     "Name": "廢物利用",
-    "Description": "選擇至多 <Value1 /> 張手牌<h>放逐</h>，將等量的<h>不穩定魔藥</h>洗入棄牌堆。",
-    "UpgradedDescription": "從手牌、抽牌堆及棄牌堆中選擇至多 <Value1 /> 張牌<h>放逐</h>，將等量的<h>不穩定魔藥</h>洗入棄牌堆。"
+    "Description": "選擇至多 {{Value1}} 張手牌<h>放逐</h>，將等量的<h>不穩定魔藥</h>洗入棄牌堆。",
+    "UpgradedDescription": "從手牌、抽牌堆及棄牌堆中選擇至多 {{Value1}} 張牌<h>放逐</h>，將等量的<h>不穩定魔藥</h>洗入棄牌堆。"
   },
   "EventHorizon": {
     "Name": "黑洞視界",
     "Description": "進入<h>爆發</h>。<br />下回合開始時死亡。",
-    "UpgradedDescription": "進入<h>爆發</h>。<br />獲得 <Value1 /> 點<h>暫得火力</h>。<br />下回合開始時死亡。"
+    "UpgradedDescription": "進入<h>爆發</h>。<br />獲得 {{Value1}} 點<h>暫得火力</h>。<br />下回合開始時死亡。"
   },
   "PotionDefense": {
     "Name": "伴星飛行",
-    "Description": "獲得 <Shield /> 點<h>護盾</h>。<br />本回合內，每當一張<h>不穩定魔藥</h>觸發時，獲得 <Value1 /> 點<h>護盾</h>。"
+    "Description": "獲得 {{Shield}} 點<h>護盾</h>。<br />本回合內，每當一張<h>不穩定魔藥</h>觸發時，獲得 {{Value1}} 點<h>護盾</h>。"
   },
   "UpgradePotion": {
     "Name": "精研魔藥",
-    "Description": "將 <Value2 /> 張<h>不穩定魔藥</h>洗入抽牌堆。<br /><h>不穩定魔藥</h>基礎傷害提高 <Value1 /> 點。",
-    "UpgradedDescription": "將 <Value2 /> 張<h>不穩定魔藥</h>洗入抽牌堆。<br /><h>不穩定魔藥</h>基礎傷害提高 <Value1 /> 點。<br /><PlayerName />的回合結束時，抽牌堆及棄牌堆中的<h>不穩定魔藥</h>傷害提高 <Value1 /> 點。"
+    "Description": "將 {{Value2}} 張<h>不穩定魔藥</h>洗入抽牌堆。<br /><h>不穩定魔藥</h>基礎傷害提高 {{Value1}} 點。",
+    "UpgradedDescription": "將 {{Value2}} 張<h>不穩定魔藥</h>洗入抽牌堆。<br /><h>不穩定魔藥</h>基礎傷害提高 {{Value1}} 點。<br /><PlayerName />的回合結束時，抽牌堆及棄牌堆中的<h>不穩定魔藥</h>傷害提高 {{Value1}} 點。"
   },
   "OpenUniverse": {
     "Name": "開放宇宙",
@@ -530,67 +531,67 @@
   },
   "SuperNova": {
     "Name": "超新星",
-    "Description": "獲得<Mana />。<br />將抽牌堆中的隨機 <Value1 /> 張攻擊牌移入手中。"
+    "Description": "獲得<Mana />。<br />將抽牌堆中的隨機 {{Value1}} 張攻擊牌移入手中。"
   },
   "RedGiantStar": {
     "Name": "紅巨星隕落",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>超載 <Value2 /> </h>：將一張<h>火焰</h>加入手中。",
-    "UpgradedDescription": "造成 <Damage /> 點傷害。<br /><h>超載 <Value2 /> </h>：將一張<h>幻虹</h>加入手中。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>超載 {{Value2}} </h>：將一張<h>火焰</h>加入手中。",
+    "UpgradedDescription": "造成 {{Damage}} 點傷害。<br /><h>超載 {{Value2}} </h>：將一張<h>幻虹</h>加入手中。"
   },
   "SolarSystem": {
     "Name": "太陽系儀",
-    "Description": "<PlayerName />的回合開始時，獲得 <Value1 /> 層<h>充能</h>。"
+    "Description": "<PlayerName />的回合開始時，獲得 {{Value1}} 層<h>充能</h>。"
   },
   "FinalSpark": {
     "Name": "究極火花",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br /><h>充盈</h>：獲得<Mana />。",
-    "UpgradedDescription": "對所有敵人造成 <Damage /> 點傷害。<br /><PlayerName />進入<h>爆發</h>時，從棄牌堆回到手中。<br /><h>充盈</h>：獲得<Mana />。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br /><h>充盈</h>：獲得<Mana />。",
+    "UpgradedDescription": "對所有敵人造成 {{Damage}} 點傷害。<br /><PlayerName />進入<h>爆發</h>時，從棄牌堆回到手中。<br /><h>充盈</h>：獲得<Mana />。"
   },
   "HuoliQuankai": {
     "Name": "火力全開",
-    "Description": "<h>爆發</h>造成三倍傷害。<br />獲得 <Value1 /> 層<h>充能</h>。",
+    "Description": "<h>爆發</h>造成三倍傷害。<br />獲得 {{Value1}} 層<h>充能</h>。",
     "UpgradedDescription": "<h>爆發</h>造成三倍傷害。<br />進入<h>爆發</h>。"
   },
   "MasterOfCollection": {
     "Name": "收集專家",
-    "Description": "選擇至多 <Value2 /> 張手牌賦予<h>保留</h>。<br />每當一張牌被<h>保留</h>時，降低 <Value1 /> 點它的隨機費用，直到戰鬥結束。"
+    "Description": "選擇至多 {{Value2}} 張手牌賦予<h>保留</h>。<br />每當一張牌被<h>保留</h>時，降低 {{Value1}} 點它的隨機費用，直到戰鬥結束。"
   },
   "ChargingPotion": {
     "Name": "放射元素",
-    "Description": "每當一張<h>不穩定魔藥</h>觸發時，獲得 <Value1 /> 層<h>充能</h>。<br />將 <Value2 /> 張<h>不穩定魔藥</h>加入手中。"
+    "Description": "每當一張<h>不穩定魔藥</h>觸發時，獲得 {{Value1}} 層<h>充能</h>。<br />將 {{Value2}} 張<h>不穩定魔藥</h>加入手中。"
   },
   "StarlightTaifengSummoner": {
     "Name": "匯聚星光",
-    "Description": "將一張<h>星光颱風</h>洗入抽牌堆。<br /><h>每支付</h><Mana />：它多造成一次傷害。<br /><h>每支付</h><ManaR />：它多造成 <Value1 /> 點傷害。",
-    "UpgradedDescription": "將一張<h>星光颱風</h>置於抽牌堆頂。<br /><h>每支付</h><Mana />：它多造成一次傷害。<br /><h>每支付</h><ManaR />：它多造成 <Value1 /> 點傷害。"
+    "Description": "將一張<h>星光颱風</h>洗入抽牌堆。<br /><h>每支付</h><Mana />：它多造成一次傷害。<br /><h>每支付</h><ManaR />：它多造成 {{Value1}} 點傷害。",
+    "UpgradedDescription": "將一張<h>星光颱風</h>置於抽牌堆頂。<br /><h>每支付</h><Mana />：它多造成一次傷害。<br /><h>每支付</h><ManaR />：它多造成 {{Value1}} 點傷害。"
   },
   "StarlightTaifeng": {
     "Name": "星光颱風",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。"
   },
   "FindCollection": {
     "Name": "遠程支援",
-    "Description": "從 <Value1 /> 張隨機的非<PlayerName />牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
+    "Description": "從 {{Value1}} 張隨機的非<PlayerName />牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
   },
   "WhiteLaser": {
     "Name": "鐳光射擊",
-    "Description": "造成 <Damage /> 點傷害。<br />獲得 <Shield /> 點<h>護盾</h>，此效果受到<h>爆發</h>加成。"
+    "Description": "造成 {{Damage}} 點傷害。<br />獲得 {{Shield}} 點<h>護盾</h>，此效果受到<h>爆發</h>加成。"
   },
   "BlazingStar": {
     "Name": "彗星",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<h>保留格擋</h>。<br />結束<PlayerName />的回合，進行一個額外的回合。<br /><h>時間有限</h><Mana />。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<h>保留格擋</h>。<br />結束<PlayerName />的回合，進行一個額外的回合。<br /><h>時間有限</h><Mana />。"
   },
   "SplitPotion": {
     "Name": "增產劑",
-    "Description": "<h>不穩定魔藥</h>額外攻擊一個目標。<br />將 <Value1 /> 張<h>不穩定魔藥</h>洗入抽牌堆。"
+    "Description": "<h>不穩定魔藥</h>額外攻擊一個目標。<br />將 {{Value1}} 張<h>不穩定魔藥</h>洗入抽牌堆。"
   },
   "IceSpark": {
     "Name": "冰凍射線",
-    "Description": "對所有敵人造成 <Damage /> 點傷害，施加<h>寒冷</h>。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害，施加<h>寒冷</h>。"
   },
   "ColdPotion": {
     "Name": "冷卻劑",
-    "Description": "<h>不穩定魔藥</h>還會施加<h>寒冷</h>。<br />將 <Value1 /> 張<h>不穩定魔藥</h>洗入抽牌堆。"
+    "Description": "<h>不穩定魔藥</h>還會施加<h>寒冷</h>。<br />將 {{Value1}} 張<h>不穩定魔藥</h>洗入抽牌堆。"
   },
   "ChargingToMana": {
     "Name": "充能轉化",
@@ -598,120 +599,120 @@
   },
   "DiscardToCharging": {
     "Name": "補充燃料",
-    "Description": "選擇任意張手牌丟棄。<br />每丟棄一張牌，獲得 <Value1 /> 層<h>充能</h>。"
+    "Description": "選擇任意張手牌丟棄。<br />每丟棄一張牌，獲得 {{Value1}} 層<h>充能</h>。"
   },
   "PatchouliFriend": {
     "Name": "鍊金術士帕秋莉",
-    "PassiveDescription": "將 <PassiveColor /> 點隨機的法力轉化為<h>彩色</h>。",
-    "ActiveDescription": "獲得 <Value1 /> 點<h>火力</h>和<h>靈力</h>，獲得 <P /> 點<Power />。",
-    "Active2Description": "將 <Value2 /> 張<h>不穩定魔藥</h>加入手中。"
+    "PassiveDescription": "將 {{PassiveColor}} 點隨機的法力轉化為<h>彩色</h>。",
+    "ActiveDescription": "獲得 {{Value1}} 點<h>火力</h>和<h>靈力</h>，獲得 {{Power}} 點<Power />。",
+    "Active2Description": "將 {{Value2}} 張<h>不穩定魔藥</h>加入手中。"
   },
   "MoguMaster": {
     "Name": "蘑菇專家",
-    "Description": "從 <Value1 /> 張隨機的<h>蘑菇</h>中選擇 <Value2 /> 張加入手中。"
+    "Description": "從 {{Value1}} 張隨機的<h>蘑菇</h>中選擇 {{Value2}} 張加入手中。"
   },
   "RedMogu": {
     "Name": "毒蠅傘",
-    "Description": "施加 <Value1 /> 層<h>中毒</h>。"
+    "Description": "施加 {{Value1}} 層<h>中毒</h>。"
   },
   "GreenMogu": {
     "Name": "鱗皮扇菇",
-    "Description": "將 <Value1 /> 張<h>不穩定魔藥</h>洗入抽牌堆。"
+    "Description": "將 {{Value1}} 張<h>不穩定魔藥</h>洗入抽牌堆。"
   },
   "BlueMogu": {
     "Name": "霍氏粉褶菌",
-    "Description": "抽 <Value1 /> 張牌。"
+    "Description": "抽 {{Value1}} 張牌。"
   },
   "PurpleMogu": {
     "Name": "紫蠟蘑",
-    "Description": "恢復 <Value1 /> 點生命。"
+    "Description": "恢復 {{Value1}} 點生命。"
   },
   "JungleMaster": {
     "Name": "森林居民",
-    "Description": "<h>戰鬥開始時</h>：<h>放逐</h><SelfName />，獲得 <Value1 /> 點<h>護盾</h>。"
+    "Description": "<h>戰鬥開始時</h>：<h>放逐</h><SelfName />，獲得 {{Value1}} 點<h>護盾</h>。"
   },
   "ManaJungle": {
     "Name": "森林探險",
-    "Description": "<h>進入手中時</h>：將 <Value1 /> 張<h>幻虹</h>加入手中，然後<h>放逐</h><SelfName />。"
+    "Description": "<h>進入手中時</h>：將 {{Value1}} 張<h>幻虹</h>加入手中，然後<h>放逐</h><SelfName />。"
   },
   "SakuyaAttackW": {
     "Name": "誤導投擲",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "SakuyaBlockU": {
     "Name": "預判來襲",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "SakuyaAttackU": {
     "Name": "撲克飛射",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "SakuyaBlockW": {
     "Name": "黑鍵格擋",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "KnifeBounce": {
     "Name": "飛刀彈射",
-    "Description": "造成 <Damage /> 點傷害。<br />將 <Value1 /> 張<h>飛刀</h>加入手中。",
-    "UpgradedDescription_1.5.1": "造成 <Damage /> 點傷害。<br />施加 <Value2 /> 層<h>鎖定</h>。<br />將 <Value1 /> 張<h>飛刀</h>加入手中。"
+    "UpgradedDescription_1.5.1": "造成 {{Damage}} 點傷害。<br />施加 {{Value2}} 層<h>鎖定</h>。<br />將 {{Value1}} 張<h>飛刀</h>加入手中。",
+    "Description": "造成 {{Damage}} 點傷害。<br />將 {{Value1}} 張<h>飛刀</h>加入手中。"
   },
   "SakuyaSnow": {
     "Name": "雪地決行",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />將 <Value1 /> 張<h>飛刀</h>加入手中。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />將 {{Value1}} 張<h>飛刀</h>加入手中。"
   },
   "Lijian": {
     "Name": "離劍之見",
-    "Description": "造成 <Damage /> 點傷害。<br />抽 <Value1 /> 張牌。<br /><h>進入手中時</h>：費用降低<Mana />，直到戰鬥結束。"
+    "Description": "造成 {{Damage}} 點傷害。<br />抽 {{Value1}} 張牌。<br /><h>進入手中時</h>：費用降低<Mana />，直到戰鬥結束。"
   },
   "PrivateVision": {
     "Name": "個人幻影",
-    "Description": "選擇一張手牌丟棄。<br />獲得 <Value1 /> 層<h>閃避</h>。",
-    "UpgradedDescription": "選擇一張手牌丟棄。<br />獲得 <Value1 /> 層<h>閃避</h>。<br />獲得 <Value2 /> 點<h>反射</h>。"
+    "Description": "選擇一張手牌丟棄。<br />獲得 {{Value1}} 層<h>閃避</h>。",
+    "UpgradedDescription": "選擇一張手牌丟棄。<br />獲得 {{Value1}} 層<h>閃避</h>。<br />獲得 {{Value2}} 點<h>反射</h>。"
   },
   "Knife": {
     "Name": "飛刀",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>未打出而離開手牌</h>：對生命值最低的敵人造成 <Value1 /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>未打出而離開手牌</h>：對生命值最低的敵人造成 {{Value1}} 點傷害。"
   },
   "SakuyaZeroDefense": {
     "Name": "偏轉彈幕",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "Dejavu": {
     "Name": "既視感",
-    "Description": "選擇至多 <Value1 /> 張手牌置於抽牌堆頂。<br />抽 <Value1 /> 張牌。<br />獲得<Mana />。"
+    "Description": "選擇至多 {{Value1}} 張手牌置於抽牌堆頂。<br />抽 {{Value1}} 張牌。<br />獲得<Mana />。"
   },
   "CoolMaid": {
     "Name": "瀟灑女僕",
-    "Description": "將 <Value1 /> 張<h>飛刀</h>加入手中。<br />獲得<Mana />。"
+    "Description": "將 {{Value1}} 張<h>飛刀</h>加入手中。<br />獲得<Mana />。"
   },
   "SakuyaTwiceAttack": {
     "Name": "閃光彈跳",
-    "Description": "對所有敵人造成 <Damage /> 點傷害 <Value1 /> 次。<br />將 <Value2 /> 張<h>飛刀</h>洗入棄牌堆。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害 {{Value1}} 次。<br />將 {{Value2}} 張<h>飛刀</h>洗入棄牌堆。"
   },
   "SakuyaGoOut": {
     "Name": "出行準備",
-    "Description": "抽 <Value1 /> 張牌。<br />選擇 <Value1 /> 張手牌丟棄。<br />獲得<Mana />。"
+    "Description": "抽 {{Value1}} 張牌。<br />選擇 {{Value1}} 張手牌丟棄。<br />獲得<Mana />。"
   },
   "SakuyaWeak": {
     "Name": "時空壓制",
-    "Description": "施加 <Value1 /> 回合<h>虛弱</h>。<br />獲得<Mana />。"
+    "Description": "施加 {{Value1}} 回合<h>虛弱</h>。<br />獲得<Mana />。"
   },
   "TimeAuraAttack": {
     "Name": "空間幻術",
-    "Description": "造成 <Damage /> 點傷害。<br />獲得 <Value1 /> 層<h>時域衝擊</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />獲得 {{Value1}} 層<h>時域衝擊</h>。"
   },
   "SakuyaTea": {
     "Name": "泡製紅茶",
-    "Description": "抽 <Value1 /> 張牌。<br /><h>初見</h>：恢復 <Value2 /> 點生命，費用降低<Mana />，直到戰鬥結束。"
+    "Description": "抽 {{Value1}} 張牌。<br /><h>初見</h>：恢復 {{Value2}} 點生命，費用降低<Mana />，直到戰鬥結束。"
   },
   "DefenseDraw": {
     "Name": "月相輪轉",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />抽 <Value1 /> 張牌。<br /><h>進入手中時</h>：費用降低<Mana />，直到戰鬥結束。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />抽 {{Value1}} 張牌。<br /><h>進入手中時</h>：費用降低<Mana />，直到戰鬥結束。"
   },
   "AttackMagic": {
     "Name": "彈幕戲法",
-    "Description": "造成 <Damage /> 點傷害。<br />抽 <Value1 /> 張牌。<br />將 <Value2 /> 張<h>飛刀</h>加入手中。",
-    "Description_1.6.0": "造成 <Damage /> 點傷害。<br />選擇至多 <Value1 /> 張手牌丟棄，抽等量的牌。"
+    "Description": "造成 {{Damage}} 點傷害。<br />抽 {{Value1}} 張牌。<br />將 {{Value2}} 張<h>飛刀</h>加入手中。",
+    "Description_1.6.0": "造成 {{Damage}} 點傷害。<br />選擇至多 {{Value1}} 張手牌丟棄，抽等量的牌。"
   },
   "SakuyaSleep": {
     "Name": "稍作休息",
@@ -720,76 +721,76 @@
   },
   "CleanRoom": {
     "Name": "打掃房間",
-    "Description": "選擇一張手牌丟棄。<br />抽 <Value1 /> 張牌。<br />隨機<h>升級</h> <Value2 /> 張手牌；如果丟棄的是<h>飛刀</h>，改為<h>升級</h>所有手牌。"
+    "Description": "選擇一張手牌丟棄。<br />抽 {{Value1}} 張牌。<br />隨機<h>升級</h> {{Value2}} 張手牌；如果丟棄的是<h>飛刀</h>，改為<h>升級</h>所有手牌。"
   },
   "ExileMagic": {
     "Name": "調換魔法",
-    "Description": "選擇至多 <Value1 /> 張手牌，<h>放逐</h>它們，將等量的<h>飛刀</h>加入手中。"
+    "Description": "選擇至多 {{Value1}} 張手牌，<h>放逐</h>它們，將等量的<h>飛刀</h>加入手中。"
   },
   "SilverJump": {
     "Name": "達摩克之刃",
-    "Description": "施加 <Value1 /> 回合<h>易傷</h>。<br />向抽牌堆及棄牌堆各洗入 <Value2 /> 張<h>飛刀</h>。"
+    "Description": "施加 {{Value1}} 回合<h>易傷</h>。<br />向抽牌堆及棄牌堆各洗入 {{Value2}} 張<h>飛刀</h>。"
   },
   "SakuyaInvestigate": {
     "Name": "時停偵探",
-    "Description": "對所有敵人施加 <Value1 /> 層<h>鎖定</h>。<br />進入額外回合時再次生效。"
+    "Description": "對所有敵人施加 {{Value1}} 層<h>鎖定</h>。<br />進入額外回合時再次生效。"
   },
   "GainKnife": {
     "Name": "星劍飛舞",
-    "Description": "<PlayerName />的回合開始時，將 <Value1 /> 張<h>飛刀</h>加入手中。",
-    "UpgradedDescription": "<PlayerName />的回合開始時，將 <Value1 /> 張<h>飛刀</h>加入手中。<br />將 <Value2 /> 張<h>飛刀</h>加入手中。"
+    "Description": "<PlayerName />的回合開始時，將 {{Value1}} 張<h>飛刀</h>加入手中。",
+    "UpgradedDescription": "<PlayerName />的回合開始時，將 {{Value1}} 張<h>飛刀</h>加入手中。<br />將 {{Value2}} 張<h>飛刀</h>加入手中。"
   },
   "SilverBullet": {
     "Name": "銀線編織",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />獲得 <Block /> 點<h>格擋</h>，手牌、抽牌堆和棄牌堆每一張<h>飛刀</h>提高 <Value1 /> 點。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />獲得 {{Block}} 點<h>格擋</h>，手牌、抽牌堆和棄牌堆每一張<h>飛刀</h>提高 {{Value1}} 點。"
   },
   "SakuyaDefenseRetain": {
     "Name": "時刻警戒",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br /><h>保留格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>保留格擋</h>。"
   },
   "KnifeDamageUp": {
     "Name": "推進之銀",
-    "Description": "<h>飛刀</h>造成的傷害提高 <Value1 /> 點。<br />將 <Value2 /> 張<h>飛刀</h>加入手中。"
+    "Description": "<h>飛刀</h>造成的傷害提高 {{Value1}} 點。<br />將 {{Value2}} 張<h>飛刀</h>加入手中。"
   },
   "SakuyaAttackX": {
     "Name": "推進之銀",
-    "Description": "<h>每支付</h><Mana />：造成 <Damage /> 點傷害。<br />目標被擊敗而攻擊次數仍有剩餘時，以另一個隨機敵人為目標繼續攻擊。"
+    "Description": "<h>每支付</h><Mana />：造成 {{Damage}} 點傷害。<br />目標被擊敗而攻擊次數仍有剩餘時，以另一個隨機敵人為目標繼續攻擊。"
   },
   "SakuyaDraw": {
     "Name": "毫無破綻",
-    "Description": "當此牌被主動棄掉或<h>放逐</h>時，抽 <Value1 /> 張牌 。"
+    "Description": "當此牌被主動棄掉或<h>放逐</h>時，抽 {{Value1}} 張牌 。"
   },
   "VampireHunter": {
     "Name": "吸血鬼獵人",
-    "Description": "造成 <Damage /> 點傷害。<br />如果目標具有<h>吸血鬼</h>效果，造成 <Value1 /> 倍傷害。"
+    "Description": "造成 {{Damage}} 點傷害。<br />如果目標具有<h>吸血鬼</h>效果，造成 {{Value1}} 倍傷害。"
   },
   "PrepareParty": {
     "Name": "準備宴會",
-    "Description": "將至多一張手牌置於抽牌堆頂。<br />獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "將至多一張手牌置於抽牌堆頂。<br />獲得 {{Block}} 點<h>格擋</h>。"
   },
   "SakuyaGraze": {
     "Name": "意外躲避",
-    "Description": "獲得 <Shield /> 點<h>護盾</h>。<br />獲得 <Value1 /> 層<h>閃避</h>。<br />洗牌時回到手中。"
+    "Description": "獲得 {{Shield}} 點<h>護盾</h>。<br />獲得 {{Value1}} 層<h>閃避</h>。<br />洗牌時回到手中。"
   },
   "MihuanJack": {
     "Name": "迷幻傑克",
-    "Description": "回合開始時，獲得 <Value1 /> 層<h>時域衝擊</h>。"
+    "Description": "回合開始時，獲得 {{Value1}} 層<h>時域衝擊</h>。"
   },
   "SakuyaClock": {
     "Name": "咲夜特製懷錶",
-    "Description": "造成 <Damage /> 點傷害。<br />以<SelfName />擊敗一名敵人時，<h>放逐</h><SelfName />，結束<PlayerName />的回合，進行一個額外的回合。"
+    "Description": "造成 {{Damage}} 點傷害。<br />以<SelfName />擊敗一名敵人時，<h>放逐</h><SelfName />，結束<PlayerName />的回合，進行一個額外的回合。"
   },
   "LightSpeed": {
     "Name": "光速躍遷",
-    "Description": "造成 <Damage /> 點傷害。<br />如果這回合內棄過牌，獲得<Mana />。"
+    "Description": "造成 {{Damage}} 點傷害。<br />如果這回合內棄過牌，獲得<Mana />。"
   },
   "TimeLord": {
     "Name": "主宰時空",
-    "Description": "獲得 <Value1 /> 層<h>時域衝擊</h>。"
+    "Description": "獲得 {{Value1}} 層<h>時域衝擊</h>。"
   },
   "DangerousMagician": {
     "Name": "危險的魔術師",
-    "Description": "每當一張<h>飛刀</h>生效時，<PlayerName />獲得 <Value1 /> 層<h>時域衝擊</h>。<br />將 <Value2 /> 張<h>飛刀</h>洗入抽牌堆。"
+    "Description": "每當一張<h>飛刀</h>生效時，<PlayerName />獲得 {{Value1}} 層<h>時域衝擊</h>。<br />將 {{Value2}} 張<h>飛刀</h>洗入抽牌堆。"
   },
   "ShengquanZaiwo": {
     "Name": "勝券在握",
@@ -801,43 +802,43 @@
   },
   "DropToKnife": {
     "Name": "銀之壁壘",
-    "Description": "選擇 <Value1 /> 張手牌丟棄。<br />每丟棄一張牌，將一張<h>飛刀</h>加入手中。"
+    "Description": "選擇 {{Value1}} 張手牌丟棄。<br />每丟棄一張牌，將一張<h>飛刀</h>加入手中。"
   },
   "SakuyaFuneral": {
     "Name": "過早的埋葬",
-    "Description": "失去 <Value1 /> 點生命。<br />從<h>放逐</h>區選擇一張牌移回手中，它<h>暫塑</h>為<Mana />。"
+    "Description": "失去 {{Value1}} 點生命。<br />從<h>放逐</h>區選擇一張牌移回手中，它<h>暫塑</h>為<Mana />。"
   },
   "FakeTimeline": {
     "Name": "假想時軸",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />對所有敵人造成 <Damage /> 點傷害。<br />獲得 <Value1 /> 層<h>時域衝擊</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />對所有敵人造成 {{Damage}} 點傷害。<br />獲得 {{Value1}} 層<h>時域衝擊</h>。"
   },
   "SakuyaShop": {
     "Name": "採購物資",
-    "Description": "獲得<Mana />。<br />抽 <Value1 /> 張牌。"
+    "Description": "獲得<Mana />。<br />抽 {{Value1}} 張牌。"
   },
   "SilverBlade": {
     "Name": "銀色異次元",
-    "Description": "每一張攻擊牌生效後，獲得 <Value1 /> 點<h>護盾</h>。"
+    "Description": "每一張攻擊牌生效後，獲得 {{Value1}} 點<h>護盾</h>。"
   },
   "KnifeAim": {
     "Name": "收縮的世界",
-    "Description": "造成 <Damage /> 點傷害。<br />施加 <Value1 /> 層<h>鎖定</h>。<br />棄掉手中所有的<h>飛刀</h>，對目標造成傷害。"
+    "Description": "造成 {{Damage}} 點傷害。<br />施加 {{Value1}} 層<h>鎖定</h>。<br />棄掉手中所有的<h>飛刀</h>，對目標造成傷害。"
   },
   "KnifeHell": {
     "Name": "銀之優雅",
-    "Description": "將 <Value1 /> 張<h>飛刀</h>加入手中。<br /><h>升級</h>所有的<h>飛刀</h>。"
+    "Description": "將 {{Value1}} 張<h>飛刀</h>加入手中。<br /><h>升級</h>所有的<h>飛刀</h>。"
   },
   "BackOfKnife": {
     "Name": "吾刃回歸",
-    "Description": "將一張<h>尖刀快車</h>加入手中。<br /><h>放逐</h>區內的每張<h>飛刀</h>提高<h>尖刀快車</h> <Value1 /> 點傷害，將這些<h>飛刀</h>移出本場戰鬥。"
+    "Description": "將一張<h>尖刀快車</h>加入手中。<br /><h>放逐</h>區內的每張<h>飛刀</h>提高<h>尖刀快車</h> {{Value1}} 點傷害，將這些<h>飛刀</h>移出本場戰鬥。"
   },
   "GroupOfKnife": {
     "Name": "尖刀快車",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "BladePower": {
     "Name": "快閃之銀",
-    "Description": "主動使用<h>飛刀</h>後將一張隨機的攻擊牌加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。<br />將 <Value1 /> 張<h>飛刀</h>加入手中。"
+    "Description": "主動使用<h>飛刀</h>後將一張隨機的攻擊牌加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。<br />將 {{Value1}} 張<h>飛刀</h>加入手中。"
   },
   "ClockCorpse": {
     "Name": "鐘錶的殘骸",
@@ -845,15 +846,15 @@
   },
   "StopTime": {
     "Name": "凝固時間",
-    "Description": "<PlayerName />的回合結束時，剩餘法力中隨機的 <Value1 /> 點，不會流失。"
+    "Description": "<PlayerName />的回合結束時，剩餘法力中隨機的 {{Value1}} 點，不會流失。"
   },
   "LoyalMaid": {
     "Name": "忠實的僕從",
-    "Description": "獲得 <Shield /> 點<h>護盾</h>。<br />在額外回合開始時，從棄牌堆回到手中，<h>暫塑</h>為<Mana />。"
+    "Description": "獲得 {{Shield}} 點<h>護盾</h>。<br />在額外回合開始時，從棄牌堆回到手中，<h>暫塑</h>為<Mana />。"
   },
   "TimeMagic": {
     "Name": "時間魔術",
-    "Description": "從 <Value2 /> 張<hp>完全隨機</hp>的非普通卡牌中選擇 <Value1 /> 張加入手中，$t(subjects.It, { 'count': {{Value1}} })具有<h>放逐</h>、<h>虛無</h>，費用可以用任意顏色支付並減少<Mana />。<br /><PlayerName />的每個額外回合開始時再次生效。"
+    "Description": "從 {{Value2}} 張<hp>完全隨機</hp>的非普通卡牌中選擇 {{Value1}} 張加入手中，$t(subjects.It, { 'count': {{Value1}} })具有<h>放逐</h>、<h>虛無</h>，費用可以用任意顏色支付並減少<Mana />。<br /><PlayerName />的每個額外回合開始時再次生效。"
   },
   "TimeWalk": {
     "Name": "時間行走",
@@ -869,19 +870,19 @@
   },
   "SakuyaDio": {
     "Name": "下一個就輪到你了！",
-    "Description": "主動使用的<h>飛刀</h>額外施加 <Value1 /> 層<h>鎖定</h>。<br />結束<PlayerName />的回合，進行一個額外的回合。<br />跳過這一回合的抽牌階段，改為將 <Value2 /> 張<h>飛刀</h>加入手中。"
+    "Description": "主動使用的<h>飛刀</h>額外施加 {{Value1}} 層<h>鎖定</h>。<br />結束<PlayerName />的回合，進行一個額外的回合。<br />跳過這一回合的抽牌階段，改為將 {{Value2}} 張<h>飛刀</h>加入手中。"
   },
   "PerfectServant": {
     "Name": "完美從者",
-    "Description": "<h>每支付</h><ManaWW />：下回合抽牌階段結束時，所有手牌<h>暫時降低</h> <Value1 /> 點隨機的費用。<br /><h>每支付</h><ManaU />：下回合開始時獲得<Mana />，並多抽 <Value2 /> 張牌。"
+    "Description": "<h>每支付</h><ManaWW />：下回合抽牌階段結束時，所有手牌<h>暫時降低</h> {{Value1}} 點隨機的費用。<br /><h>每支付</h><ManaU />：下回合開始時獲得<Mana />，並多抽 {{Value2}} 張牌。"
   },
   "BackToFuture": {
     "Name": "回到未來",
-    "Description": "對調抽牌堆和棄牌堆。<br />抽 <Value1 /> 張牌。"
+    "Description": "對調抽牌堆和棄牌堆。<br />抽 {{Value1}} 張牌。"
   },
   "EvilMaid": {
     "Name": "惡魔的女僕",
-    "Description": "失去 <Value1 /> 點生命。<br /><PlayerName />的下個回合，所有的攻擊造成雙倍傷害。"
+    "Description": "失去 {{Value1}} 點生命。<br /><PlayerName />的下個回合，所有的攻擊造成雙倍傷害。"
   },
   "ExtraTurnEveryone": {
     "Name": "膨脹空間",
@@ -889,11 +890,11 @@
   },
   "TunnelEffect": {
     "Name": "隧穿效應",
-    "Description": "隨機對敵人造成 <Damage /> 點傷害。<br />獲得<Mana />。<br />洗牌時回到手中。"
+    "Description": "隨機對敵人造成 {{Damage}} 點傷害。<br />獲得<Mana />。<br />洗牌時回到手中。"
   },
   "SakuyaKiller": {
     "Name": "夜霧幻影殺人鬼",
-    "Description": "<PlayerName />的回合結束時，將 <Value1 /> 張<h>飛刀</h>洗入抽牌堆。<br />每當一名敵人被擊敗時亦如此。"
+    "Description": "<PlayerName />的回合結束時，將 {{Value1}} 張<h>飛刀</h>洗入抽牌堆。<br />每當一名敵人被擊敗時亦如此。"
   },
   "BrokenTimeline": {
     "Name": "破碎的時間線",
@@ -901,11 +902,11 @@
   },
   "AutoKnife": {
     "Name": "妖器「銀質飛刀」",
-    "Description": "本場戰鬥中，<h>飛刀</h>具有<h>自動放逐</h>。<br />將 <Value1 /> 張<h>飛刀</h>加入手中。"
+    "Description": "本場戰鬥中，<h>飛刀</h>具有<h>自動放逐</h>。<br />將 {{Value1}} 張<h>飛刀</h>加入手中。"
   },
   "SakuyaDetective": {
     "Name": "追查真凶",
-    "Description": "抽 <Value2 /> 張牌。<br />對陣真正的犯人時，戰鬥開始就對她造成 <Value1 /> 點傷害。"
+    "Description": "抽 {{Value2}} 張牌。<br />對陣真正的犯人時，戰鬥開始就對她造成 {{Value1}} 點傷害。"
   },
   "SakuyaSpeedup": {
     "Name": "加速時空",
@@ -913,7 +914,7 @@
   },
   "SakuyaUsage": {
     "Name": "咲夜的錯誤用法",
-    "Description": "抽 <Value1 /> 張牌。<br />第 <Value2 /> 次打出後，移出本場戰鬥；將一張<h>咲夜的正確用法</h>置於抽牌堆頂。"
+    "Description": "抽 {{Value1}} 張牌。<br />第 {{Value2}} 次打出後，移出本場戰鬥；將一張<h>咲夜的正確用法</h>置於抽牌堆頂。"
   },
   "SakuyaUsage2": {
     "Name": "咲夜的正確用法",
@@ -921,46 +922,46 @@
   },
   "MeilingFriend": {
     "Name": "玩忽職守紅美鈴",
-    "Description": "獲得 <Graze /> 層<h>閃避</h>。",
+    "Description": "獲得 {{Graze}} 層<h>閃避</h>。",
     "PassiveDescription": "將一張<h>飛刀</h>加入手中。<br />當<PlayerName />受到一整輪攻擊時額外觸發一次。",
-    "UltimateDescription": "恢復 <Value1 /> 點生命，獲得 <Value2 /> 點<h>火力</h>。"
+    "UltimateDescription": "恢復 {{Value1}} 點生命，獲得 {{Value2}} 點<h>火力</h>。"
   },
   "UnlimitedTime": {
     "Name": "完美的時停",
-    "Description": "從 <Value1 /> 張隨機的<h>時間有限</h>牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。<br />抹掉它的<h>時間有限</h>。"
+    "Description": "從 {{Value1}} 張隨機的<h>時間有限</h>牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。<br />抹掉它的<h>時間有限</h>。"
   },
   "CirnoAttackU": {
     "Name": "冰錐射擊",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "CirnoBlockG": {
     "Name": "綠葉護體",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "CirnoAttackG": {
     "Name": "霜葉飛鏢",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "CirnoBlockU": {
     "Name": "冰晶護罩",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "IceLance": {
     "Name": "冰槍術",
-    "Description": "造成 <Damage /> 點傷害。<br />對<h>寒冷</h>的目標造成 <Value1 /> 倍傷害。"
+    "Description": "造成 {{Damage}} 點傷害。<br />對<h>寒冷</h>的目標造成 {{Value1}} 倍傷害。"
   },
   "FreezeBullet": {
     "Name": "凍結彈幕",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />對下回合第一個攻擊<PlayerName />的敵人施加<h>冰冷</h>。",
-    "UpgradedDescription": "獲得 <Block /> 點<h>格擋</h>。<br />對下回合前兩個攻擊<PlayerName />的敵人施加<h>冰冷</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />對下回合第一個攻擊<PlayerName />的敵人施加<h>冰冷</h>。",
+    "UpgradedDescription": "獲得 {{Block}} 點<h>格擋</h>。<br />對下回合前兩個攻擊<PlayerName />的敵人施加<h>冰冷</h>。"
   },
   "DayaojingFriend": {
     "Name": "調查助手大妖精",
-    "PassiveDescription": "對隨機敵人造成 <Damage /> 點攻擊傷害。",
-    "ActiveDescription": "獲得 <Block /> 點<h>格擋</h>。",
-    "UpgradedActiveDescription": "獲得 <Block /> 點<h>格擋</h>及 <Shield /> 點<h>護盾</h>。",
-    "UltimateDescription": "將 <Value1 /> 張<h>盛夏之花</h>加入手中。",
-    "UpgradedUltimateDescription": "將 <Value1 /> 張<h>盛夏之花+</h>加入手中。"
+    "PassiveDescription": "對隨機敵人造成 {{Damage}} 點攻擊傷害。",
+    "ActiveDescription": "獲得 {{Block}} 點<h>格擋</h>。",
+    "UpgradedActiveDescription": "獲得 {{Block}} 點<h>格擋</h>及 {{Shield}} 點<h>護盾</h>。",
+    "UltimateDescription": "將 {{Value1}} 張<h>盛夏之花</h>加入手中。",
+    "UpgradedUltimateDescription": "將 {{Value1}} 張<h>盛夏之花+</h>加入手中。"
   },
   "IceWing": {
     "Name": "冰之翼",
@@ -968,7 +969,7 @@
   },
   "IceBolt": {
     "Name": "冰彈",
-    "Description": "造成 <Damage /> 點傷害，命中時施加<h>寒冷</h>。"
+    "Description": "造成 {{Damage}} 點傷害，命中時施加<h>寒冷</h>。"
   },
   "Opt": {
     "Name": "如履薄冰",
@@ -980,13 +981,13 @@
   },
   "MaidFriend": {
     "Name": "洋館的女僕小霞",
-    "PassiveDescription": "對生命值最低的敵人造成 <Damage /> 點攻擊傷害。",
-    "ActiveDescription": "立刻造成傷害。將 <Value2 /> 張<h>飛刀</h>加入手中。",
-    "UltimateDescription": "立刻造成傷害。所有的<SelfName />額外造成 <Value1 /> 點傷害。"
+    "PassiveDescription": "對生命值最低的敵人造成 {{Damage}} 點攻擊傷害。",
+    "ActiveDescription": "立刻造成傷害。將 {{Value2}} 張<h>飛刀</h>加入手中。",
+    "UltimateDescription": "立刻造成傷害。所有的<SelfName />額外造成 {{Value1}} 點傷害。"
   },
   "ShiverArmor": {
     "Name": "冰鏡折射",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Value1 /> 層<h>寒冰甲</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Value1}} 層<h>寒冰甲</h>。"
   },
   "FrostGarden": {
     "Name": "閃亮登場",
@@ -995,15 +996,15 @@
   },
   "GlacialSpike": {
     "Name": "小小冰川",
-    "Description": "造成 <Damage /> 點傷害，命中時施加<h>寒冷</h>。<br />將一張<h>冰彈</h>加入手中。"
+    "Description": "造成 {{Damage}} 點傷害，命中時施加<h>寒冷</h>。<br />將一張<h>冰彈</h>加入手中。"
   },
   "CoolBreeze": {
     "Name": "涼爽清風",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />任意敵人處於<h>寒冷</h>時，<h>升級</h> <Value1 /> 張隨機的手牌。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />任意敵人處於<h>寒冷</h>時，<h>升級</h> {{Value1}} 張隨機的手牌。"
   },
   "BlueRose": {
     "Name": "涼爽薔薇",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />造成 <Damage /> 點傷害。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />造成 {{Damage}} 點傷害。"
   },
   "SummerIce": {
     "Name": "夏日冰沙",
@@ -1011,29 +1012,29 @@
   },
   "CirnoInForest": {
     "Name": "絕妙的僞裝",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Value1 /> 層<h>閃避</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Value1}} 層<h>閃避</h>。"
   },
   "CirnoConsider": {
     "Name": "深思熟慮",
-    "Description": "<h>抉擇</h>：獲得 <Block /> 點<h>格擋</h>；或抽 <Value1 /> 張牌。"
+    "Description": "<h>抉擇</h>：獲得 {{Block}} 點<h>格擋</h>；或抽 {{Value1}} 張牌。"
   },
   "CirnoDraw": {
     "Name": "妖精智慧",
-    "Description": "抽 <Value1 /> 張牌。",
-    "UpgradedDescription": "抽 <Value1 /> 張牌。<br />下回合開始時，抽 <Value2 /> 張牌。"
+    "Description": "抽 {{Value1}} 張牌。",
+    "UpgradedDescription": "抽 {{Value1}} 張牌。<br />下回合開始時，抽 {{Value2}} 張牌。"
   },
   "FreezeToIce": {
     "Name": "冰凍標本",
-    "Description": "選擇至多 <Value1 /> 張手牌<h>放逐</h>，將等量的<h>冰之翼</h>洗入抽牌堆。",
-    "UpgradedDescription": "從手牌、抽牌堆和棄牌堆中選擇至多 <Value1 /> 張牌<h>放逐</h>，將等量的<h>冰之翼</h>洗入抽牌堆。"
+    "Description": "選擇至多 {{Value1}} 張手牌<h>放逐</h>，將等量的<h>冰之翼</h>洗入抽牌堆。",
+    "UpgradedDescription": "從手牌、抽牌堆和棄牌堆中選擇至多 {{Value1}} 張牌<h>放逐</h>，將等量的<h>冰之翼</h>洗入抽牌堆。"
   },
   "IceLaser": {
     "Name": "冰凍光線",
-    "Description": "造成 <Damage /> 點傷害，命中時施加<h>寒冷</h>。<br />展示抽牌堆底的牌，如果它是藍色牌，對另一個隨機敵人再次生效。"
+    "Description": "造成 {{Damage}} 點傷害，命中時施加<h>寒冷</h>。<br />展示抽牌堆底的牌，如果它是藍色牌，對另一個隨機敵人再次生效。"
   },
   "CirnoFire": {
     "Name": "可燃冰",
-    "Description": "獲得 <Value1 /> 點<h>火力</h>。<br />每有一個敵人處於<h>寒冷</h>，效果提高 <Value2 /> 點。"
+    "Description": "獲得 {{Value1}} 點<h>火力</h>。<br />每有一個敵人處於<h>寒冷</h>，效果提高 {{Value2}} 點。"
   },
   "FreezeRiver": {
     "Name": "浮冰",
@@ -1041,32 +1042,32 @@
   },
   "ColdBreath": {
     "Name": "鑽石氣息",
-    "Description": "造成 <Damage /> 點傷害。<br />目標敵人處於<h>寒冷</h>時，獲得<Mana />。"
+    "Description": "造成 {{Damage}} 點傷害。<br />目標敵人處於<h>寒冷</h>時，獲得<Mana />。"
   },
   "LeidiFriend": {
     "Name": "凜冬的化身蕾蒂",
     "PassiveDescription": "對隨機一名敵人施加<h>寒冷</h>。",
-    "UltimateDescription": "對所有敵人造成 <Damage /> 點攻擊傷害，施加<h>寒冷</h>。"
+    "UltimateDescription": "對所有敵人造成 {{Damage}} 點攻擊傷害，施加<h>寒冷</h>。"
   },
   "ColdSnap": {
     "Name": "快速降溫",
-    "Description": "將抽牌堆中的前 <Value1 /> 張藍色牌移入手中，每張獲得 <Value2 /> 點<h>護盾</h>。"
+    "Description": "將抽牌堆中的前 {{Value1}} 張藍色牌移入手中，每張獲得 {{Value2}} 點<h>護盾</h>。"
   },
   "IceSaber": {
     "Name": "塑冰成劍",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次，施加<h>寒冷</h>。<br />打出時可以棄掉任意張數的藍色手牌，每一張多攻擊一次。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次，施加<h>寒冷</h>。<br />打出時可以棄掉任意張數的藍色手牌，每一張多攻擊一次。"
   },
   "IceBarrier": {
     "Name": "寒冰護體",
-    "Description": "獲得 <Value1 /> 層<h>寒冰甲</h>。"
+    "Description": "獲得 {{Value1}} 層<h>寒冰甲</h>。"
   },
   "ZeroK": {
     "Name": "絕對零度",
-    "Description": "提高 <Value1 /> 倍<h>寒冷</h>的疊加傷害。<br />對所有敵人施加<h>寒冷</h>。"
+    "Description": "提高 {{Value1}} 倍<h>寒冷</h>的疊加傷害。<br />對所有敵人施加<h>寒冷</h>。"
   },
   "Blizzard": {
     "Name": "暴風雪",
-    "Description": "對所有敵人造成 <Damage /> 點傷害，施加<h>寒冷</h>。<br />展示抽牌堆底的牌，如果它是藍色牌，下回合開始時再次生效。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害，施加<h>寒冷</h>。<br />展示抽牌堆底的牌，如果它是藍色牌，下回合開始時再次生效。"
   },
   "FrozenThrone": {
     "Name": "冰封王座",
@@ -1074,69 +1075,69 @@
   },
   "DoubleMana": {
     "Name": "妖精的起床",
-    "Description": "翻倍法力。<br /><h>透支</h> <Value1 /> 。"
+    "Description": "翻倍法力。<br /><h>透支</h> {{Value1}} 。"
   },
   "Tether": {
     "Name": "羈絆",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />手中的所有<h>同伴</h>牌獲得 <Value1 /> 點<h>支援度</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />手中的所有<h>同伴</h>牌獲得 {{Value1}} 點<h>支援度</h>。"
   },
   "FairyWrath": {
     "Name": "自然之怒",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />如果手中有已召喚的<h>調查助手大妖精</h>，將 <Value1 /> 張<h>盛夏之花</h>加入手中。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />如果手中有已召喚的<h>調查助手大妖精</h>，將 {{Value1}} 張<h>盛夏之花</h>加入手中。"
   },
   "FairyTeam": {
     "Name": "妖精大戰爭",
-    "Description": "選擇手中任意張<h>同伴</h>牌，<h>放逐</h>它們，獲得它們的基礎費用。<br />對隨機敵人造成 <Damage /> 點傷害。<br />每選擇了一張<h>同伴</h>牌，多造成一次傷害。"
+    "Description": "選擇手中任意張<h>同伴</h>牌，<h>放逐</h>它們，獲得它們的基礎費用。<br />對隨機敵人造成 {{Damage}} 點傷害。<br />每選擇了一張<h>同伴</h>牌，多造成一次傷害。"
   },
   "LarvaFriend": {
     "Name": "夏夜之神拉爾瓦",
-    "PassiveDescription": "對隨機敵人施加 <Value1 /> 層<h>中毒</h>。",
+    "PassiveDescription": "對隨機敵人施加 {{Value1}} 層<h>中毒</h>。",
     "ActiveDescription": "<h>升級</h>所有的手牌。",
-    "UltimateDescription": "對所有敵人施加 <Value2 /> 層<h>中毒</h>，觸發一次<h>中毒</h>傷害。"
+    "UltimateDescription": "對所有敵人施加 {{Value2}} 層<h>中毒</h>，觸發一次<h>中毒</h>傷害。"
   },
   "FriendDraw": {
     "Name": "花園集會",
-    "Description": "使用<h>同伴</h>的<ha>主動技能</ha>或<hu>終結技</hu>時，抽 <Value1 /> 張牌。<br />使用<hu>終結技</hu>時額外獲得 <Value1 /> 點隨機的法力。"
+    "Description": "使用<h>同伴</h>的<ha>主動技能</ha>或<hu>終結技</hu>時，抽 {{Value1}} 張牌。<br />使用<hu>終結技</hu>時額外獲得 {{Value1}} 點隨機的法力。"
   },
   "LilyFriend": {
     "Name": "春日降臨莉莉白",
-    "Description": "隨機對敵人造成 <Damage /> 點攻擊傷害 <Value1 /> 次。",
+    "Description": "隨機對敵人造成 {{Damage}} 點攻擊傷害 {{Value1}} 次。",
     "PassiveDescription": "獲得<Mana />。",
     "ActiveDescription": "獲得<ActiveMana />。",
-    "UltimateDescription": "恢復 <Heal /> 點生命。"
+    "UltimateDescription": "恢復 {{Heal}} 點生命。"
   },
   "CallFriends": {
     "Name": "呼朋喚友",
-    "Description": "從 <Value1 /> 張隨機的<h>同伴</h>牌中選擇一張加入手中，它們處於已召喚的狀態。",
-    "UpgradedDescription": "從 <Value1 /> 張隨機的<h>同伴</h>牌中選擇一張加入手中，它們處於已召喚的狀態。<br />額外添加一張<he>三月精</he>作為選項。"
+    "Description": "從 {{Value1}} 張隨機的<h>同伴</h>牌中選擇一張加入手中，它們處於已召喚的狀態。",
+    "UpgradedDescription": "從 {{Value1}} 張隨機的<h>同伴</h>牌中選擇一張加入手中，它們處於已召喚的狀態。<br />額外添加一張<he>三月精</he>作為選項。"
   },
   "FairyTree": {
     "Name": "妖精之家",
-    "Description": "主動打出而召喚一名<h>同伴</h>時，獲得 <Value1 /> 點<h>格擋</h>。"
+    "Description": "主動打出而召喚一名<h>同伴</h>時，獲得 {{Value1}} 點<h>格擋</h>。"
   },
   "MoreFriends": {
     "Name": "社交達人",
-    "Description": "<PlayerName />的回合開始時，將 <Value1 /> 張隨機的<h>同伴</h>牌加入手中。<br />如此獲得的<h>同伴</h>牌具有<h>虛無</h>，被召喚後會移除<h>虛無</h>。"
+    "Description": "<PlayerName />的回合開始時，將 {{Value1}} 張隨機的<h>同伴</h>牌加入手中。<br />如此獲得的<h>同伴</h>牌具有<h>虛無</h>，被召喚後會移除<h>虛無</h>。"
   },
   "FairyOnIce": {
     "Name": "冰上的妖精",
-    "Description": "將 <Value1 /> 張<h>冰之翼</h>置於抽牌堆頂。<br />獲得 <Value2 /> 層<h>閃避</h>。"
+    "Description": "將 {{Value1}} 張<h>冰之翼</h>置於抽牌堆頂。<br />獲得 {{Value2}} 層<h>閃避</h>。"
   },
   "FruitShake": {
     "Name": "水果冰條",
-    "Description": "對所有敵人造成 <Damage /> 點傷害，命中時施加<h>寒冷</h>。<br />如果本回合召喚過一名<h>同伴</h>，<SelfName />費用為<Mana />。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害，命中時施加<h>寒冷</h>。<br />如果本回合召喚過一名<h>同伴</h>，<SelfName />費用為<Mana />。"
   },
   "SummerParty": {
     "Name": "冰爽派對",
-    "Description": "獲得 <Value1 /> 層<h>寒冰甲</h>。<br />手中的所有<h>同伴</h>牌獲得 <Value2 /> 點<h>支援度</h>。"
+    "Description": "獲得 {{Value1}} 層<h>寒冰甲</h>。<br />手中的所有<h>同伴</h>牌獲得 {{Value2}} 點<h>支援度</h>。"
   },
   "ColdChain": {
     "Name": "冷鏈物流",
-    "Description": "從抽牌堆中選擇至多 <Value1 /> 張牌移入手中。"
+    "Description": "從抽牌堆中選擇至多 {{Value1}} 張牌移入手中。"
   },
   "FrozenOrb": {
     "Name": "冰封球",
-    "Description": "對所有敵人造成 <Damage /> 點傷害，施加<h>寒冷</h>。<br />將 <Value1 /> 張<h>冰彈</h>加入手中。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害，施加<h>寒冷</h>。<br />將 {{Value1}} 張<h>冰彈</h>加入手中。"
   },
   "IceBlock": {
     "Name": "寒冰屏障",
@@ -1144,11 +1145,11 @@
   },
   "DeepFreeze": {
     "Name": "冰尖之舞",
-    "Description": "打出藍色卡牌後，<PlayerName />取得 <Value1 /> 點<h>暫得火力</h>。"
+    "Description": "打出藍色卡牌後，<PlayerName />取得 {{Value1}} 點<h>暫得火力</h>。"
   },
   "IceMatrix": {
     "Name": "冰凍矩陣",
-    "Description": "<PlayerName />對敵人施加<h>寒冷</h>時，獲得 <Value1 /> 層<h>寒冰甲</h>。<br />獲得 <Value2 /> 層<h>寒冰甲</h>。"
+    "Description": "<PlayerName />對敵人施加<h>寒冷</h>時，獲得 {{Value1}} 層<h>寒冰甲</h>。<br />獲得 {{Value2}} 層<h>寒冰甲</h>。"
   },
   "InstantFreeze": {
     "Name": "急凍",
@@ -1156,23 +1157,23 @@
   },
   "ColdHearted": {
     "Name": "冰冷血脈",
-    "Description": "本回合內<h>冰槍術</h>對<h>寒冷</h>的目標造成三倍傷害。<br />將 <Value1 /> 張<h>冰槍術</h>加入手中，它們<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
+    "Description": "本回合內<h>冰槍術</h>對<h>寒冷</h>的目標造成三倍傷害。<br />將 {{Value1}} 張<h>冰槍術</h>加入手中，它們<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
   },
   "BestFriend": {
     "Name": "最好的朋友",
-    "Description": "選擇手中至多 <Value1 /> 張<h>同伴</h>牌，其<h>支援度</h>達到最高。<br /><h>充盈</h>：獲得<Mana />。"
+    "Description": "選擇手中至多 {{Value1}} 張<h>同伴</h>牌，其<h>支援度</h>達到最高。<br /><h>充盈</h>：獲得<Mana />。"
   },
   "CirnoEcho": {
     "Name": "自然的饋贈",
-    "Description": "從棄牌堆中選擇 <Value1 /> 張牌移回手中，賦予<h>迴響</h>。"
+    "Description": "從棄牌堆中選擇 {{Value1}} 張牌移回手中，賦予<h>迴響</h>。"
   },
   "FairyAllOut": {
     "Name": "全員出擊",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />手中所有已召喚的<h>同伴</h>牌，觸發<hf>被動技能</hf>。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />手中所有已召喚的<h>同伴</h>牌，觸發<hf>被動技能</hf>。"
   },
   "LarvaDefense": {
     "Name": "振翅飛行",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />對所有敵人施加 <Value1 /> 回合<h>虛弱</h>。<br />如果手中有已召喚的<h>夏夜之神拉爾瓦</h>，額外施加 <Value2 /> 層<h>中毒</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />對所有敵人施加 {{Value1}} 回合<h>虛弱</h>。<br />如果手中有已召喚的<h>夏夜之神拉爾瓦</h>，額外施加 {{Value2}} 層<h>中毒</h>。"
   },
   "MinengZhuru": {
     "Name": "秘能注入",
@@ -1180,26 +1181,26 @@
   },
   "GatherFairy": {
     "Name": "妖精集結",
-    "Description": "手牌上限提高至 <MaxHand /> 張。<br />抽 <Value1 /> 張牌。",
-    "UpgradedDescription": "手牌上限提高至 <MaxHand /> 張。<br />抽 <Value1 /> 張牌。<br />手中所有<h>同伴</h>牌提高 <Value2 /> 點<h>支援度</h>。"
+    "Description": "手牌上限提高至 {{MaxHand}} 張。<br />抽 {{Value1}} 張牌。",
+    "UpgradedDescription": "手牌上限提高至 {{MaxHand}} 張。<br />抽 {{Value1}} 張牌。<br />手中所有<h>同伴</h>牌提高 {{Value2}} 點<h>支援度</h>。"
   },
   "ForeverCool": {
     "Name": "永遠涼爽的幻想四季",
-    "Description": "使用<h>同伴</h>的<ha>主動技能</ha>或<hu>終結技</hu>時，對隨機敵人施加<h>寒冷</h>。<br />任意敵人受到<h>寒冷</h>時，手中隨機的<h>同伴</h>牌獲得 <Value1 /> 點<h>支援度</h>。"
+    "Description": "使用<h>同伴</h>的<ha>主動技能</ha>或<hu>終結技</hu>時，對隨機敵人施加<h>寒冷</h>。<br />任意敵人受到<h>寒冷</h>時，手中隨機的<h>同伴</h>牌獲得 {{Value1}} 點<h>支援度</h>。"
   },
   "HualiIce": {
     "Name": "華麗夏日冰",
-    "Description": "對所有敵人造成 <Damage /> 點傷害，施加<h>寒冷</h>。<br />本回合累計打出 <Value1 /> 張卡牌後費用為<Mana />。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害，施加<h>寒冷</h>。<br />本回合累計打出 {{Value1}} 張卡牌後費用為<Mana />。"
   },
   "ChooseFriend": {
     "Name": "相約霧之湖",
-    "Description": "從 <Value1 /> 張隨機的<h>同伴</h>牌中選擇至多 <Value2 /> 張加入手中，它們的費用可以用任意顔色支付。"
+    "Description": "從 {{Value1}} 張隨機的<h>同伴</h>牌中選擇至多 {{Value2}} 張加入手中，它們的費用可以用任意顔色支付。"
   },
   "LunaFriend": {
     "Name": "靜謐的月光露娜",
-    "PassiveDescription": "獲得 <Block /> 點<h>格擋</h>。",
-    "ActiveDescription": "隨機對敵人造成 <Damage /> 點攻擊傷害 <Value1 /> 次。",
-    "UltimateDescription": "獲得 <Value2 /> 回合<h>天衣無縫</h>。"
+    "PassiveDescription": "獲得 {{Block}} 點<h>格擋</h>。",
+    "ActiveDescription": "隨機對敵人造成 {{Damage}} 點攻擊傷害 {{Value1}} 次。",
+    "UltimateDescription": "獲得 {{Value2}} 回合<h>天衣無縫</h>。"
   },
   "WhiteWorld": {
     "Name": "純白的世界",
@@ -1207,113 +1208,113 @@
   },
   "PlayWithWaste": {
     "Name": "整人專家",
-    "Description": "從 <Value1 /> 張隨機的非稀有<h>道具牌</h>中選擇一張加入手中。<br />它被標記為<h>複製品</h>，使用次數為一。"
+    "Description": "從 {{Value1}} 張隨機的非稀有<h>道具牌</h>中選擇一張加入手中。<br />它被標記為<h>複製品</h>，使用次數為一。"
   },
   "StarFriend": {
     "Name": "傾瀉的星光斯塔",
-    "PassiveDescription": "對所有敵人造成 <Damage /> 點攻擊傷害。",
-    "ActiveDescription": "立刻造成 <Value1 /> 次傷害。",
-    "UltimateDescription": "所有的<SelfName />造成傷害時，施加 <Light /> 層<h>鎖定</h>。<br />立刻造成 <Value2 /> 次傷害。"
+    "PassiveDescription": "對所有敵人造成 {{Damage}} 點攻擊傷害。",
+    "ActiveDescription": "立刻造成 {{Value1}} 次傷害。",
+    "UltimateDescription": "所有的<SelfName />造成傷害時，施加 {{Light}} 層<h>鎖定</h>。<br />立刻造成 {{Value2}} 次傷害。"
   },
   "FairyTrick": {
     "Name": "妖精惡作劇",
-    "Description": "失去 <Value1 /> 點生命。<br />召喚三張<he>三月精</he>，將隨機一張加入手中，其餘的洗入抽牌堆。",
-    "UpgradedDescription": "失去 <Value1 /> 點生命。<br />召喚四張<he>三月精</he>，將隨機一張加入手中，其餘的洗入抽牌堆。"
+    "Description": "失去 {{Value1}} 點生命。<br />召喚三張<he>三月精</he>，將隨機一張加入手中，其餘的洗入抽牌堆。",
+    "UpgradedDescription": "失去 {{Value1}} 點生命。<br />召喚四張<he>三月精</he>，將隨機一張加入手中，其餘的洗入抽牌堆。"
   },
   "BrainOverclock": {
     "Name": "大腦超頻",
-    "Description": "獲得<Mana />。<br />抽 <Value2 /> 張牌。<br /><h>透支</h> <Value1 /> 。"
+    "Description": "獲得<Mana />。<br />抽 {{Value2}} 張牌。<br /><h>透支</h> {{Value1}} 。"
   },
   "SunnyFriend": {
     "Name": "閃耀的日光桑尼",
-    "PassiveDescription": "隨機對敵人造成 <Damage /> 點攻擊傷害 <Value1 /> 次。",
-    "ActiveDescription": "獲得 <Light /> 回合<h>光學迷彩</h>。",
-    "UltimateDescription": "立刻造成 <Value1 /> 次傷害。<br />獲得 <Value2 /> 點<h>火力</h>。"
+    "PassiveDescription": "隨機對敵人造成 {{Damage}} 點攻擊傷害 {{Value1}} 次。",
+    "ActiveDescription": "獲得 {{Light}} 回合<h>光學迷彩</h>。",
+    "UltimateDescription": "立刻造成 {{Value1}} 次傷害。<br />獲得 {{Value2}} 點<h>火力</h>。"
   },
   "Xiguadao": {
     "Name": "西瓜刀",
-    "Description": "隨機對敵人造成 <Damage /> 點傷害 <Value1 /> 次。<br />獲得 <Value2 /> 點<h>火力</h>。"
+    "Description": "隨機對敵人造成 {{Damage}} 點傷害 {{Value1}} 次。<br />獲得 {{Value2}} 點<h>火力</h>。"
   },
   "ClownpieceFriend": {
     "Name": "瘋狂的克勞恩皮絲",
     "Description": "獲得<StartMana />。",
-    "PassiveDescription": "獲得 <Value2 /> 點<h>暫得火力</h>。",
-    "ActiveDescription": "抽 <Value1 /> 張牌，將一張<h>瘋狂</h>洗入棄牌堆。",
-    "UpgradedActiveDescription": "抽 <Value1 /> 張牌。",
+    "PassiveDescription": "獲得 {{Value2}} 點<h>暫得火力</h>。",
+    "ActiveDescription": "抽 {{Value1}} 張牌，將一張<h>瘋狂</h>洗入棄牌堆。",
+    "UpgradedActiveDescription": "抽 {{Value1}} 張牌。",
     "Active2Description": "獲得<Mana />，將一張<h>瘋狂</h>洗入棄牌堆。"
   },
   "DayaojingTdm": {
     "Name": "冰沙店員大妖精",
-    "PassiveDescription": "對隨機敵人造成 <Damage /> 點攻擊傷害。",
-    "ActiveDescription": "將 <Value1 /> 張<h>霧之湖冰沙</h>加入手中。",
-    "UpgradedActiveDescription": "將 <Value1 /> 張<h>霧之湖冰沙</h>加入手中，<h>升級</h>其中的一張。",
-    "UltimateDescription": "獲得 <Value2 /> 點<h>寒冰甲</h>，額外的<h>支援度</h>會提高等量的點數。"
+    "PassiveDescription": "對隨機敵人造成 {{Damage}} 點攻擊傷害。",
+    "ActiveDescription": "將 {{Value1}} 張<h>霧之湖冰沙</h>加入手中。",
+    "UpgradedActiveDescription": "將 {{Value1}} 張<h>霧之湖冰沙</h>加入手中，<h>升級</h>其中的一張。",
+    "UltimateDescription": "獲得 {{Value2}} 點<h>寒冰甲</h>，額外的<h>支援度</h>會提高等量的點數。"
   },
   "SnowconeTdm": {
     "Name": "霧之湖冰沙",
-    "Description": "造成 <Damage /> 點傷害，命中時施加<h>寒冷</h>。<br />首次對一名敵人使用時，獲得 <Value1 /> 點<Money />。"
+    "Description": "造成 {{Damage}} 點傷害，命中時施加<h>寒冷</h>。<br />首次對一名敵人使用時，獲得 {{Value1}} 點<Money />。"
   },
   "KoishiAttackG": {
     "Name": "雙生的螺旋",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "KoishiBlockB": {
     "Name": "自閉",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "KoishiAttackB": {
     "Name": "溢出的愛",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "KoishiBlockG": {
     "Name": "花團錦簇",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "DefaultPassion": {
     "Name": "浪漫薔薇",
-    "Description": "造成 <Damage /> 點傷害。<br />進入<h>熱情</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />進入<h>熱情</h>。"
   },
   "DefaultPeace": {
     "Name": "無我",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />進入<h>平靜</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />進入<h>平靜</h>。"
   },
   "KoishiKiss": {
     "Name": "飛吻",
-    "Description": "造成 <Damage /> 點傷害。<br />施加 <Value1 /> 回合<h>虛弱</h>。<br />進行一次<h>追加攻擊</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />施加 {{Value1}} 回合<h>虛弱</h>。<br />進行一次<h>追加攻擊</h>。"
   },
   "BaseFollower": {
     "Name": "本能之愛",
-    "Description": "造成 <Damage /> 點傷害。<br />戰鬥開始和洗牌時置於抽牌堆底部。"
+    "Description": "造成 {{Damage}} 點傷害。<br />戰鬥開始和洗牌時置於抽牌堆底部。"
   },
   "InspirationCard": {
     "Name": "找到靈感了！",
-    "Description": "<h>進入手中時</h>：獲得<Mana />，獲得 <Value1 /> 層<h>靈感</h>，<h>放逐</h><SelfName />。"
+    "Description": "<h>進入手中時</h>：獲得<Mana />，獲得 {{Value1}} 層<h>靈感</h>，<h>放逐</h><SelfName />。"
   },
   "KoishiUltimateToken": {
     "Name": "生命綻放",
-    "Description": "造成 <Damage /> 點傷害，獲得<Mana />。<br /><h>被保留時</h>：傷害提高 <Value1 /> 點，法力獲取提高<Mana />。"
+    "Description": "造成 {{Damage}} 點傷害，獲得<Mana />。<br /><h>被保留時</h>：傷害提高 {{Value1}} 點，法力獲取提高<Mana />。"
   },
   "KoishiDrawTop": {
     "Name": "順口開河",
-    "Description_1.6.0": "抽 <Value1 /> 張牌。<br />將 <Value2 /> 張手牌置於抽牌堆頂。",
-    "UpgradedDescription_1.6.0": "抽 <Value1 /> 張牌。<br />選擇 <Value2 /> 張手牌，<h>升級</h>它並置於抽牌堆頂。",
-    "Description_1.7.0": "抽 <Value1 /> 張牌。<br />選擇 <Value2 /> 張手牌，<h>升級</h>它並置於抽牌堆頂。"
+    "Description_1.6.0": "抽 {{Value1}} 張牌。<br />將 {{Value2}} 張手牌置於抽牌堆頂。",
+    "UpgradedDescription_1.6.0": "抽 {{Value1}} 張牌。<br />選擇 {{Value2}} 張手牌，<h>升級</h>它並置於抽牌堆頂。",
+    "Description_1.7.0": "抽 {{Value1}} 張牌。<br />選擇 {{Value2}} 張手牌，<h>升級</h>它並置於抽牌堆頂。"
   },
   "LeaveMoodAttack": {
     "Name": "情緒釋放",
-    "Description": "造成 <Damage /> 點傷害。<br />離開當前的<h>心境</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />離開當前的<h>心境</h>。"
   },
   "LeaveMoodGraze": {
     "Name": "氣息遮蔽",
-    "Description": "獲得 <Value1 /> 層<h>閃避</h>。<br />離開當前的<h>心境</h>。"
+    "Description": "獲得 {{Value1}} 層<h>閃避</h>。<br />離開當前的<h>心境</h>。"
   },
   "FlowerGone": {
     "Name": "舊夢凋零",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br /><h>平靜</h>：改為獲得 <Shield /> 點<h>護盾</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>平靜</h>：改為獲得 {{Shield}} 點<h>護盾</h>。"
   },
   "PassionDefense": {
     "Name": "低調",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br /><h>熱情</h>：額外獲得 <Value1 /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>熱情</h>：額外獲得 {{Value1}} 點<h>格擋</h>。"
   },
   "PassionMemory": {
     "Name": "熱情的回憶",
@@ -1321,36 +1322,36 @@
   },
   "Claustrophobia": {
     "Name": "幽閉恐懼症",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br /><h>直覺</h>：額外獲得 <Shield /> 點<h>護盾</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>直覺</h>：額外獲得 {{Shield}} 點<h>護盾</h>。"
   },
   "MultiFollower": {
     "Name": "心的舞步",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br />戰鬥開始和洗牌時置於抽牌堆底部。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br />戰鬥開始和洗牌時置於抽牌堆底部。"
   },
   "ToAllFollower": {
     "Name": "心潮澎湃",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br /><h>神遊</h>：造成兩次傷害。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br /><h>神遊</h>：造成兩次傷害。"
   },
   "DefenseFollowAttack": {
     "Name": "被害妄想症",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />進行一次<h>追加攻擊</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />進行一次<h>追加攻擊</h>。"
   },
   "MoodAttack": {
     "Name": "移情刃",
-    "Description": "造成 <Damage /> 點傷害。<br />當<PlayerName />轉化<h>心境</h>時，從棄牌堆回到手中。"
+    "Description": "造成 {{Damage}} 點傷害。<br />當<PlayerName />轉化<h>心境</h>時，從棄牌堆回到手中。"
   },
   "GrazeFollowAttack": {
     "Name": "本能行動",
-    "Description": "獲得 <Value1 /> 層<h>閃避</h>。<br />進行一次<h>追加攻擊</h>。"
+    "Description": "獲得 {{Value1}} 層<h>閃避</h>。<br />進行一次<h>追加攻擊</h>。"
   },
   "KoishiZeroAttack": {
     "Name": "DNA 轉錄",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "KoishiWake": {
     "Name": "回神",
-    "Description": "離開當前的<h>心境</h>，恢復 <Value1 /> 點生命。<br /><h>神遊</h>：額外獲得 <Shield /> 點<h>護盾</h>。",
-    "Description_1.7.0": "<h>熱情</h>：進行一次<h>追加攻擊</h>。<br /><h>平靜</h>：獲得 <Shield /> 點<h>護盾</h>。<br /><h>神遊</h>：獲得 <Value1 /> 次<h>神遊</h>出牌機會，<h>放逐</h><SelfName />。"
+    "Description": "離開當前的<h>心境</h>，恢復 {{Value1}} 點生命。<br /><h>神遊</h>：額外獲得 {{Shield}} 點<h>護盾</h>。",
+    "Description_1.7.0": "<h>熱情</h>：進行一次<h>追加攻擊</h>。<br /><h>平靜</h>：獲得 {{Shield}} 點<h>護盾</h>。<br /><h>神遊</h>：獲得 {{Value1}} 次<h>神遊</h>出牌機會，<h>放逐</h><SelfName />。"
   },
   "KoishiGainColorless": {
     "Name": "放空思緒",
@@ -1360,9 +1361,9 @@
   "PeaceEndTurn": {
     "Name": "片刻安寧",
     "Description": "進入<h>平靜</h>。<br />結束<PlayerName />的回合。",
-    "UpgradedDescription": "從棄牌堆中選擇至多 <Value1 /> 張牌移回手中，<h>保留</h>它一回合。<br />進入<h>平靜</h>。<br />結束<PlayerName />的回合。",
-    "Description_1.7.0": "選擇至多 <Value1 /> 張手牌，<h>保留</h>$t(subjects.It, { 'count': {{Value1}} })一回合。<br />進入<h>平靜</h>。<br />結束<PlayerName />的回合。",
-    "UpgradedDescription_1.7.0": "從手牌或棄牌堆中選擇至多 <Value1 /> 張牌移回手中，<h>保留</h>$t(subjects.It, { 'count': {{Value1}} })一回合。<br />進入<h>平靜</h>。<br />結束<PlayerName />的回合。"
+    "UpgradedDescription": "從棄牌堆中選擇至多 {{Value1}} 張牌移回手中，<h>保留</h>它一回合。<br />進入<h>平靜</h>。<br />結束<PlayerName />的回合。",
+    "Description_1.7.0": "選擇至多 {{Value1}} 張手牌，<h>保留</h>$t(subjects.It, { 'count': {{Value1}} })一回合。<br />進入<h>平靜</h>。<br />結束<PlayerName />的回合。",
+    "UpgradedDescription_1.7.0": "從手牌或棄牌堆中選擇至多 {{Value1}} 張牌移回手中，<h>保留</h>$t(subjects.It, { 'count': {{Value1}} })一回合。<br />進入<h>平靜</h>。<br />結束<PlayerName />的回合。"
   },
   "PeaceMemory": {
     "Name": "平靜的回憶",
@@ -1370,115 +1371,115 @@
   },
   "KoishiSpringOut": {
     "Name": "踏春",
-    "Description": "<h>平靜</h>：抽 <Value1 /> 張牌。<br />否則，進入<h>平靜</h>。"
+    "Description": "<h>平靜</h>：抽 {{Value1}} 張牌。<br />否則，進入<h>平靜</h>。"
   },
   "InspirationDefense": {
     "Name": "靈感時刻",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Value1 /> 層<h>靈感</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Value1}} 層<h>靈感</h>。"
   },
   "KoishiFire": {
     "Name": "善變",
-    "Description": "獲得 <Value1 /> 點<h>火力</h>。<br /><h>熱情</h>：額外獲得 <Value2 /> 點<h>火力</h>。<br /><h>平靜</h>：改為獲得 <Value1 /> 點<h>靈力</h>。"
+    "Description": "獲得 {{Value1}} 點<h>火力</h>。<br /><h>熱情</h>：額外獲得 {{Value2}} 點<h>火力</h>。<br /><h>平靜</h>：改為獲得 {{Value1}} 點<h>靈力</h>。"
   },
   "PeaceBlock": {
     "Name": "掌控自我",
-    "Description": "<PlayerName />的回合結束時如果處於<h>平靜</h>，獲得 <Value1 /> 點<h>格擋</h>。"
+    "Description": "<PlayerName />的回合結束時如果處於<h>平靜</h>，獲得 {{Value1}} 點<h>格擋</h>。"
   },
   "KoishiFlower": {
     "Name": "淘氣薔薇",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />造成 <Damage /> 點傷害。<br />將 <Value1 /> 張<h>盛夏之花</h>加入手中。<br /><h>神遊</h>：改為 <Value2 /> 張。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />造成 {{Damage}} 點傷害。<br />將 {{Value1}} 張<h>盛夏之花</h>加入手中。<br /><h>神遊</h>：改為 {{Value2}} 張。"
   },
   "TheHermit": {
     "Name": "塔羅牌：隱士",
-    "Description": "<h>占卜</h> <Scry /> 。<br />獲得<Mana />。<br /><h>神遊</h>：<SelfName />費用為<Mana0 />。",
-    "UpgradedDescription": "<h>占卜</h> <Scry /> ，<h>升級</h>抽牌堆頂的牌。<br />獲得<Mana />。<br /><h>神遊</h>：<SelfName />費用為<Mana0 />。"
+    "Description": "<h>占卜</h> {{Scry}} 。<br />獲得<Mana />。<br /><h>神遊</h>：<SelfName />費用為<Mana0 />。",
+    "UpgradedDescription": "<h>占卜</h> {{Scry}} ，<h>升級</h>抽牌堆頂的牌。<br />獲得<Mana />。<br /><h>神遊</h>：<SelfName />費用為<Mana0 />。"
   },
   "GainZeroAttack": {
     "Name": "DNA 的瑕疵",
-    "Description": "<PlayerName />的回合開始時，將 <Value1 /> 張<h>DNA 轉錄</h>加入手中，它具有<h>放逐</h>、<h>虛無</h>。",
-    "UpgradedDescription": "<PlayerName />的回合開始時，將 <Value1 /> 張<h>DNA 轉錄</h>加入手中，它具有<h>放逐</h>、<h>虛無</h><br />立刻生效一次。"
+    "Description": "<PlayerName />的回合開始時，將 {{Value1}} 張<h>DNA 轉錄</h>加入手中，它具有<h>放逐</h>、<h>虛無</h>。",
+    "UpgradedDescription": "<PlayerName />的回合開始時，將 {{Value1}} 張<h>DNA 轉錄</h>加入手中，它具有<h>放逐</h>、<h>虛無</h><br />立刻生效一次。"
   },
   "KoishiDna": {
     "Name": "DNA 的瑕疵",
     "Description": "<PlayerName />的回合開始時，打出抽牌堆頂的牌。",
     "Description_1.6.1": "打出抽牌堆頂的牌。<br /><PlayerName />的回合開始時，打出抽牌堆頂的牌。",
-    "Description_1.7.0": "<PlayerName />的回合開始時，將 <Value1 /> 張<h> DNA 轉錄</h>加入手中。",
-    "UpgradedDescription_1.7.0": "<PlayerName />的回合開始時，將 <Value1 /> 張<h> DNA 轉錄</h>加入手中。<br />立刻生效一次。"
+    "Description_1.7.0": "<PlayerName />的回合開始時，將 {{Value1}} 張<h> DNA 轉錄</h>加入手中。",
+    "UpgradedDescription_1.7.0": "<PlayerName />的回合開始時，將 {{Value1}} 張<h> DNA 轉錄</h>加入手中。<br />立刻生效一次。"
   },
   "KoishiDnaAttack": {
     "Name": "DNA 轉錄",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "FindInspiration": {
     "Name": "靈光一閃",
-    "Description": "將 <Value1 /> 張<h>找到靈感了！</h>洗入抽牌堆。"
+    "Description": "將 {{Value1}} 張<h>找到靈感了！</h>洗入抽牌堆。"
   },
   "KoishiGrowAttack": {
     "Name": "熱舞荊棘",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>成長</h>：傷害提高 <Value1 /> 點。<br /><h>平靜</h>：<SelfName />費用為<Mana />。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>成長</h>：傷害提高 {{Value1}} 點。<br /><h>平靜</h>：<SelfName />費用為<Mana />。"
   },
   "KoishiDance": {
     "Name": "熱舞荊棘",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />對所有敵人造成 <Damage /> 點傷害。<br />進行一次<h>追加攻擊</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />對所有敵人造成 {{Damage}} 點傷害。<br />進行一次<h>追加攻擊</h>。"
   },
   "PassionVulnerable": {
     "Name": "無眠之夜",
-    "Description": "<h>熱情</h>：對所有敵人施加 <Value1 /> 回合<h>易傷</h>。<br />否則，進入<h>熱情</h>。",
-    "UpgradedDescription_1.7.0": "<h>熱情</h>：對所有敵人施加 <Value1 /> 回合<h>易傷</h>和 <Value2 /> 層<h>鎖定</h>。<br />否則，進入<h>熱情</h>。"
+    "Description": "<h>熱情</h>：對所有敵人施加 {{Value1}} 回合<h>易傷</h>。<br />否則，進入<h>熱情</h>。",
+    "UpgradedDescription_1.7.0": "<h>熱情</h>：對所有敵人施加 {{Value1}} 回合<h>易傷</h>和 {{Value2}} 層<h>鎖定</h>。<br />否則，進入<h>熱情</h>。"
   },
   "PlayDrawTop": {
     "Name": "無意識的行動",
     "Description": "打出抽牌堆頂的牌。",
-    "Description_1.7.0": "獲得 <Block /> 點<h>格擋</h>。<br />打出抽牌堆頂的牌。"
+    "Description_1.7.0": "獲得 {{Block}} 點<h>格擋</h>。<br />打出抽牌堆頂的牌。"
   },
   "TheChariot": {
     "Name": "塔羅牌：戰車",
-    "Description": "<h>占卜</h> <Scry /> 。<br /><PlayerName />的下回合開始時，進入<h>熱情</h>，抽 <Value1 /> 張牌。"
+    "Description": "<h>占卜</h> {{Scry}} 。<br /><PlayerName />的下回合開始時，進入<h>熱情</h>，抽 {{Value1}} 張牌。"
   },
   "CloseEye": {
     "Name": "封閉心靈",
-    "Description": "獲得 <Shield /> 點<h>護盾</h>。<br />下一回合內無法看到敵人的意圖。"
+    "Description": "獲得 {{Shield}} 點<h>護盾</h>。<br />下一回合內無法看到敵人的意圖。"
   },
   "PassionAttackToDraw": {
     "Name": "薔薇囚籠",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br />進入<h>熱情</h>。<br />將這張牌洗入抽牌堆。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br />進入<h>熱情</h>。<br />將這張牌洗入抽牌堆。"
   },
   "PassionDraw": {
     "Name": "相思之情",
-    "Description": "每當<PlayerName />進入<h>熱情</h>時，抽 <Value1 /> 張牌。"
+    "Description": "每當<PlayerName />進入<h>熱情</h>時，抽 {{Value1}} 張牌。"
   },
   "BabyDream": {
     "Name": "胎兒之夢",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br /><h>入夢</h> <Value1 /> 。",
-    "Description_1.6.1": "獲得 <Block /> 點<h>格擋</h>。<br /><h>入夢</h> <Value1 /> ，將其中第一張<h>追擊</h>牌打出。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>入夢</h> {{Value1}} 。",
+    "Description_1.6.1": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>入夢</h> {{Value1}} ，將其中第一張<h>追擊</h>牌打出。"
   },
   "DuplicateFollower": {
     "Name": "孤獨的心",
-    "Description": "造成 <Damage /> 點傷害，獲得<Mana />。<br /><h>戰鬥開始時</h>：將 <Value1 /> 張複製洗入抽牌堆中。"
+    "Description": "造成 {{Damage}} 點傷害，獲得<Mana />。<br /><h>戰鬥開始時</h>：將 {{Value1}} 張複製洗入抽牌堆中。"
   },
   "AncestorDream": {
     "Name": "祖先託夢",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br /><h>入夢</h> <Value1 /> 。",
-    "Description_1.6.1": "對所有敵人造成 <Damage /> 點傷害。<br /><h>入夢</h> <Value1 /> ，將其中第一張<h>追擊</h>牌打出。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br /><h>入夢</h> {{Value1}} 。",
+    "Description_1.6.1": "對所有敵人造成 {{Damage}} 點傷害。<br /><h>入夢</h> {{Value1}} ，將其中第一張<h>追擊</h>牌打出。"
   },
   "YaoguaiLaser": {
     "Name": "妖怪腦電波",
-    "Description": "造成 <Damage /> 點傷害。<br />進行一次<h>追加攻擊</h>。<br /><h>直覺</h>：額外進行一次<h>追加攻擊</h>。",
-    "Description_1.7.0": "獲得 <Block /> 點<h>格擋</h>。<br />造成 <Damage /> 點傷害。<br />進行一次<h>追加攻擊</h>。<br /><h>直覺</h>：額外進行一次<h>追加攻擊</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />進行一次<h>追加攻擊</h>。<br /><h>直覺</h>：額外進行一次<h>追加攻擊</h>。",
+    "Description_1.7.0": "獲得 {{Block}} 點<h>格擋</h>。<br />造成 {{Damage}} 點傷害。<br />進行一次<h>追加攻擊</h>。<br /><h>直覺</h>：額外進行一次<h>追加攻擊</h>。"
   },
   "LeaveMoodDraw": {
     "Name": "好奇心",
-    "Description": "抽 <Value1 /> 張牌。<br />離開當前的<h>心境</h>。",
-    "Description_1.6.1": "離開當前的<h>心境</h>。<br />抽 <Value1 /> 張牌。"
+    "Description": "抽 {{Value1}} 張牌。<br />離開當前的<h>心境</h>。",
+    "Description_1.6.1": "離開當前的<h>心境</h>。<br />抽 {{Value1}} 張牌。"
   },
   "MoodChangeBlock": {
     "Name": "A.T. 力場",
-    "Description": "每當<PlayerName />轉化<h>心境</h>時，獲得 <Value1 /> 點<h>格擋</h>。"
+    "Description": "每當<PlayerName />轉化<h>心境</h>時，獲得 {{Value1}} 點<h>格擋</h>。"
   },
   "KoishiDrawTopCards": {
     "Name": "墨跡測驗",
-    "Description": "展示抽牌堆頂的 <Value1 /> 張牌，選擇一張置於原處，抽取剩餘的牌。",
-    "Description_1.7.0": "展示抽牌堆頂的 <Value1 /> 張牌，選擇一張置於原處，將其餘的牌移入手中。"
+    "Description": "展示抽牌堆頂的 {{Value1}} 張牌，選擇一張置於原處，抽取剩餘的牌。",
+    "Description_1.7.0": "展示抽牌堆頂的 {{Value1}} 張牌，選擇一張置於原處，將其餘的牌移入手中。"
   },
   "GainInspiration": {
     "Name": "讓我好好想想",
@@ -1486,16 +1487,16 @@
   },
   "KoishiMana": {
     "Name": "地底薔薇",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />獲得<Mana />。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />獲得<Mana />。"
   },
   "PerfectCrime": {
     "Name": "完美作案",
-    "Description": "竊取目標的<h>閃避</h>、<h>光學迷彩</h>、<h>天衣無縫</h>；竊取目標的<h>火力</h>、<h>靈力</h>，至多 <Value1 /> 點。",
-    "Description_1.6.1": "竊取目標的<h>護盾</h>、<h>閃避</h>、<h>光學迷彩</h>、<h>天衣無縫</h>；竊取目標的<h>火力</h>、<h>靈力</h>，至多 <Value1 /> 點。"
+    "Description": "竊取目標的<h>閃避</h>、<h>光學迷彩</h>、<h>天衣無縫</h>；竊取目標的<h>火力</h>、<h>靈力</h>，至多 {{Value1}} 點。",
+    "Description_1.6.1": "竊取目標的<h>護盾</h>、<h>閃避</h>、<h>光學迷彩</h>、<h>天衣無縫</h>；竊取目標的<h>火力</h>、<h>靈力</h>，至多 {{Value1}} 點。"
   },
   "SelfControl": {
     "Name": "自我完滿",
-    "Description": "<h>抉擇</h>：進入<h>熱情</h>或<h>平靜</h>。<br /><PlayerName />的回合結束時：處於<h>熱情</h>則獲得 <Value1 /> 點<h>火力</h>；處於<h>平靜</h>則獲得 <Value2 /> 點<h>格擋</h>。"
+    "Description": "<h>抉擇</h>：進入<h>熱情</h>或<h>平靜</h>。<br /><PlayerName />的回合結束時：處於<h>熱情</h>則獲得 {{Value1}} 點<h>火力</h>；處於<h>平靜</h>則獲得 {{Value2}} 點<h>格擋</h>。"
   },
   "PsycheLock": {
     "Name": "心靈枷鎖",
@@ -1504,35 +1505,35 @@
   },
   "BlackEpiphany": {
     "Name": "意識剝離",
-    "Description": "進入<h>神遊</h>。<br />下回合只能打出 <Value1 /> 張牌。"
+    "Description": "進入<h>神遊</h>。<br />下回合只能打出 {{Value1}} 張牌。"
   },
   "KoishiTouying": {
     "Name": "戀之埋火",
-    "Description": "獲得<Mana />。<br />從 <Value1 /> 張隨機的卡牌中選擇一張置於抽牌堆頂，它具有<h>填充</h>、<h>放逐</h>、<h>虛無</h>。<br />這些卡牌的費用總數不少於 <Value2 />。"
+    "Description": "獲得<Mana />。<br />從 {{Value1}} 張隨機的卡牌中選擇一張置於抽牌堆頂，它具有<h>填充</h>、<h>放逐</h>、<h>虛無</h>。<br />這些卡牌的費用總數不少於 {{Value2}}。"
   },
   "LoveFire": {
     "Name": "戀之埋火",
-    "Description": "進行一次<h>追加攻擊</h>。<br /><PlayerName />的回合結束時，如果本回合進行過<h>追加攻擊</h>，獲得 <Value1 /> 點<h>火力</h>。"
+    "Description": "進行一次<h>追加攻擊</h>。<br /><PlayerName />的回合結束時，如果本回合進行過<h>追加攻擊</h>，獲得 {{Value1}} 點<h>火力</h>。"
   },
   "KoishiPlayDiscard": {
     "Name": "被厭惡者的哲學",
-    "Description": "從棄牌堆中選擇至多 <Value1 /> 張牌追加打出。<br />目標卡牌不是<h>追擊牌</h>時將它<h>放逐</h>。"
+    "Description": "從棄牌堆中選擇至多 {{Value1}} 張牌追加打出。<br />目標卡牌不是<h>追擊牌</h>時將它<h>放逐</h>。"
   },
   "KoishiPotential": {
     "Name": "潛能釋放",
-    "Description": "展示抽牌堆頂的 <Value1 /> 張牌，選擇一張，將它打出兩次，然後<h>放逐</h>它。"
+    "Description": "展示抽牌堆頂的 {{Value1}} 張牌，選擇一張，將它打出兩次，然後<h>放逐</h>它。"
   },
   "FakeBullet": {
     "Name": "假想的彈幕",
-    "Description": "進行 <Value1 /> 次<h>追加攻擊</h>。<br />當抽牌堆沒有<h>追擊</h>牌時，將以隨機產生的<h>追擊</h>牌進行追擊。"
+    "Description": "進行 {{Value1}} 次<h>追加攻擊</h>。<br />當抽牌堆沒有<h>追擊</h>牌時，將以隨機產生的<h>追擊</h>牌進行追擊。"
   },
   "KoishiSpark": {
     "Name": "浪漫夜的最後來電",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。"
   },
   "TheFool": {
     "Name": "塔羅牌：愚者",
-    "Description": "<h>占卜</h> <Scry /> 。<br />打出抽牌堆頂的牌。"
+    "Description": "<h>占卜</h> {{Scry}} 。<br />打出抽牌堆頂的牌。"
   },
   "KoishiUltimate": {
     "Name": "真我降臨",
@@ -1540,7 +1541,7 @@
   },
   "KoishiAttackX": {
     "Name": "薔薇地獄",
-    "Description": "<h>每支付</h><Mana2 />：對所有敵人造成 <Damage /> 點傷害，獲得<Mana />。"
+    "Description": "<h>每支付</h><Mana2 />：對所有敵人造成 {{Damage}} 點傷害，獲得<Mana />。"
   },
   "Anatta": {
     "Name": "無我之境",
@@ -1548,20 +1549,20 @@
   },
   "ButterflyDream": {
     "Name": "莊周夢蝶",
-    "Description": "<PlayerName />的回合開始時，將 <Value1 /> 張<hp>完全隨機</hp>的稀有牌加入手中，$t(subjects.It, { 'count': {{Value1}} })具有<h>放逐</h>、<h>虛無</h>，費用可以用任意顏色支付。",
-    "Description_1.6.1": "將 <Value1 /> 張<hp>完全隨機</hp>的稀有牌置於抽牌堆頂，$t(subjects.It, { 'count': {{Value1}} })具有<h>填充</h>、<h>放逐</h>、<h>虛無</h>，費用可以用任意顏色支付。<br /><PlayerName />的每個回合開始後再次生效。"
+    "Description": "<PlayerName />的回合開始時，將 {{Value1}} 張<hp>完全隨機</hp>的稀有牌加入手中，$t(subjects.It, { 'count': {{Value1}} })具有<h>放逐</h>、<h>虛無</h>，費用可以用任意顏色支付。",
+    "Description_1.6.1": "將 {{Value1}} 張<hp>完全隨機</hp>的稀有牌置於抽牌堆頂，$t(subjects.It, { 'count': {{Value1}} })具有<h>填充</h>、<h>放逐</h>、<h>虛無</h>，費用可以用任意顏色支付。<br /><PlayerName />的每個回合開始後再次生效。"
   },
   "KokoroFriend": {
     "Name": "人格面具覺醒秦心",
-    "PassiveDescription": "<h>入夢</h> <Value1 /> 。",
+    "PassiveDescription": "<h>入夢</h> {{Value1}} 。",
     "ActiveDescription": "進入<h>熱情</h>。",
     "Active2Description": "進入<h>平靜</h>。",
     "UltimateDescription": "進入<h>神遊</h>。"
   },
   "KoishiDive": {
     "Name": "意識下潛",
-    "Description": "進入<h>平靜</h>。<br /><h>入夢</h> <Value1 />。<br />從棄牌堆的<h>夢境牌</h>中選擇至多 <Value2 /> 張移回手中。",
-    "Description_1.7.0": "<h>入夢</h> <Value1 />。<br />從棄牌堆的<h>夢境牌</h>中選擇至多 <Value2 /> 張移回手中。"
+    "Description": "進入<h>平靜</h>。<br /><h>入夢</h> {{Value1}}。<br />從棄牌堆的<h>夢境牌</h>中選擇至多 {{Value2}} 張移回手中。",
+    "Description_1.7.0": "<h>入夢</h> {{Value1}}。<br />從棄牌堆的<h>夢境牌</h>中選擇至多 {{Value2}} 張移回手中。"
   },
   "EnterEpiphany": {
     "Name": "頓悟",
@@ -1569,8 +1570,8 @@
   },
   "LunaticPassion": {
     "Name": "瘋狂之愛",
-    "Description": "<PlayerName />處於<h>熱情</h>時造成的額外傷害比例改為 <Percentage />%。<br />進入<h>熱情</h>。",
-    "Description_1.6.1": "<PlayerName />處於<h>熱情</h>時造成的額外傷害比例改為 <Percentage />%，攻擊牌造成的傷害都具有<h>精準</h>。<br />進入<h>熱情</h>。"
+    "Description": "<PlayerName />處於<h>熱情</h>時造成的額外傷害比例改為 {{Percentage}}%。<br />進入<h>熱情</h>。",
+    "Description_1.6.1": "<PlayerName />處於<h>熱情</h>時造成的額外傷害比例改為 {{Percentage}}%，攻擊牌造成的傷害都具有<h>精準</h>。<br />進入<h>熱情</h>。"
   },
   "KoishiPhone": {
     "Name": "恐怖的可愛來電",
@@ -1578,164 +1579,52 @@
   },
   "FollowAttackFiller": {
     "Name": "電話響了",
-    "Description": "造成 <Damage /> 點傷害。"
-  },
-  "AliceAttackU": {
-    "Name": "人形槍擊",
-    "Description": "造成 <Damage /> 點傷害。"
-  },
-  "AliceAttackB": {
-    "Name": "側翼閃光",
-    "Description": "造成 <Damage /> 點傷害。"
-  },
-  "AliceBlockU": {
-    "Name": "防禦魔法",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
-  },
-  "AliceBlockB": {
-    "Name": "愛麗絲黑色防禦",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
-  },
-  "DeployShanghai": {
-    "Name": "修繕人偶",
-    "Description": "<h>部署</h>一個<he>上海人偶</he>；<br />(WIP) 或<h>晉升</h>一個人偶。"
-  },
-  "DeployPenglai": {
-    "Name": "少女文樂",
-    "Description": "<h>部署</h>一個<he>蓬萊人偶</he>。<br /><h>增幅<KickerCost />：</h>改為兩個。"
-  },
-  "SacrificeDoll": {
-    "Name": "回歸虛無",
-    "Description": "(WIP) 選擇一個人偶撤離戰場，對所有敵人造成 <Damage /> 點傷害。<br /><h>增幅<KickerCost />：</h>可以執行兩次。"
-  },
-  "AliceKickerAttack": {
-    "Name": "增幅攻擊",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>增幅<KickerCost />：</h>造成兩次傷害。"
-  },
-  "DollBlock": {
-    "Name": "人形當身",
-    "Description": "(WIP) "
-  },
-  "StreetArt": {
-    "Name": "街頭獻藝",
-    "Description": "(WIP) "
-  },
-  "AutoHousework": {
-    "Name": "家政自動化",
-    "Description": "(WIP) "
-  },
-  "DollFangzhen": {
-    "Name": "人形方陣",
-    "Description": "(WIP) "
-  },
-  "DollFormation": {
-    "Name": "小小戰團",
-    "Description": "(WIP) "
-  },
-  "HailWeather": {
-    "Name": "冰雹的氣質",
-    "Description": "(WIP) "
-  },
-  "Qianqiang": {
-    "Name": "萌萌大千槍",
-    "Description": "(WIP) "
-  },
-  "SacrificeBlock": {
-    "Name": "無情身代",
-    "Description": "(WIP) "
-  },
-  "DollScry": {
-    "Name": "潛伏偵察",
-    "Description": "(WIP) "
-  },
-  "Zhendijianzao": {
-    "Name": "陣地建造",
-    "Description": "(WIP) "
-  },
-  "MansionNight": {
-    "Name": "洋館驚魂夜",
-    "Description": "(WIP) "
-  },
-  "WitchOfLovePotion": {
-    "Name": "戀藥的魔女",
-    "Description": "(WIP) "
-  },
-  "MagicianMeeting": {
-    "Name": "魔法使集會",
-    "Description": "(WIP) "
-  },
-  "DollFactory": {
-    "Name": "人形工房",
-    "Description": "(WIP) "
-  },
-  "KillerQueen": {
-    "Name": "殺手皇后",
-    "Description": "(WIP) "
-  },
-  "WanderlandAlice": {
-    "Name": "不思議國的愛麗絲",
-    "Description": "(WIP) "
-  },
-  "DollFire": {
-    "Name": "人形火葬",
-    "Description": "(WIP) "
-  },
-  "DoubleActiveTrigger": {
-    "Name": "雙重觸發",
-    "Description": "(WIP) 觸發最前面的 Doll 主動效果兩次"
-  },
-  "TriggerAllPassive": {
-    "Name": "觸發全部被動",
-    "Description": "(WIP) 觸發所有 Doll 被動效果"
-  },
-  "GainDollSlot": {
-    "Name": "Gain Doll Slot",
-    "Description": "(WIP) 獲得 <Value1 /> Doll Slot"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "YoumuAttack": {
     "Name": "心抄斬",
-    "Description": "造成 <Damage /> 點傷害。<br />選擇一張手牌<h>放逐</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />選擇一張手牌<h>放逐</h>。"
   },
   "YukariFlyObject": {
     "Name": "超高速飛行物體",
-    "Description": "下回合開始時，對生命值最高的敵人造成 <Value1 /> 點傷害。"
+    "Description": "下回合開始時，對生命值最高的敵人造成 {{Value1}} 點傷害。"
   },
   "BailianJingang": {
     "Name": "金剛體",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Value1 /> 點<h>反射</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Value1}} 點<h>反射</h>。"
   },
   "YunyouShengdi": {
     "Name": "雲遊聖地",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />選擇一張手牌<h>升級</h>，直到本場戰鬥結束。",
-    "UpgradedDescription": "獲得 <Block /> 點<h>格擋</h>。<br /><h>升級</h>所有手牌，直到本場戰鬥結束。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />選擇一張手牌<h>升級</h>，直到本場戰鬥結束。",
+    "UpgradedDescription": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>升級</h>所有手牌，直到本場戰鬥結束。"
   },
   "NazrinBaota": {
     "Name": "寶塔的眩光",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br /><h>升級</h> <Value1 /> 張隨機的手牌，攻擊牌優先。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br /><h>升級</h> {{Value1}} 張隨機的手牌，攻擊牌優先。"
   },
   "RingoJinghua": {
     "Name": "淨化大地",
-    "Description": "選擇至多 <Value1 /> 張手牌<h>放逐</h>。<br />獲得 <Value2 /> 點<Power />。",
-    "UpgradedDescription": "從手牌、抽牌堆及棄牌堆中選擇至多 <Value1 /> 張牌<h>放逐</h>。<br />獲得 <Value2 /> 點<Power />。"
+    "Description": "選擇至多 {{Value1}} 張手牌<h>放逐</h>。<br />獲得 {{Value2}} 點<Power />。",
+    "UpgradedDescription": "從手牌、抽牌堆及棄牌堆中選擇至多 {{Value1}} 張牌<h>放逐</h>。<br />獲得 {{Value2}} 點<Power />。"
   },
   "HuashanQingjing": {
     "Name": "清靜",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。",
-    "UpgradedDescription": "獲得 <Block /> 點<h>格擋</h>。<br />移除<PlayerName />的<h>易傷</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。",
+    "UpgradedDescription": "獲得 {{Block}} 點<h>格擋</h>。<br />移除<PlayerName />的<h>易傷</h>。"
   },
   "SanaeSpirit": {
     "Name": "收集信仰",
-    "Description": "獲得 <Value1 /> 點<h>靈力</h>。"
+    "Description": "獲得 {{Value1}} 點<h>靈力</h>。"
   },
   "BailianNingshen": {
     "Name": "聚精會神",
-    "Description": "從 <Value1 /> 張隨機的普通牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。",
-    "UpgradedDescription": "從 <Value1 /> 張隨機的普通牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。<br /><h>初見</h>：將一張<h>光芒</h>加入手中。"
+    "Description": "從 {{Value1}} 張隨機的普通牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。",
+    "UpgradedDescription": "從 {{Value1}} 張隨機的普通牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。<br /><h>初見</h>：將一張<h>光芒</h>加入手中。"
   },
   "PrismriverWhite": {
     "Name": "小號獨奏",
-    "Description": "獲得<Mana />。<br />抽 <Value1 /> 張牌。<br />將 <Light /> 張<h>折射日光</h>洗入棄牌堆。",
-    "UpgradedDescription": "獲得<Mana />。<br />抽 <Value1 /> 張牌。<br />將 <Light /> 張<h>折射日光</h>洗入棄牌堆。<br /><h>初見</h>：獲得 <Value2 /> 點<Power />。"
+    "Description": "獲得<Mana />。<br />抽 {{Value1}} 張牌。<br />將 {{Light}} 張<h>折射日光</h>洗入棄牌堆。",
+    "UpgradedDescription": "獲得<Mana />。<br />抽 {{Value1}} 張牌。<br />將 {{Light}} 張<h>折射日光</h>洗入棄牌堆。<br /><h>初見</h>：獲得 {{Value2}} 點<Power />。"
   },
   "HuiyinRemove": {
     "Name": "吞噬歷史",
@@ -1748,154 +1637,154 @@
   },
   "HuiyeMarblePhantasm": {
     "Name": "空想具現化",
-    "Description": "從 <Value1 /> 張隨機的卡牌中選擇一張加入手中，這些卡牌的原始費用總數為 X+1 。<br />它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
+    "Description": "從 {{Value1}} 張隨機的卡牌中選擇一張加入手中，這些卡牌的原始費用總數為 X+1 。<br />它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
   },
   "YukariSwarm": {
     "Name": "飛光蟲之巢",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />若<h>放逐</h>區有不少於 <Value1 /> 張牌，造成兩次傷害。",
-    "UpgradedDescription": "選擇至多 <Value2 /> 張手牌<h>放逐</h>。<br />對所有敵人造成 <Damage /> 點傷害。<br />如果<h>放逐</h>區有不少於 <Value1 /> 張牌，造成兩次傷害。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />若<h>放逐</h>區有不少於 {{Value1}} 張牌，造成兩次傷害。",
+    "UpgradedDescription": "選擇至多 {{Value2}} 張手牌<h>放逐</h>。<br />對所有敵人造成 {{Damage}} 點傷害。<br />如果<h>放逐</h>區有不少於 {{Value1}} 張牌，造成兩次傷害。"
   },
   "YuetuInvincible": {
     "Name": "天降的月兔",
-    "Description": "獲得 <Value1 /> 回合<h>天衣無縫</h>。<br />將 <Value2 /> 張<h>遺失的羽衣</h>洗入抽牌堆。"
+    "Description": "獲得 {{Value1}} 回合<h>天衣無縫</h>。<br />將 {{Value2}} 張<h>遺失的羽衣</h>洗入抽牌堆。"
   },
   "YuetuYuyi": {
     "Name": "遺失的羽衣",
-    "Description": "獲得 <Value1 /> 回合<h>天衣無縫</h>。"
+    "Description": "獲得 {{Value1}} 回合<h>天衣無縫</h>。"
   },
   "BlueZeroAttack": {
     "Name": "激流",
-    "Description": "造成 <Damage /> 點傷害。",
-    "UpgradedDescription": "造成 <Damage /> 點傷害。<br />施加 <Value1 /> 回合<h>虛弱</h>。"
+    "Description": "造成 {{Damage}} 點傷害。",
+    "UpgradedDescription": "造成 {{Damage}} 點傷害。<br />施加 {{Value1}} 回合<h>虛弱</h>。"
   },
   "PlayWithWater": {
     "Name": "戲水",
-    "Description": "抽 <Value1 /> 張牌。<br />選擇一張手牌丟棄。",
-    "UpgradedDescription": "抽 <Value1 /> 張牌。<br />選擇至多一張手牌丟棄。"
+    "Description": "抽 {{Value1}} 張牌。<br />選擇一張手牌丟棄。",
+    "UpgradedDescription": "抽 {{Value1}} 張牌。<br />選擇至多一張手牌丟棄。"
   },
   "KokoroAttack": {
     "Name": "杞人憂地",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />抽 <Value1 /> 張牌。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />抽 {{Value1}} 張牌。"
   },
   "QinglanAttack": {
     "Name": "兔已著陸",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>占卜</h> <Scry /> 。<br />抽 <Value2 /> 張牌。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>占卜</h> {{Scry}} 。<br />抽 {{Value2}} 張牌。"
   },
   "NitoriUnderWater": {
     "Name": "水色絨毯",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />抽 <Value1 /> 張牌。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />抽 {{Value1}} 張牌。"
   },
   "ShuimiUnderWater": {
     "Name": "船底幽靈",
     "Description": "當此牌被主動棄掉或<h>放逐</h>時，獲得<Mana />。"
   },
-  "HatateDiscard": {
-    "Name": "新聞捏造",
-    "Description": "選擇 <Value1 /> 張手牌丟棄。<br />獲得<Mana />。",
-    "UpgradedDescription": "選擇 <Value1 /> 至 <Value2 /> 張手牌丟棄。<br />獲得<Mana />。"
-  },
   "QingeDraw": {
     "Name": "道胎動",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />抽 <Value1 /> 張牌，丟棄它們中費用總數大於一的牌。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />抽 {{Value1}} 張牌，丟棄它們中費用總數大於一的牌。"
+  },
+  "HatateDiscard": {
+    "Name": "新聞捏造",
+    "Description": "選擇 {{Value1}} 張手牌丟棄。<br />獲得<Mana />。",
+    "UpgradedDescription": "選擇 {{Value1}} 至 {{Value2}} 張手牌丟棄。<br />獲得<Mana />。"
   },
   "HuiyinMoreDraw": {
     "Name": "傳道授業",
-    "Description": "抽牌階段多抽 <Value1 /> 張牌。"
+    "Description": "抽牌階段多抽 {{Value1}} 張牌。"
   },
   "WaterPrincess": {
     "Name": "水精公主",
-    "Description": "每有一張手牌，就獲得 <Value1 /> 點<h>護盾</h>。<br /><h>初見</h>：將一張<h>水花</h>加入手中。"
+    "Description": "每有一張手牌，就獲得 {{Value1}} 點<h>護盾</h>。<br /><h>初見</h>：將一張<h>水花</h>加入手中。"
   },
   "TewiEscape": {
     "Name": "現代的欺詐者",
-    "Description": "從當前戰鬥中逃離，戰鬥勝利的獎勵改為 <Value1 /> 點<Money />。<br />不能在首領戰打出。"
+    "Description": "從當前戰鬥中逃離，戰鬥勝利的獎勵改為 {{Value1}} 點<Money />。<br />不能在首領戰打出。"
   },
   "YonglinDraw": {
     "Name": "神代的記憶",
-    "Description": "抽 <Value1 /> 張牌，這些牌的費用<h>暫時降低</h><Mana />。"
+    "Description": "抽 {{Value1}} 張牌，這些牌的費用<h>暫時降低</h><Mana />。"
   },
   "DoremyDuplicate": {
     "Name": "夢我夢中",
-    "Description": "選擇一張手牌，將 <Value1 /> 張的它的複製加入手中。"
+    "Description": "選擇一張手牌，將 {{Value1}} 張的它的複製加入手中。"
   },
   "GuijiZaoxingYuan": {
     "Name": "圓形造形術",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />造成 <Damage /> 點傷害。<br />打出後變化為另一張隨機的<he>造形術</he>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />造成 {{Damage}} 點傷害。<br />打出後變化為另一張隨機的<he>造形術</he>。"
   },
   "GuijiZaoxingFang": {
     "Name": "方形造形術",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br />打出後變化為另一張隨機的<he>造形術</he>。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br />打出後變化為另一張隨機的<he>造形術</he>。"
   },
   "GuijiZaoxingHu": {
     "Name": "弧形造形術",
-    "Description": "造成 <Damage /> 點傷害。<br />抽 <Value1 /> 張牌。<br />打出後變化為另一張隨機的<he>造形術</he>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />抽 {{Value1}} 張牌。<br />打出後變化為另一張隨機的<he>造形術</he>。"
   },
   "YonglinCard": {
     "Name": "賢者的歸隱",
-    "Description": "<PlayerName />的回合結束時，將 <Value1 /> 張<h>虛假之月</h>洗入抽牌堆。",
-    "UpgradedDescription": "<PlayerName />的回合結束時，將 <Value1 /> 張<h>虛假之月</h>洗入抽牌堆。<br />將 <Value2 /> 張<h>虛假之月</h>置於抽牌堆頂。"
+    "Description": "<PlayerName />的回合結束時，將 {{Value1}} 張<h>虛假之月</h>洗入抽牌堆。",
+    "UpgradedDescription": "<PlayerName />的回合結束時，將 {{Value1}} 張<h>虛假之月</h>洗入抽牌堆。<br />將 {{Value2}} 張<h>虛假之月</h>置於抽牌堆頂。"
   },
   "FakeMoon": {
     "Name": "虛假之月",
-    "Description": "選擇一張手牌，將 <Value1 /> 張它<h>暫塑</h>為<Mana />的複製加入手中，這張複製具有<h>放逐</h>及<h>虛無</h>。如果目標是<h>能力</h>牌或具有<h>放逐</h>，它成為<h>複製品</h>。"
+    "Description": "選擇一張手牌，將 {{Value1}} 張它<h>暫塑</h>為<Mana />的複製加入手中，這張複製具有<h>放逐</h>及<h>虛無</h>。如果目標是<h>能力</h>牌或具有<h>放逐</h>，它成為<h>複製品</h>。"
   },
   "Shadow": {
     "Name": "暗影"
   },
   "RumiaBlock": {
     "Name": "遮光",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />將 <Value1 /> 張<h>暗影</h>加入手中。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />將 {{Value1}} 張<h>暗影</h>加入手中。"
   },
   "YuyukoDebuff": {
     "Name": "無壽之夢",
-    "Description": "施加 <Value1 /> 回合的<h>虛弱</h>及<h>易傷</h>。"
+    "Description": "施加 {{Value1}} 回合的<h>虛弱</h>及<h>易傷</h>。"
   },
   "ShannvAttack": {
     "Name": "瘴氣四溢",
-    "Description": "造成 <Damage /> 點傷害。<br />施加 <Value1 /> 層<h>中毒</h>。",
-    "UpgradedDescription": "造成 <Damage /> 點傷害。<br />對所有敵人施加 <Value1 /> 層<h>中毒</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />施加 {{Value1}} 層<h>中毒</h>。",
+    "UpgradedDescription": "造成 {{Damage}} 點傷害。<br />對所有敵人施加 {{Value1}} 層<h>中毒</h>。"
   },
   "SatoriAttack": {
     "Name": "心花綻放",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br /><h>直覺</h>：如果有敵人的意圖為攻擊，獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br /><h>直覺</h>：如果有敵人的意圖為攻擊，獲得 {{Block}} 點<h>格擋</h>。"
   },
   "MystiaSing": {
     "Name": "夜雀之歌",
-    "Description": "對所有敵人施加 <Value1 /> 點<h>暫失火力</h>。<br />獲得 <Value1 /> 點<Power />。<br />將 <Value2 /> 張<h>暗影</h>加入手中。"
+    "Description": "對所有敵人施加 {{Value1}} 點<h>暫失火力</h>。<br />獲得 {{Value1}} 點<Power />。<br />將 {{Value2}} 張<h>暗影</h>加入手中。"
   },
   "SatoriMemory": {
     "Name": "深沉回憶",
-    "Description": "展示棄牌堆中的隨機 <Value1 /> 張牌，選擇一張移回手中。<br /><h>直覺</h>：它<h>暫塑</h>為<Mana />。"
+    "Description": "展示棄牌堆中的隨機 {{Value1}} 張牌，選擇一張移回手中。<br /><h>直覺</h>：它<h>暫塑</h>為<Mana />。"
   },
   "ShannvAbility": {
     "Name": "原因不明的熱病",
-    "Description": "<PlayerName />的回合結束時，對所有敵人施加 <Value1 /> 層<h>中毒</h>。"
+    "Description": "<PlayerName />的回合結束時，對所有敵人施加 {{Value1}} 層<h>中毒</h>。"
   },
   "XiaoemoBook": {
     "Name": "惡魔典籍",
-    "Description": "選擇一張手牌<h>放逐</h>。<br />抽 <Value1 /> 張牌。<br /><h>初見</h>：將一張<h>靈異</h>加入手中。"
+    "Description": "選擇一張手牌<h>放逐</h>。<br />抽 {{Value1}} 張牌。<br /><h>初見</h>：將一張<h>靈異</h>加入手中。"
   },
   "PrismriverBlack": {
     "Name": "提琴獨奏",
-    "Description": "獲得<Mana />。<br />抽 <Value1 /> 張牌。<br />將 <Light /> 張<h>寂靜月光</h>洗入棄牌堆。",
-    "UpgradedDescription": "獲得<Mana />。<br />抽 <Value1 /> 張牌。<br />將 <Light /> 張<h>寂靜月光</h>洗入棄牌堆。<br /><h>初見</h>：獲得 <Value2 /> 點<Power />。"
+    "Description": "獲得<Mana />。<br />抽 {{Value1}} 張牌。<br />將 {{Light}} 張<h>寂靜月光</h>洗入棄牌堆。",
+    "UpgradedDescription": "獲得<Mana />。<br />抽 {{Value1}} 張牌。<br />將 {{Light}} 張<h>寂靜月光</h>洗入棄牌堆。<br /><h>初見</h>：獲得 {{Value2}} 點<Power />。"
   },
   "BlackHorseZui": {
     "Name": "黑天馬的罪孽",
-    "Description": "失去 <Value1 /> 點生命。<br />對所有敵人造成 <Damage /> 點傷害 <Value2 /> 次。"
+    "Description": "失去 {{Value1}} 點生命。<br />對所有敵人造成 {{Damage}} 點傷害 {{Value2}} 次。"
   },
   "HinaAttack": {
     "Name": "厄運之輪",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br />牌庫裏每有一張<h>厄運</h>，多造成一次傷害。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br />牌庫裏每有一張<h>厄運</h>，多造成一次傷害。"
   },
   "YukariKill": {
     "Name": "八雲紫的神隱",
-    "Description": "秒殺目標敵人。<br />對首領或精英敵人使用時改為造成 <Value1 /> 點傷害。"
+    "Description": "秒殺目標敵人。<br />對首領或精英敵人使用時改為造成 {{Value1}} 點傷害。"
   },
   "RemiliaFate": {
     "Name": "操縱命運",
-    "Description": "選擇至多 <Value1 /> 張手牌丟棄。<br />將抽牌堆中隨機的數張牌移入手中，它們的基礎費用總數分別為一二三。",
-    "UpgradedDescription": "選擇至多 <Value1 /> 張手牌丟棄。<br />將抽牌堆中隨機的數張牌移入手中，它們的基礎費用總數分別為一二三四五。"
+    "Description": "選擇至多 {{Value1}} 張手牌丟棄。<br />將抽牌堆中隨機的數張牌移入手中，它們的基礎費用總數分別為一二三。",
+    "UpgradedDescription": "選擇至多 {{Value1}} 張手牌丟棄。<br />將抽牌堆中隨機的數張牌移入手中，它們的基礎費用總數分別為一二三四五。"
   },
   "BailianBlack": {
     "Name": "擁抱黑暗",
@@ -1903,68 +1792,68 @@
   },
   "GrimoireStudy": {
     "Name": "研讀魔導書",
-    "Description": "失去 <Value2 /> 點生命。<br />將 <Value1 /> 張隨機牌加入手中，它們<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
+    "Description": "失去 {{Value2}} 點生命。<br />將 {{Value1}} 張隨機牌加入手中，它們<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
   },
   "DreamExpress": {
     "Name": "夢幻快車",
-    "Description": "<PlayerName />的回合結束時，<h>入夢</h> <Value1 /> ，對所有敵人造成兩倍於它們基礎費用之和的傷害。"
+    "Description": "<PlayerName />的回合結束時，<h>入夢</h> {{Value1}} ，對所有敵人造成兩倍於它們基礎費用之和的傷害。"
   },
   "TrueMoon": {
     "Name": "真實的滿月",
-    "Description": "獲得 <Shield /> 點<h>護盾</h>。<br />獲得 <Value1 /> 點<h>火力</h>。<br />打出 <Value2 /> 張牌後死亡。<br /><h>充盈</h>：獲得<Mana />。"
+    "Description": "獲得 {{Shield}} 點<h>護盾</h>。<br />獲得 {{Value1}} 點<h>火力</h>。<br />打出 {{Value2}} 張牌後死亡。<br /><h>充盈</h>：獲得<Mana />。"
   },
   "YinglangHowl": {
     "Name": "滿月咆哮",
-    "Description": "對所有敵人施加 <Value1 /> 點<h>暫失火力</h>及 <Value2 /> 回合<h>易傷</h>。"
+    "Description": "對所有敵人施加 {{Value1}} 點<h>暫失火力</h>及 {{Value2}} 回合<h>易傷</h>。"
   },
   "RemiliaJizao": {
     "Name": "急躁",
-    "Description": "抽 <Value1 /> 張牌。<br />這回合內無法再抽牌。"
+    "Description": "抽 {{Value1}} 張牌。<br />這回合內無法再抽牌。"
   },
   "MeihongAttack": {
     "Name": "鳳翼天翔",
-    "Description": "失去 <Value1 /> 點生命。<br />對目標造成 <Damage /> 點傷害 <Value2 /> 次。"
+    "Description": "失去 {{Value1}} 點生命。<br />對目標造成 {{Damage}} 點傷害 {{Value2}} 次。"
   },
   "LeiguAttack": {
     "Name": "低音的雷鼓",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />擁有<h>護盾</h>或<h>格擋</h>的敵人會受到兩次傷害。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />擁有<h>護盾</h>或<h>格擋</h>的敵人會受到兩次傷害。"
   },
   "HuaBlock": {
     "Name": "作戰姿態",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Value1 /> 點<h>暫得火力</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Value1}} 點<h>暫得火力</h>。"
   },
   "BailianPower": {
     "Name": "肉體強化",
-    "Description": "獲得 <Value1 /> 點<h>火力</h>。"
+    "Description": "獲得 {{Value1}} 點<h>火力</h>。"
   },
   "SuikaBigball": {
     "Name": "元鬼玉",
-    "Description": "造成 <Damage /> 點傷害，對其他敵人造成一半的傷害。<br />失去 <Value1 /> 點<h>火力</h>。"
+    "Description": "造成 {{Damage}} 點傷害，對其他敵人造成一半的傷害。<br />失去 {{Value1}} 點<h>火力</h>。"
   },
   "MeihongFire": {
     "Name": "無差別起火符",
-    "Description": "<PlayerName />的回合結束時，對所有敵人造成 <Value1 /> 點傷害。<br />每抽到一張<h>厄運</h>或狀態牌時亦如此。"
+    "Description": "<PlayerName />的回合結束時，對所有敵人造成 {{Value1}} 點傷害。<br />每抽到一張<h>厄運</h>或狀態牌時亦如此。"
   },
   "MeilingBlock": {
     "Name": "紅寸勁",
-    "Description": "獲得 <Block /> 點<h>格擋</h>及 <Shield /> 點<h>護盾</h>。<br /><SelfName />亦受<h>火力</h>加成。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>及 {{Shield}} 點<h>護盾</h>。<br /><SelfName />亦受<h>火力</h>加成。"
   },
   "PrismriverRed": {
     "Name": "鍵盤獨奏",
-    "Description": "獲得<Mana />。<br />抽 <Value1 /> 張牌。<br />將 <Light /> 張<h>璀璨星光</h>洗入棄牌堆。",
-    "UpgradedDescription": "獲得<Mana />。<br />抽 <Value1 /> 張牌。<br />將 <Light /> 張<h>璀璨星光</h>洗入棄牌堆。<br /><h>初見</h>：獲得 <Value2 /> 點<Power />。"
+    "Description": "獲得<Mana />。<br />抽 {{Value1}} 張牌。<br />將 {{Light}} 張<h>璀璨星光</h>洗入棄牌堆。",
+    "UpgradedDescription": "獲得<Mana />。<br />抽 {{Value1}} 張牌。<br />將 {{Light}} 張<h>璀璨星光</h>洗入棄牌堆。<br /><h>初見</h>：獲得 {{Value2}} 點<Power />。"
   },
   "RemiliaMidnight": {
     "Name": "子夜的女王",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次，最後一次傷害對所有敵人生效。<br />隨幕數推進降低基礎費用。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次，最後一次傷害對所有敵人生效。<br />隨幕數推進降低基礎費用。"
   },
   "YongyiAttack": {
     "Name": "鬼氣狂瀾",
-    "Description": "對所有敵人造成 <Damage /> 點傷害 <Value1 /> 次。<br />如果<PlayerName />擁有<h>暫得火力</h>，多造成一次傷害。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害 {{Value1}} 次。<br />如果<PlayerName />擁有<h>暫得火力</h>，多造成一次傷害。"
   },
   "RemiliaBat": {
     "Name": "化身蝙蝠",
-    "Description": "獲得 <Value1 /> 點<h>暫得火力</h>。<br />獲得 <Value2 /> 層<h>閃避</h>。"
+    "Description": "獲得 {{Value1}} 點<h>暫得火力</h>。<br />獲得 {{Value2}} 層<h>閃避</h>。"
   },
   "FlanFirepower": {
     "Name": "之後就一個人都沒有了嗎？",
@@ -1972,15 +1861,15 @@
   },
   "MeihongPower": {
     "Name": "不死的烈焰",
-    "Description": "<PlayerName />的回合開始時，獲得 <Value1 /> 點<h>火力</h>。<br />戰鬥結束時，如果<PlayerName />的生命值低於一半，恢復 <Value2 /> 點生命。"
+    "Description": "<PlayerName />的回合開始時，獲得 {{Value1}} 點<h>火力</h>。<br />戰鬥結束時，如果<PlayerName />的生命值低於一半，恢復 {{Value2}} 點生命。"
   },
   "SummerFlower": {
     "Name": "盛夏之花",
-    "Description": "造成 <Damage /> 點傷害。<br />本場戰鬥中，所有的<SelfName />傷害提高 <Value1 /> 點。"
+    "Description": "造成 {{Damage}} 點傷害。<br />本場戰鬥中，所有的<SelfName />傷害提高 {{Value1}} 點。"
   },
   "PatchouliGreenAttack": {
     "Name": "春色閃光",
-    "Description": "造成 <Damage /> 點傷害。<br />當前法力總點數高於基礎法力總點數時才能打出。"
+    "Description": "造成 {{Damage}} 點傷害。<br />當前法力總點數高於基礎法力總點數時才能打出。"
   },
   "RangziSeed": {
     "Name": "春耕秋收",
@@ -1989,46 +1878,46 @@
   },
   "AhongMana": {
     "Name": "櫻色之海",
-    "Description": "<h>進入手中時</h>：將 <Value1 /> 張<h>生機</h>加入手中，然後<h>放逐</h><SelfName />。",
-    "UpgradedDescription": "<h>進入手中時</h>：將 <Value1 /> 張<h>生機</h>加入手中，<h>升級</h> <Value2 /> 張隨機的手牌，然後<h>放逐</h><SelfName />。"
+    "Description": "<h>進入手中時</h>：將 {{Value1}} 張<h>生機</h>加入手中，然後<h>放逐</h><SelfName />。",
+    "UpgradedDescription": "<h>進入手中時</h>：將 {{Value1}} 張<h>生機</h>加入手中，<h>升級</h> {{Value2}} 張隨機的手牌，然後<h>放逐</h><SelfName />。"
   },
   "RangziFanshu": {
     "Name": "香甜的番薯",
-    "Description": "戰鬥結束時，恢復 <Value1 /> 點生命。"
+    "Description": "戰鬥結束時，恢復 {{Value1}} 點生命。"
   },
   "SunflowerDefense": {
     "Name": "太陽花田",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />將 <Value1 /> 張<h>盛夏之花</h>加入手中。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />將 {{Value1}} 張<h>盛夏之花</h>加入手中。"
   },
   "YouxiangMoon": {
     "Name": "花鳥風月",
-    "Description": "<PlayerName />的回合開始時，獲得<Mana />。<br />將 <Value1 /> 張<h>盛夏之花</h>加入手中。"
+    "Description": "<PlayerName />的回合開始時，獲得<Mana />。<br />將 {{Value1}} 張<h>盛夏之花</h>加入手中。"
   },
   "DizangLove": {
     "Name": "即席菩提",
-    "Description_1.5.1": "打出普通卡牌後，<PlayerName />獲得 <Value1 /> 點<h>暫得火力</h>。",
-    "UpgradedDescription_1.5.1": "打出普通卡牌後，<PlayerName />獲得 <Value1 /> 點<h>暫得火力</h>。<br />將一張<h>生機</h>加入手中。",
-    "Description_1.6.1": "獲得 <Value1 /> 點最大生命值。<br />每場戰鬥中，只有第一張<SelfName />生效。"
+    "Description_1.5.1": "打出普通卡牌後，<PlayerName />獲得 {{Value1}} 點<h>暫得火力</h>。",
+    "UpgradedDescription_1.5.1": "打出普通卡牌後，<PlayerName />獲得 {{Value1}} 點<h>暫得火力</h>。<br />將一張<h>生機</h>加入手中。",
+    "Description_1.6.1": "獲得 {{Value1}} 點最大生命值。<br />每場戰鬥中，只有第一張<SelfName />生效。"
   },
   "YuyukoSing": {
     "Name": "蝶之羽風",
-    "Description": "造成 <Damage /> 點傷害。<br />可以多次<h>升級</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />可以多次<h>升級</h>。"
   },
   "DanmuJade": {
     "Name": "彈幕的玉繭",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />將 <Value1 /> 張<h>幻虹</h>加入手中。<br /><h>每支付</h><Mana />：獲得 <Value2 /> 點<h>火力</h>及<h>靈力</h>。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />將 {{Value1}} 張<h>幻虹</h>加入手中。<br /><h>每支付</h><Mana />：獲得 {{Value2}} 點<h>火力</h>及<h>靈力</h>。"
   },
   "YouxiangAttack": {
     "Name": "幻想鄉的花開",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>每額外支付</h><Mana />：傷害提高 <Value1 /> 點。<br />總計支付費用不低於 <Value2 /> 點時，攻擊具有<h>精準</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>每額外支付</h><Mana />：傷害提高 {{Value1}} 點。<br />總計支付費用不低於 {{Value2}} 點時，攻擊具有<h>精準</h>。"
   },
   "TakaneDefense": {
     "Name": "最深的森域",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br /><h>每額外支付</h><Mana />：<h>格擋</h>提高 <Value1 /> 點。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>每額外支付</h><Mana />：<h>格擋</h>提高 {{Value1}} 點。"
   },
   "YonglinBurst": {
     "Name": "蝴蝶夢丸",
-    "Description": "本回合造成雙倍攻擊傷害。<br />抽 <Value1 /> 張牌，獲得<Mana />，<h>透支</h> <Value2 /> 。"
+    "Description": "本回合造成雙倍攻擊傷害。<br />抽 {{Value1}} 張牌，獲得<Mana />，<h>透支</h> {{Value2}} 。"
   },
   "GreenLotus": {
     "Name": "荷塘月色",
@@ -2036,31 +1925,31 @@
   },
   "LimaoSchool": {
     "Name": "狸貓的變身學校",
-    "Description": "從 <Value1 /> 張隨機的<h>狸貓變化</h>中選擇 <Value2 /> 張生效。"
+    "Description": "從 {{Value1}} 張隨機的<h>狸貓變化</h>中選擇 {{Value2}} 張生效。"
   },
   "MorphBird": {
     "Name": "羽鳥變化",
-    "Description": "獲得 <Value1 /> 層<h>閃避</h>。"
+    "Description": "獲得 {{Value1}} 層<h>閃避</h>。"
   },
   "MorphDog": {
     "Name": "肉食變化",
-    "Description": "獲得 <Value1 /> 點<h>火力</h>。"
+    "Description": "獲得 {{Value1}} 點<h>火力</h>。"
   },
   "MorphFrog": {
     "Name": "兩棲變化",
-    "Description": "獲得 <Value1 /> 點最大生命值。"
+    "Description": "獲得 {{Value1}} 點最大生命值。"
   },
   "MorphMan": {
     "Name": "靈長變化",
-    "Description": "獲得 <Value1 /> 點<Power />。"
+    "Description": "獲得 {{Value1}} 點<Power />。"
   },
   "HuiyeAttack": {
     "Name": "蓬萊的樹海",
-    "Description": "<h>每支付一點不同顔色的費用</h>：對所有敵人造成 <Damage /> 點傷害。<br />總計支付費用不低於 <Value2 /> 點時，從<h>放逐</h>區選擇至多 <Value1 /> 張牌移回手中。"
+    "Description": "<h>每支付一點不同顔色的費用</h>：對所有敵人造成 {{Damage}} 點傷害。<br />總計支付費用不低於 {{Value2}} 點時，從<h>放逐</h>區選擇至多 {{Value1}} 張牌移回手中。"
   },
   "HuiyeMana": {
     "Name": "竹取的物語",
-    "Description": "<PlayerName />的回合開始時，獲得 <Value1 /> 點隨機的法力；每回合提高 <Value1 /> 點。"
+    "Description": "<PlayerName />的回合開始時，獲得 {{Value1}} 點隨機的法力；每回合提高 {{Value1}} 點。"
   },
   "WManaCard": {
     "Name": "光芒",
@@ -2092,27 +1981,27 @@
   },
   "Astrology": {
     "Name": "占星",
-    "Description": "<h>占卜</h> <Scry /> 。<br />抽 <Value1 /> 張牌。"
+    "Description": "<h>占卜</h> {{Scry}} 。<br />抽 {{Value1}} 張牌。"
   },
   "Xiaozhuo": {
     "Name": "小酌怡情",
-    "Description": "獲得 <Value1 /> 點<h>暫得火力</h>。"
+    "Description": "獲得 {{Value1}} 點<h>暫得火力</h>。"
   },
   "Shoot": {
     "Name": "射擊",
-    "Description": "造成 <Damage /> 點傷害。"
+    "Description": "造成 {{Damage}} 點傷害。"
   },
   "Boundary": {
     "Name": "結界",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。"
   },
   "ShopAttack": {
     "Name": "黃瓜導彈",
-    "Description": "造成 <Damage /> 點傷害。<br />抽 <Value1 /> 張牌。"
+    "Description": "造成 {{Damage}} 點傷害。<br />抽 {{Value1}} 張牌。"
   },
   "ShopDefense": {
     "Name": "清潔能源",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />抽 <Value1 /> 張牌。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />抽 {{Value1}} 張牌。"
   },
   "ShopSearch": {
     "Name": "私家雷達",
@@ -2120,27 +2009,22 @@
   },
   "MoonSea": {
     "Name": "靜寂之海",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />將一張<h>純粹</h>加入手中。",
-    "UpgradedDescription": "獲得 <Block /> 點<h>格擋</h>。<br />從<h>純粹</h>和<h>水花</h>中選擇一張加入手中。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />將一張<h>純粹</h>加入手中。",
+    "UpgradedDescription": "獲得 {{Block}} 點<h>格擋</h>。<br />從<h>純粹</h>和<h>水花</h>中選擇一張加入手中。"
   },
   "CommonFire": {
     "Name": "平凡之力",
-    "Description": "打出普通卡牌後，<PlayerName />獲得 <Value1 /> 點<h>暫得火力</h>。",
-    "UpgradedDescription": "打出普通卡牌後，<PlayerName />獲得 <Value1 /> 點<h>暫得火力</h>。<br />將一張<h>純粹</h>加入手中。"
+    "Description": "打出普通卡牌後，<PlayerName />獲得 {{Value1}} 點<h>暫得火力</h>。",
+    "UpgradedDescription": "打出普通卡牌後，<PlayerName />獲得 {{Value1}} 點<h>暫得火力</h>。<br />將一張<h>純粹</h>加入手中。"
   },
   "FengjiAttack": {
     "Name": "分解之風",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br /><h>每支付</h><ManaC />：傷害提高 <Value1 /> 點。",
-    "UpgradedDescription": "對所有敵人造成 <Damage /> 點傷害 <Value2 /> 次。<br /><h>每支付</h><ManaC />：傷害提高 <Value1 /> 點。"
-  },
-  "YijiSkill": {
-    "Name": "眾神附體",
-    "Description": "從 <Value1 /> 個隨機的<he>神明技能</he>中選擇一個生效。",
-    "UpgradedDescription": "從 <Value1 /> 個隨機的<he>神明技能</he>中選擇一個生效。<br />稀有技能可能會出現。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br /><h>每支付</h><ManaC />：傷害提高 {{Value1}} 點。",
+    "UpgradedDescription": "對所有敵人造成 {{Damage}} 點傷害 {{Value2}} 次。<br /><h>每支付</h><ManaC />：傷害提高 {{Value1}} 點。"
   },
   "MoonWorld": {
     "Name": "無穢的世界",
-    "Description": "<PlayerName />的回合開始時，<h>淨化</h> <Value1 /> 張隨機的手牌，在本場戰鬥中移除其費用的有色部分。"
+    "Description": "<PlayerName />的回合開始時，<h>淨化</h> {{Value1}} 張隨機的手牌，在本場戰鬥中移除其費用的有色部分。"
   },
   "MarisaShopTwnm": {
     "Name": "掃蕩商店",
@@ -2148,7 +2032,7 @@
   },
   "YijiEarthSpike": {
     "Name": "裂地尖刺/祇園之力",
-    "Description": "對所有敵人造成 <Damage /> 點傷害，施加 <Value1 /> 回合<h>虛弱</h>。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害，施加 {{Value1}} 回合<h>虛弱</h>。"
   },
   "YijiPurify": {
     "Name": "伊豆能賣",
@@ -2156,48 +2040,48 @@
   },
   "YijiGraze": {
     "Name": "天宇受賣命",
-    "Description": "獲得 <Value1 /> 層<h>閃避</h>。<br />抽 <Value2 /> 張牌。"
+    "Description": "獲得 {{Value1}} 層<h>閃避</h>。<br />抽 {{Value2}} 張牌。"
   },
   "YijiFirepower": {
     "Name": "愛宕之火",
-    "Description": "獲得 <Value1 /> 點<h>火力</h>和<h>暫得火力</h>。<br />將 <Value2 /> 張隨機的普通攻擊牌加入手中，它們具有<h>放逐</h>、<h>虛無</h>；<br />它們已被<h>淨化</h>，移除費用的有色部分。"
+    "Description": "獲得 {{Value1}} 點<h>火力</h>和<h>暫得火力</h>。<br />將 {{Value2}} 張隨機的普通攻擊牌加入手中，它們具有<h>放逐</h>、<h>虛無</h>；<br />它們已被<h>淨化</h>，移除費用的有色部分。"
   },
   "HuiyinAttack": {
     "Name": "水戶光國",
-    "Description": "造成 <Damage /> 點傷害。<br />選擇至多 <Value1 /> 張手牌丟棄，抽等量的牌。"
+    "Description": "造成 {{Damage}} 點傷害。<br />選擇至多 {{Value1}} 張手牌丟棄，抽等量的牌。"
   },
   "Panzi": {
     "Name": "水碟",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>進入手中時</h>：將一張<SelfName />的複製加入手中。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>進入手中時</h>：將一張<SelfName />的複製加入手中。"
   },
   "ReadBook": {
     "Name": "讀書看報",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br /><h>初見</h>：從 <Value1 /> 張隨機的卡牌中選擇一張加入手中，這些卡牌只能包含藍色或白色。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>初見</h>：從 {{Value1}} 張隨機的卡牌中選擇一張加入手中，這些卡牌只能包含藍色或白色。"
   },
   "ShuimuBlock": {
     "Name": "堆砌石林",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />這張牌每被打出一次，永久提高 <Value1 /> 點效果。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />這張牌每被打出一次，永久提高 {{Value1}} 點效果。"
   },
   "TiangouOrder": {
     "Name": "大天狗的號令",
-    "Description": "造成 <Damage /> 點傷害。<br />當目標敵人受到攻擊時，<PlayerName />獲得 <Value1 /> 點<h>格擋</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />當目標敵人受到攻擊時，<PlayerName />獲得 {{Value1}} 點<h>格擋</h>。"
   },
   "TianziRock": {
     "Name": "有頂天的絕壁",
-    "Description": "<PlayerName />受到的攻擊傷害降低 <Value1 /> 點。<br />這一效果無法疊加。<br />移除<PlayerName />的<h>鎖定</h>。",
-    "UpgradedDescription": "<PlayerName />受到的攻擊傷害降低 <Value1 /> 點。<br />這一效果無法疊加。<br /><PlayerName />免疫於<h>鎖定</h>。"
+    "Description": "<PlayerName />受到的攻擊傷害降低 {{Value1}} 點。<br />這一效果無法疊加。<br />移除<PlayerName />的<h>鎖定</h>。",
+    "UpgradedDescription": "<PlayerName />受到的攻擊傷害降低 {{Value1}} 點。<br />這一效果無法疊加。<br /><PlayerName />免疫於<h>鎖定</h>。"
   },
   "YijiuDraw": {
     "Name": "龍宮來訊",
-    "Description": "<h>占卜</h> <Scry /> 。<br />抽 <Value1 /> 張牌。"
+    "Description": "<h>占卜</h> {{Scry}} 。<br />抽 {{Value1}} 張牌。"
   },
   "SeeFengshui": {
     "Name": "考察風水",
-    "Description": "<PlayerName />的回合開始時，<h>占卜</h> <Value1 /> 。<br />這次<h>占卜</h>中每選擇一張防禦牌，獲得 <Value2 /> 點<h>格擋</h>。"
+    "Description": "<PlayerName />的回合開始時，<h>占卜</h> {{Value1}} 。<br />這次<h>占卜</h>中每選擇一張防禦牌，獲得 {{Value2}} 點<h>格擋</h>。"
   },
   "LanCard": {
     "Name": "式神護法",
-    "Description": "從 <Value1 /> 張隨機的罕見牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
+    "Description": "從 {{Value1}} 張隨機的罕見牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
   },
   "RainbowMarket": {
     "Name": "月虹市場",
@@ -2205,11 +2089,11 @@
   },
   "NiuqiDefense": {
     "Name": "石之嬰兒",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />棄牌堆中每有一張牌，<h>格擋</h>提高 <Value1 /> 點。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />棄牌堆中每有一張牌，<h>格擋</h>提高 {{Value1}} 點。"
   },
   "XiaodingKill": {
     "Name": "脫魂儀式",
-    "Description": "如果目標敵人的生命值不超過 <Value1 /> 點，使其直接死亡。"
+    "Description": "如果目標敵人的生命值不超過 {{Value1}} 點，使其直接死亡。"
   },
   "SijiCard": {
     "Name": "黑白裁決",
@@ -2217,23 +2101,23 @@
   },
   "YukariAttack": {
     "Name": "生與死的境界",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br /><h>成長</h>：傷害提高 <Value2 /> 點。<br />如果<PlayerName />在自己回合內恢復或失去過生命，回合結束時<SelfName />從棄牌堆回到手中且<h>暫塑</h>為<Mana />。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br /><h>成長</h>：傷害提高 {{Value2}} 點。<br />如果<PlayerName />在自己回合內恢復或失去過生命，回合結束時<SelfName />從棄牌堆回到手中且<h>暫塑</h>為<Mana />。"
   },
   "KokoroDance": {
     "Name": "假面喪心舞",
-    "Description": "每當敵人受到負面狀態時，<PlayerName />對他造成 <Value1 /> 點傷害。<br />對所有敵人施加 <Value2 /> 點<h>暫失火力</h>。"
+    "Description": "每當敵人受到負面狀態時，<PlayerName />對他造成 {{Value1}} 點傷害。<br />對所有敵人施加 {{Value2}} 點<h>暫失火力</h>。"
   },
   "FutoLight": {
     "Name": "大物忌正餐",
-    "Description": "將所有費用總數大於一的手牌<h>暫塑</h>爲<Mana />。"
+    "Description": "將所有費用總數大於一的手牌<h>暫塑</h>為<Mana />。"
   },
   "HuiyeTime": {
     "Name": "永遠與須臾",
-    "Description": "選擇至多 <Value1 /> 張手牌，<h>保留</h>它們一回合。<br />結束<PlayerName />的回合，進行一個額外的回合，這一回合內只能打出 <Value1 /> 張牌。"
+    "Description": "選擇至多 {{Value1}} 張手牌，<h>保留</h>它們一回合。<br />結束<PlayerName />的回合，進行一個額外的回合，這一回合內只能打出 {{Value1}} 張牌。"
   },
   "QingeUpgrade": {
     "Name": "邪仙秘法",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>退治</h>時，永久<h>升級</h>一張牌。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>退治</h>時，永久<h>升級</h>一張牌。"
   },
   "TannvCard": {
     "Name": "形勢逆轉",
@@ -2241,19 +2125,19 @@
   },
   "SanaeMiracle": {
     "Name": "白晝的客星",
-    "Description": "對所有敵人造成 <Damage /> 點傷害 <Value1 /> 次。<br />抽牌堆為空時費用為<Mana />。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害 {{Value1}} 次。<br />抽牌堆為空時費用為<Mana />。"
   },
   "ChengDefense": {
     "Name": "天仙鳴動",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />下回合開始時獲得 <Block /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />下回合開始時獲得 {{Block}} 點<h>格擋</h>。"
   },
   "MogongAttack": {
     "Name": "埴輪造形",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />造成 <Damage /> 點傷害。<br /><h>手牌中</h>：打出其它牌時，提高<SelfName />的傷害及<h>格擋</h>，直到與打出卡牌的基礎值相等。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />造成 {{Damage}} 點傷害。<br /><h>手牌中</h>：打出其它牌時，提高<SelfName />的傷害及<h>格擋</h>，直到與打出卡牌的基礎值相等。"
   },
   "SanaeStar": {
     "Name": "星落",
-    "Description": "抽 <Value1 /> 張牌。<br />獲得 <Value2 /> 點<h>神恩</h>。"
+    "Description": "抽 {{Value1}} 張牌。<br />獲得 {{Value2}} 點<h>神恩</h>。"
   },
   "TianziMana": {
     "Name": "天人飛翔",
@@ -2261,35 +2145,35 @@
   },
   "HappyNewYear": {
     "Name": "新年參拜",
-    "Description": "從三張隨機的攻擊或防禦牌裏選擇一張加入手中。<br />如果選擇了攻擊牌，獲得 <Value1 /> 點<h>火力</h>；否則獲得 <Value1 /> 點<h>靈力</h>。"
+    "Description": "從三張隨機的攻擊或防禦牌裏選擇一張加入手中。<br />如果選擇了攻擊牌，獲得 {{Value1}} 點<h>火力</h>；否則獲得 {{Value1}} 點<h>靈力</h>。"
   },
   "HuashanDefense": {
     "Name": "務光雷擊",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />在這回合內，獲得 <Value1 /> 點<h>帶電</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />在這回合內，獲得 {{Value1}} 點<h>帶電</h>。"
   },
   "ZhenmiaowanAttack": {
     "Name": "一寸法師的末裔",
-    "Description": "造成 <Damage /> 點傷害。<br />本回合內技能牌的費用降低<Mana />。",
-    "UpgradedDescription": "造成 <Damage /> 點傷害。<br />本回合內所有卡牌的費用降低<Mana />。"
+    "Description": "造成 {{Damage}} 點傷害。<br />本回合內技能牌的費用降低<Mana />。",
+    "UpgradedDescription": "造成 {{Damage}} 點傷害。<br />本回合內所有卡牌的費用降低<Mana />。"
   },
   "XingMoney": {
     "Name": "光輝寶槍",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>退治</h>時，獲得 <Value1 /> 點<Money />。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>退治</h>時，獲得 {{Value1}} 點<Money />。"
   },
   "SanaeSummonGod": {
     "Name": "召請建御名方神",
-    "Description": "兩回合後的回合開始時：獲得 <Value1 /> 點<h>火力</h>和<h>靈力</h>。",
-    "UpgradedDescription": "下回合開始時：獲得 <Value1 /> 點<h>火力</h>和<h>靈力</h>。",
-    "Description_1.6.1": "獲得 <Value2 /> 點<h>神恩</h>。<br />兩回合後的回合開始時：獲得 <Value1 /> 點<h>火力</h>和<h>靈力</h>。",
-    "UpgradedDescription_1.6.1": "獲得 <Value2 /> 點<h>神恩</h>。<br />下回合開始時：獲得 <Value1 /> 點<h>火力</h>和<h>靈力</h>。"
+    "Description": "兩回合後的回合開始時：獲得 {{Value1}} 點<h>火力</h>和<h>靈力</h>。",
+    "UpgradedDescription": "下回合開始時：獲得 {{Value1}} 點<h>火力</h>和<h>靈力</h>。",
+    "Description_1.6.1": "獲得 {{Value2}} 點<h>神恩</h>。<br />兩回合後的回合開始時：獲得 {{Value1}} 點<h>火力</h>和<h>靈力</h>。",
+    "UpgradedDescription_1.6.1": "獲得 {{Value2}} 點<h>神恩</h>。<br />下回合開始時：獲得 {{Value1}} 點<h>火力</h>和<h>靈力</h>。"
   },
   "PoorAttack": {
     "Name": "陷入貧困",
-    "Description": "失去 <Value1 /> 點<Money />。<br />對目標造成 <Damage /> 點傷害 <Value2 /> 次。"
+    "Description": "失去 {{Value1}} 點<Money />。<br />對目標造成 {{Damage}} 點傷害 {{Value2}} 次。"
   },
   "AliceAttack": {
     "Name": "慘虐之光",
-    "Description": "造成 <Damage /> 點傷害。<br />獲得<Mana />。"
+    "Description": "造成 {{Damage}} 點傷害。<br />獲得<Mana />。"
   },
   "BaitianCard": {
     "Name": "稗田的轉生",
@@ -2298,11 +2182,11 @@
   },
   "YukariBox": {
     "Name": "打開的玉匣",
-    "Description": "<h>占卜</h> <Scry /> ，抽 <Value1 /> 張牌。<br />將棄牌堆洗入抽牌堆，然後重洗抽牌堆。"
+    "Description": "<h>占卜</h> {{Scry}} ，抽 {{Value1}} 張牌。<br />將棄牌堆洗入抽牌堆，然後重洗抽牌堆。"
   },
   "MeilingWater": {
     "Name": "背水陣",
-    "Description": "得到 <Value1 /> 點<h>火力</h>。<br />將抽牌堆中隨機的 <Value2 /> 張攻擊牌移入手中，<h>暫塑</h>為<Mana />。<br /><PlayerName />的回合開始時，失去 <Value1 /> 點生命。"
+    "Description": "得到 {{Value1}} 點<h>火力</h>。<br />將抽牌堆中隨機的 {{Value2}} 張攻擊牌移入手中，<h>暫塑</h>為<Mana />。<br /><PlayerName />的回合開始時，失去 {{Value1}} 點生命。"
   },
   "NueExile": {
     "Name": "平安時代的黑雲",
@@ -2310,28 +2194,28 @@
   },
   "HuiyinRetain": {
     "Name": "一條歸橋",
-    "Description": "從棄牌堆中選擇至多 <Value1 /> 張牌移回手中，<h>保留</h>它們一回合。<br />結束<PlayerName />的回合，進行一個額外的回合。<br /><h>時間有限</h><Mana />。"
+    "Description": "從棄牌堆中選擇至多 {{Value1}} 張牌移回手中，<h>保留</h>它們一回合。<br />結束<PlayerName />的回合，進行一個額外的回合。<br /><h>時間有限</h><Mana />。"
   },
   "JunkoNightmare": {
     "Name": "震顫的冰封噩夢",
-    "Description": "對所有敵人造成 <Damage /> 點傷害 <Value1 /> 次。<br /><h>放逐</h>所有的手牌，將等量的<h>純粹</h>加入手中。",
-    "UpgradedDescription": "選擇至多 <Value2 /> 張手牌免於<h>純粹</h>化。<br />對所有敵人造成 <Damage /> 點傷害 <Value1 /> 次。<br /><h>放逐</h>所有的手牌，將等量的<h>純粹</h>加入手中。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害 {{Value1}} 次。<br /><h>放逐</h>所有的手牌，將等量的<h>純粹</h>加入手中。",
+    "UpgradedDescription": "選擇至多 {{Value2}} 張手牌免於<h>純粹</h>化。<br />對所有敵人造成 {{Damage}} 點傷害 {{Value1}} 次。<br /><h>放逐</h>所有的手牌，將等量的<h>純粹</h>加入手中。"
   },
   "XiaosanReflect": {
     "Name": "反擊彈幕",
-    "Description": "獲得 <Shield /> 點<h>護盾</h>。<br />獲得 <Value1 /> 點<h>反射</h>。"
+    "Description": "獲得 {{Shield}} 點<h>護盾</h>。<br />獲得 {{Value1}} 點<h>反射</h>。"
   },
   "SuikaDraw": {
     "Name": "酒鬼雲集",
-    "Description": "抽牌直到手牌達到 <Value1 /> 張。"
+    "Description": "抽牌直到手牌達到 {{Value1}} 張。"
   },
   "FourFlan": {
     "Name": "四重存在",
-    "Description": "造成 <Damage /> 點傷害。<br />獲得 <Value1 /> 點<h>火力</h>。<br /><h>戰鬥開始時</h>：將 <Value2 /> 張複製洗入抽牌堆中，這些複製<h>暫塑</h>爲<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />獲得 {{Value1}} 點<h>火力</h>。<br /><h>戰鬥開始時</h>：將 {{Value2}} 張複製洗入抽牌堆中，這些複製<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
   },
   "YijiuAttack": {
     "Name": "龍神電光",
-    "Description": "造成 <Damage /> 點傷害。<br />以<SelfName />擊敗一名敵人時，<h>放逐</h><SelfName />，獲得 <Value1 /> 回合<h>天衣無縫</h>。"
+    "Description": "造成 {{Damage}} 點傷害。<br />以<SelfName />擊敗一名敵人時，<h>放逐</h><SelfName />，獲得 {{Value1}} 回合<h>天衣無縫</h>。"
   },
   "ReisenMana": {
     "Name": "幻視調律",
@@ -2339,39 +2223,39 @@
   },
   "BailianMagic": {
     "Name": "魔神復誦",
-    "Description": "本回合內，下 <Value1 /> 張<h>能力</h>牌會打出兩次。"
+    "Description": "本回合內，下 {{Value1}} 張<h>能力</h>牌會打出兩次。"
   },
   "HekaHellRain": {
     "Name": "地獄之雨",
-    "Description": "每打出一張牌，回合結束時對所有敵人造成 <Value1 /> 點傷害。"
+    "Description": "每打出一張牌，回合結束時對所有敵人造成 {{Value1}} 點傷害。"
   },
   "ReisenAttack": {
     "Name": "瘋狂之夢",
-    "Description": "<h>每支付</h><Mana />：對所有敵人造成 <Damage /> 點傷害。"
+    "Description": "<h>每支付</h><Mana />：對所有敵人造成 {{Damage}} 點傷害。"
   },
   "FlanPlayAlone": {
     "Name": "獨自玩耍",
-    "Description": "獲得 <Value1 /> 點<h>暫得火力</h>。<br />棄掉所有的非攻擊牌。"
+    "Description": "獲得 {{Value1}} 點<h>暫得火力</h>。<br />棄掉所有的非攻擊牌。"
   },
   "FangxiangHeal": {
     "Name": "吞噬欲望",
-    "Description": "從棄牌堆裏隨機選擇 <Value1 /> 張牌<h>放逐</h>，每<h>放逐</h>一張牌恢復 <Value2 /> 點生命。"
+    "Description": "從棄牌堆裏隨機選擇 {{Value1}} 張牌<h>放逐</h>，每<h>放逐</h>一張牌恢復 {{Value2}} 點生命。"
   },
   "HehuanAttack": {
     "Name": "深山菜刀狂",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br />抽 <Value2 /> 張牌。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br />抽 {{Value2}} 張牌。"
   },
   "QingeHeal": {
     "Name": "通靈之術",
-    "Description": "獲得 <Value1 /> 點<h>暫得火力</h>。<br />恢復 <Value2 /> 點生命，下回合開始時失去 <Value2 /> 點生命。"
+    "Description": "獲得 {{Value1}} 點<h>暫得火力</h>。<br />恢復 {{Value2}} 點生命，下回合開始時失去 {{Value2}} 點生命。"
   },
   "RinDraw": {
     "Name": "支配怨靈",
-    "Description": "每抽到一張狀態牌，抽 <Value1 /> 張牌。"
+    "Description": "每抽到一張狀態牌，抽 {{Value1}} 張牌。"
   },
   "CloseEyeShoot": {
     "Name": "閉目射擊",
-    "Description": "隨機對敵人造成 <Damage /> 點傷害 <Value1 /> 次。"
+    "Description": "隨機對敵人造成 {{Damage}} 點傷害 {{Value1}} 次。"
   },
   "KongMana": {
     "Name": "爐心融解",
@@ -2379,70 +2263,70 @@
   },
   "Shengyan": {
     "Name": "盛宴",
-    "Description": "造成 <Damage /> 點傷害。<br /><h>退治</h>時，獲得 <Value1 /> 點最大生命值。"
+    "Description": "造成 {{Damage}} 點傷害。<br /><h>退治</h>時，獲得 {{Value1}} 點最大生命值。"
   },
   "ModuoluoFire": {
     "Name": "穢那之火",
-    "Description": "每當一點<ManaP />被支付時，對所有敵人造成 <Value1 /> 點傷害。"
+    "Description": "每當一點<ManaP />被支付時，對所有敵人造成 {{Value1}} 點傷害。"
   },
   "Zhulianshen": {
     "Name": "山神的庇佑",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Value1 /> 層<h>庇護</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Value1}} 層<h>庇護</h>。"
   },
   "LilyChun": {
     "Name": "春天到了！",
-    "Description": "將 <Value1 /> 張隨機一費卡牌加入手中，它們具有<h>放逐</h>、<h>虛無</h>。",
-    "UpgradedDescription": "將 <Value1 /> 張隨機一費卡牌加入手中，它們<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
+    "Description": "將 {{Value1}} 張隨機一費卡牌加入手中，它們具有<h>放逐</h>、<h>虛無</h>。",
+    "UpgradedDescription": "將 {{Value1}} 張隨機一費卡牌加入手中，它們<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
   },
   "XiangziEcho": {
     "Name": "山谷回聲",
-    "Description": "選擇至多 <Value1 /> 張手牌賦予<h>迴響</h>。"
+    "Description": "選擇至多 {{Value1}} 張手牌賦予<h>迴響</h>。"
   },
   "YoumuHybrid": {
     "Name": "半人半靈",
-    "Description": "<h>每支付</h><ManaW />：選擇至多 <Value1 /> 張手牌<h>放逐</h>。<br /><h>每支付</h><ManaG />：獲得 <Value2 /> 層<h>閃避</h>。",
-    "UpgradedDescription": "<h>每支付</h><ManaW />：從手牌、抽牌堆和棄牌堆中選擇至多 <Value1 /> 張牌<h>放逐</h>。<br /><h>每支付</h><ManaG />：獲得 <Value2 /> 層<h>閃避</h>。"
+    "Description": "<h>每支付</h><ManaW />：選擇至多 {{Value1}} 張手牌<h>放逐</h>。<br /><h>每支付</h><ManaG />：獲得 {{Value2}} 層<h>閃避</h>。",
+    "UpgradedDescription": "<h>每支付</h><ManaW />：從手牌、抽牌堆和棄牌堆中選擇至多 {{Value1}} 張牌<h>放逐</h>。<br /><h>每支付</h><ManaG />：獲得 {{Value2}} 層<h>閃避</h>。"
   },
   "YonglinUpgrade": {
     "Name": "仙香玉兔",
-    "Description": "恢復 <Value2 /> 點生命。<br /><PlayerName />的回合開始時，<h>升級</h> <Value1 /> 張隨機的手牌。"
+    "Description": "恢復 {{Value2}} 點生命。<br /><PlayerName />的回合開始時，<h>升級</h> {{Value1}} 張隨機的手牌。"
   },
   "SanaeRice": {
     "Name": "五谷豐登米之浴",
-    "Description": "移除<PlayerName />身上的所有負面狀態。<br />恢復 <Value1 /> 點生命。"
+    "Description": "移除<PlayerName />身上的所有負面狀態。<br />恢復 {{Value1}} 點生命。"
   },
   "SakuraBlade": {
     "Name": "櫻花閃閃",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br />施加 <Value1 /> 層<h>鎖定</h>。<br />獲得 <Value1 /> 層<h>閃避</h>。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br />施加 {{Value1}} 層<h>鎖定</h>。<br />獲得 {{Value1}} 層<h>閃避</h>。"
   },
   "YouxiangWake": {
     "Name": "按時起床",
-    "Description": "獲得 <Shield /> 點<h>護盾</h>。<br />兩回合後的回合開始時：獲得 <Value1 /> 點<h>火力</h>，將抽牌堆中隨機的 <Value2 /> 張攻擊牌移入手中，<h>暫塑</h>為<Mana />。",
-    "UpgradedDescription": "獲得 <Shield /> 點<h>護盾</h>。<br />下回合開始時：獲得 <Value1 /> 點<h>火力</h>，將抽牌堆中隨機的 <Value2 /> 張攻擊牌移入手中，<h>暫塑</h>為<Mana />。"
+    "Description": "獲得 {{Shield}} 點<h>護盾</h>。<br />兩回合後的回合開始時：獲得 {{Value1}} 點<h>火力</h>，將抽牌堆中隨機的 {{Value2}} 張攻擊牌移入手中，<h>暫塑</h>為<Mana />。",
+    "UpgradedDescription": "獲得 {{Shield}} 點<h>護盾</h>。<br />下回合開始時：獲得 {{Value1}} 點<h>火力</h>，將抽牌堆中隨機的 {{Value2}} 張攻擊牌移入手中，<h>暫塑</h>為<Mana />。"
   },
   "LongArm": {
     "Name": "延展手臂",
-    "Description": "造成 <Damage /> 點傷害。<br />如果打出<SelfName />前手牌數量不少於 <Value1 /> 張，獲得<Mana />。"
+    "Description": "造成 {{Damage}} 點傷害。<br />如果打出<SelfName />前手牌數量不少於 {{Value1}} 張，獲得<Mana />。"
   },
   "HatateShot": {
     "Name": "全景拍攝",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />每一點剩餘的法力，提高 <Value1 /> 點<h>格擋</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />每一點剩餘的法力，提高 {{Value1}} 點<h>格擋</h>。"
   },
   "ZoufangWater": {
     "Name": "諏訪清流",
-    "Description": "造成 <Damage /> 點傷害 <Value1 /> 次。<br />每打出一張<h>能力</h>牌，傷害提高 <Value2 /> 點。"
+    "Description": "造成 {{Damage}} 點傷害 {{Value1}} 次。<br />每打出一張<h>能力</h>牌，傷害提高 {{Value2}} 點。"
   },
   "MeilingRain": {
     "Name": "極彩沛雨",
-    "Description": "對所有敵人造成 <Damage /> 點傷害 <AttackTimes /> 次。<br /><h>每支付</h><Mana />：額外造成一次傷害。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害 {{AttackTimes}} 次。<br /><h>每支付</h><Mana />：額外造成一次傷害。"
   },
   "RuowujiCard": {
     "Name": "逆鱗的驚濤",
-    "Description": "對所有敵人造成 <Damage /> 點傷害，施加 <Value1 /> 層<h>溺水</h>。<br /><h>溺水</h>無法疊加。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害，施加 {{Value1}} 層<h>溺水</h>。<br /><h>溺水</h>無法疊加。"
   },
   "SkyWater": {
     "Name": "天水的奇蹟",
-    "Description": "獲得 <Shield /> 點<h>護盾</h>。<br />將手牌抽至上限。"
+    "Description": "獲得 {{Shield}} 點<h>護盾</h>。<br />將手牌抽至上限。"
   },
   "LifeGame": {
     "Name": "生命遊戲",
@@ -2451,73 +2335,73 @@
   },
   "PoisonTeaParty": {
     "Name": "可疑的茶會",
-    "Description": "<PlayerName />恢復 <Value1 /> 點生命，受到 <Value1 /> 層<h>中毒</h>。<br />施加 <Value2 /> 層<h>中毒</h>。"
+    "Description": "<PlayerName />恢復 {{Value1}} 點生命，受到 {{Value1}} 層<h>中毒</h>。<br />施加 {{Value2}} 層<h>中毒</h>。"
   },
   "LigeluCard": {
     "Name": "熒光之夜",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />獲得 <Value1 /> 點<Power />。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />獲得 {{Value1}} 點<Power />。"
   },
   "PaluxiCurse": {
     "Name": "丑時參拜",
-    "Description": "造成 <Damage /> 點傷害。<br />施加 <Value1 /> 回合<h>虛弱</h>及<h>易傷</h>。<br />將一張隨機的<h>厄運</h>洗入棄牌堆（不會進入牌庫）。"
+    "Description": "造成 {{Damage}} 點傷害。<br />施加 {{Value1}} 回合<h>虛弱</h>及<h>易傷</h>。<br />將一張隨機的<h>厄運</h>洗入棄牌堆（不會進入牌庫）。"
   },
   "BlackPoison": {
     "Name": "黑暗演舞",
-    "Description": "<PlayerName />每次攻擊造成未被阻擋的傷害時，施加 <Value1 /> 層<h>中毒</h>。"
+    "Description": "<PlayerName />每次攻擊造成未被阻擋的傷害時，施加 {{Value1}} 層<h>中毒</h>。"
   },
   "KisumeAttack": {
     "Name": "釣瓶落之怪",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br />造成 <Damage /> 點傷害。<br />如果<SelfName />是本回合打出的第一張牌，施加 <Value1 /> 層<h>鎖定</h>。"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br />造成 {{Damage}} 點傷害。<br />如果<SelfName />是本回合打出的第一張牌，施加 {{Value1}} 層<h>鎖定</h>。"
   },
   "MedicineGarden": {
     "Name": "鈴蘭花園",
-    "Description": "為所有敵人恢復 <Value1 /> 點生命。<br />對所有敵人施加 <Value1 /> 層<h>中毒</h>。"
+    "Description": "為所有敵人恢復 {{Value1}} 點生命。<br />對所有敵人施加 {{Value1}} 層<h>中毒</h>。"
   },
   "ZoufangSnake": {
     "Name": "土著神崇拜",
-    "Description": "失去 <Value1 /> 點生命。<br />從 <Value2 /> 張隨機的中立稀有<h>能力</h>牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />。"
+    "Description": "失去 {{Value1}} 點生命。<br />從 {{Value2}} 張隨機的中立稀有<h>能力</h>牌中選擇一張加入手中，它<h>暫塑</h>為<Mana />。"
   },
   "YachieDefend": {
     "Name": "龜甲地獄",
-    "Description": "阻擋<PlayerName />的下 <Value1 /> 次生命損失。<br />如果傷害來源是敵人，還會將傷害反彈給對方。"
+    "Description": "阻擋<PlayerName />的下 {{Value1}} 次生命損失。<br />如果傷害來源是敵人，還會將傷害反彈給對方。"
   },
   "JingyeGraze": {
     "Name": "紛亂的落葉",
-    "Description": "獲得 <Value1 /> 層<h>閃避</h>。<br />獲得<h>閃避</h>層數 <Value2 /> 倍的<h>暫得火力</h>。"
+    "Description": "獲得 {{Value1}} 層<h>閃避</h>。<br />獲得<h>閃避</h>層數 {{Value2}} 倍的<h>暫得火力</h>。"
   },
   "FangxiangAttack": {
     "Name": "劇毒抹消",
-    "Description": "如果目標已經<h>中毒</h>，對目標造成 <Damage /> 點傷害 <Value2 /> 次。<br />否則施加 <Value1 /> 層<h>中毒</h>。"
+    "Description": "如果目標已經<h>中毒</h>，對目標造成 {{Damage}} 點傷害 {{Value2}} 次。<br />否則施加 {{Value1}} 層<h>中毒</h>。"
   },
   "MeilingAbility": {
     "Name": "烈虹真拳",
-    "Description": "<PlayerName />獲得雙倍的<h>火力</h>及<h>暫得火力</h>。<br />獲得 <Value1 /> 點<h>火力</h>。"
+    "Description": "<PlayerName />獲得雙倍的<h>火力</h>及<h>暫得火力</h>。<br />獲得 {{Value1}} 點<h>火力</h>。"
   },
   "LimaoAttack": {
     "Name": "月下的腹鼓舞",
-    "Description": "對所有敵人造成 <Damage /> 點傷害，獲得<Mana />。<br /><h>成長</h>：額外獲得<Mana />。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害，獲得<Mana />。<br /><h>成長</h>：額外獲得<Mana />。"
   },
   "TodayYesterday": {
     "Name": "今昔幻想鄉",
-    "Description": "<PlayerName /><h>閃避</h>傷害時，獲得 <Value1 /> 點<h>火力</h>。<br />獲得 <Value2 /> 層<h>閃避</h>。"
+    "Description": "<PlayerName /><h>閃避</h>傷害時，獲得 {{Value1}} 點<h>火力</h>。<br />獲得 {{Value2}} 層<h>閃避</h>。"
   },
   "AyaExtraTurn": {
     "Name": "「幻想風靡」",
-    "Description": "結束<PlayerName />的回合，進行一個額外的回合。<br />下一回合開始時，獲得 <Value1 /> 層<h>閃避</h>。<br /><h>時間有限</h><Mana />。",
-    "Description_1.7.0": "獲得 <Value1 /> 層<h>閃避</h>。<br />結束<PlayerName />的回合，進行一個額外的回合。<br /><h>時間有限</h><Mana />。"
+    "Description": "結束<PlayerName />的回合，進行一個額外的回合。<br />下一回合開始時，獲得 {{Value1}} 層<h>閃避</h>。<br /><h>時間有限</h><Mana />。",
+    "Description_1.7.0": "獲得 {{Value1}} 層<h>閃避</h>。<br />結束<PlayerName />的回合，進行一個額外的回合。<br /><h>時間有限</h><Mana />。"
   },
   "AyaWindGirl": {
     "Name": "風神少女",
-    "Description": "獲得 <Value1 /> 層<h>風神少女</h>。"
+    "Description": "獲得 {{Value1}} 層<h>風神少女</h>。"
   },
   "PatchouliLibrary": {
     "Name": "不動的大圖書館",
-    "Description": "獲得<Mana />。<br />從 <Value1 /> 張隨機的稀有牌中選擇一張加入手中，它具有<h>放逐</h>、<h>虛無</h>。",
-    "UpgradedDescription": "獲得<Mana />。<br />從 <Value1 /> 張隨機的稀有牌及 <Value2 /> 張隨機的罕見牌中選擇一張加入手中，它具有<h>放逐</h>、<h>虛無</h>。"
+    "Description": "獲得<Mana />。<br />從 {{Value1}} 張隨機的稀有牌中選擇一張加入手中，它具有<h>放逐</h>、<h>虛無</h>。",
+    "UpgradedDescription": "獲得<Mana />。<br />從 {{Value1}} 張隨機的稀有牌及 {{Value2}} 張隨機的罕見牌中選擇一張加入手中，它具有<h>放逐</h>、<h>虛無</h>。"
   },
   "SanaeRestart": {
     "Name": "海水分開之日",
-    "Description": "選擇任意張手牌，與棄牌堆一起洗入抽牌堆，重洗抽牌堆。<br />抽 <Value1 /> 張牌。<br />獲得<Mana />。"
+    "Description": "選擇任意張手牌，與棄牌堆一起洗入抽牌堆，重洗抽牌堆。<br />抽 {{Value1}} 張牌。<br />獲得<Mana />。"
   },
   "JinziDoppelganger": {
     "Name": "世紀的二重身超人",
@@ -2525,17 +2409,17 @@
   },
   "JinziSuperExtraTurn": {
     "Name": "世紀的二重身超人",
-    "Description": "<PlayerName />的<h>自然回合</h>結束時，進行一個額外的回合。<br />這一回合開始時不會失去<h>格擋</h>和<h>閃避</h>，只能打出 <Value1 /> 張牌。"
+    "Description": "<PlayerName />的<h>自然回合</h>結束時，進行一個額外的回合。<br />這一回合開始時不會失去<h>格擋</h>和<h>閃避</h>，只能打出 {{Value1}} 張牌。"
   },
   "AnimalSpirit": {
     "Name": "地獄的畜生道",
-    "Description": "使其它手牌被動物靈附身，獲得一種隨機效果：<br /><hr>狼</hr>：賦予<h>迴響</h>；<hg>獺</hg>：賦予<h>填充</h>；<hp>鷹</hp>：<h>暫塑</h>爲<Mana />。",
-    "UpgradedDescription": "抽 <Value1 /> 張牌。<br />使其它手牌被動物靈附身，獲得一種隨機效果：<br /><hr>狼</hr>：賦予<h>迴響</h>；<hg>獺</hg>：賦予<h>填充</h>；<hp>鷹</hp>：<h>暫塑</h>爲<Mana />。"
+    "Description": "使其它手牌被動物靈附身，獲得一種隨機效果：<br /><hr>狼</hr>：賦予<h>迴響</h>；<hg>獺</hg>：賦予<h>填充</h>；<hp>鷹</hp>：<h>暫塑</h>為<Mana />。",
+    "UpgradedDescription": "抽 {{Value1}} 張牌。<br />使其它手牌被動物靈附身，獲得一種隨機效果：<br /><hr>狼</hr>：賦予<h>迴響</h>；<hg>獺</hg>：賦予<h>填充</h>；<hp>鷹</hp>：<h>暫塑</h>為<Mana />。"
   },
   "PrismriverAll": {
     "Name": "合葬「棱鏡協奏曲」",
     "Description": "獲得<Mana />。<br />本場戰鬥中，<PlayerName />獲得的所有法力都轉化為<h>彩色</h>。<br />將<h>折射日光</h>、<h>寂靜月光</h>及<h>璀璨星光</h>洗入棄牌堆。",
-    "UpgradedDescription": "獲得<Mana />。<br />抽 <Value1 /> 張牌。<br />本場戰鬥中，<PlayerName />獲得的所有法力都轉化為<h>彩色</h>。<br />將<h>折射日光</h>、<h>寂靜月光</h>及<h>璀璨星光</h>洗入棄牌堆。"
+    "UpgradedDescription": "獲得<Mana />。<br />抽 {{Value1}} 張牌。<br />本場戰鬥中，<PlayerName />獲得的所有法力都轉化為<h>彩色</h>。<br />將<h>折射日光</h>、<h>寂靜月光</h>及<h>璀璨星光</h>洗入棄牌堆。"
   },
   "ZhenmiaowanAbility": {
     "Name": "小槌的魔力",
@@ -2543,13 +2427,13 @@
   },
   "HuiyeSuperExtraTurn": {
     "Name": "「永夜返」",
-    "Description": "<PlayerName />的<h>自然回合</h>結束時，進行一個額外的回合。<br />這一回合開始時不會失去<h>格擋</h>和<h>閃避</h>，只能打出 <Value1 /> 張牌。",
-    "Description_1.7.0": "<PlayerName />的<h>自然回合</h>結束時，進行一個額外的回合。<br />這一回合開始時不會失去<h>格擋</h>，只能打出 <Value1 /> 張牌。"
+    "Description": "<PlayerName />的<h>自然回合</h>結束時，進行一個額外的回合。<br />這一回合開始時不會失去<h>格擋</h>和<h>閃避</h>，只能打出 {{Value1}} 張牌。",
+    "Description_1.7.0": "<PlayerName />的<h>自然回合</h>結束時，進行一個額外的回合。<br />這一回合開始時不會失去<h>格擋</h>，只能打出 {{Value1}} 張牌。"
   },
   "ModuoluoSeasons": {
     "Name": "暴走的季節",
     "Description": "將隨機的<h>水花</h>、<h>火焰</h>和<h>盛夏之花</h>加入手中，直到手牌上限。",
-    "UpgradedDescription": "獲得 <Value1 /> 點<h>火力</h>。<br />將隨機的<h>水花</h>、<h>火焰</h>和<h>盛夏之花</h>加入手中，直到手牌上限。"
+    "UpgradedDescription": "獲得 {{Value1}} 點<h>火力</h>。<br />將隨機的<h>水花</h>、<h>火焰</h>和<h>盛夏之花</h>加入手中，直到手牌上限。"
   },
   "YukariFriend": {
     "Name": "幻想的境界八雲紫",
@@ -2564,87 +2448,87 @@
   },
   "ToolDraw": {
     "Name": "補給包",
-    "Description": "抽 <Value1 /> 張牌。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "抽 {{Value1}} 張牌。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolHeal": {
     "Name": "罐頭食物",
-    "Description": "恢復 <Value1 /> 點生命。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "恢復 {{Value1}} 點生命。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolWeak": {
     "Name": "閃光燈",
-    "Description": "施加 <Value1 /> 回合<h>虛弱</h>。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "施加 {{Value1}} 回合<h>虛弱</h>。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolVulnerable": {
     "Name": "發電節拍器",
-    "Description": "施加 <Value1 /> 回合<h>易傷</h>。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "施加 {{Value1}} 回合<h>易傷</h>。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolAttack": {
     "Name": "水槍",
-    "Description": "造成 <Damage /> 點攻擊傷害。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "造成 {{Damage}} 點攻擊傷害。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolBlock": {
     "Name": "防暴盾",
-    "Description": "獲得 <Block /> 點<h>格擋</h>。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "獲得 {{Block}} 點<h>格擋</h>。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolAmulet": {
     "Name": "一次性護符",
-    "Description": "獲得 <Value1 /> 層<h>護身符</h>。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "獲得 {{Value1}} 層<h>護身符</h>。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolMana": {
     "Name": "能量飲品",
-    "Description": "獲得<Mana />。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "獲得<Mana />。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolMicai": {
     "Name": "光學迷彩服",
-    "Description": "獲得 <Value1 /> 回合<h>光學迷彩</h>。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "獲得 {{Value1}} 回合<h>光學迷彩</h>。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolUpgrade": {
     "Name": "軟盤",
-    "Description": "<h>升級</h>所有手牌，直到本場戰鬥結束。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "<h>升級</h>所有手牌，直到本場戰鬥結束。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolFirstAid": {
     "Name": "急救箱",
-    "Description": "移除<PlayerName />身上的所有負面狀態。<br />恢復 <Value1 /> 點生命。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "移除<PlayerName />身上的所有負面狀態。<br />恢復 {{Value1}} 點生命。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolExile": {
     "Name": "智能清掃機",
-    "Description": "選擇任意張手牌<h>放逐</h>。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "選擇任意張手牌<h>放逐</h>。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolInvincible": {
     "Name": "龍宮羽衣",
-    "Description": "獲得 <Value1 /> 回合<h>天衣無縫</h>。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "獲得 {{Value1}} 回合<h>天衣無縫</h>。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolMaxHp": {
     "Name": "香脆青瓜",
-    "Description": "獲得 <Value1 /> 點最大生命值。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "獲得 {{Value1}} 點最大生命值。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolDroneBlock": {
     "Name": "機械核心",
-    "Description": "獲得 <Value1 /> 層<h>防禦矩陣</h>。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "獲得 {{Value1}} 層<h>防禦矩陣</h>。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "ToolRandomTool": {
     "Name": "戰術對講機",
-    "Description": "從 <Value1 /> 張隨機的<h>道具牌</h>中選擇一張加入手中。<br />它被標記為<h>複製品</h>，使用次數為一。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "從 {{Value1}} 張隨機的<h>道具牌</h>中選擇一張加入手中。<br />它被標記為<h>複製品</h>，使用次數為一。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "VampireShoot1": {
     "Name": "使魔的射擊",
-    "Description": "造成 <Damage /> 點傷害。<br />恢復 <Value1 /> 點生命。"
+    "Description": "造成 {{Damage}} 點傷害。<br />恢復 {{Value1}} 點生命。"
   },
   "VampireShoot2": {
     "Name": "使魔的紅雨",
-    "Description": "造成 <Damage /> 點傷害。<br />恢復 <Value1 /> 點生命。"
+    "Description": "造成 {{Damage}} 點傷害。<br />恢復 {{Value1}} 點生命。"
   },
   "WanderingSoul": {
     "Name": "彷徨的靈魂",
-    "Description": "獲得 <Value1 /> 回合<h>天衣無縫</h>。<br />這張牌還沒有實際進入遊戲。<br />請期待遊戲更新。"
+    "Description": "獲得 {{Value1}} 回合<h>天衣無縫</h>。<br />這張牌還沒有實際進入遊戲。<br />請期待遊戲更新。"
   },
   "RabbitFoot": {
     "Name": "幸運兔腳",
-    "Description": "戰鬥結束時，如果<SelfName />沒有被<h>放逐</h>，獲得 <Value1 /> 點<Money />。"
+    "Description": "戰鬥結束時，如果<SelfName />沒有被<h>放逐</h>，獲得 {{Value1}} 點<Money />。"
   },
   "GainTreasure": {
     "Name": "招財進寶",
-    "Description": "獲得 <Value1 /> 點<Money />。"
+    "Description": "獲得 {{Value1}} 點<Money />。"
   },
   "MoonPurify": {
     "Name": "除穢",
@@ -2658,98 +2542,94 @@
   },
   "LilyoftheValley": {
     "Name": "鈴鈴",
-    "Description": "獲得<Mana />。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "獲得<Mana />。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "NewsPositive": {
     "Name": "正面報導",
-    "Description": "獲得 <Value1 /> 點<Power />。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "獲得 {{Value1}} 點<Power />。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "NewsNegative": {
     "Name": "負面報導",
-    "Description": "失去 <Value1 /> 點<Power />。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "失去 {{Value1}} 點<Power />。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "NewsEntertainment": {
     "Name": "娛樂新聞",
-    "Description": "將手牌抽至上限。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "將手牌抽至上限。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "NewsTidbit": {
     "Name": "花邊新聞",
-    "Description": "受到 <Value1 /> 層<h>鎖定</h>。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "受到 {{Value1}} 層<h>鎖定</h>。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "WolfFur": {
     "Name": "狼毛",
-    "Description": "<h>消耗品【<DeckCounter />】</h>"
+    "Description": "<h>消耗品【{{DeckCounter}}】</h>"
   },
   "EmpCard": {
     "Name": "電磁脈衝裝置",
-    "Description": "造成 <Damage /> 點攻擊傷害。<br />如果目標是<h>無人機</h>，它 <Value1 /> 回合無法行動。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "造成 {{Damage}} 點攻擊傷害。<br />如果目標是<h>無人機</h>，它 {{Value1}} 回合無法行動。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "LarvaCure": {
     "Name": "解毒劑",
-    "Description": "移除<PlayerName />身上的<h>中毒</h>。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "移除<PlayerName />身上的<h>中毒</h>。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "MoonTipsBag": {
     "Name": "對月錦囊",
-    "Description": "從 <Value1 /> 條<hc>對月錦囊妙計</hc>中選擇一項。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "從 {{Value1}} 條<hc>對月錦囊妙計</hc>中選擇一項。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "MoonTipsAttack": {
     "Name": "補充彈幕",
-    "Description": "將 <Value1 /> 張<h>射擊</h>洗入抽牌堆中，它們具有<h>填充</h>。"
+    "Description": "將 {{Value1}} 張<h>射擊</h>洗入抽牌堆中，它們具有<h>填充</h>。"
   },
   "MoonTipsDefense": {
     "Name": "強化結界",
-    "Description": "獲得 <Value1 /> 點<h>護盾</h>。"
+    "Description": "獲得 {{Value1}} 點<h>護盾</h>。"
   },
   "MoonTipsHeal": {
     "Name": "醫治傷痛",
-    "Description": "恢復 <Value1 /> 點生命。"
+    "Description": "恢復 {{Value1}} 點生命。"
   },
   "QiannianShenqiCard": {
     "Name": "我的回合",
-    "Description": "在抽牌達到<he>金字塔形狀的積木</he>的上限後，還能以失去 <Value1 /> 點生命爲代價繼續抽牌，直到本場戰鬥結束。<br /><h>消耗品【<DeckCounter />】</h>"
+    "Description": "在抽牌達到<he>金字塔形狀的積木</he>的上限後，還能以失去 {{Value1}} 點生命為代價繼續抽牌，直到本場戰鬥結束。<br /><h>消耗品【{{DeckCounter}}】</h>"
   },
   "MeilingLianhua": {
     "Name": "極彩「彩光亂舞」",
-    "Description": "對所有敵人造成 <Damage /> 點傷害。<br />獲得 <Value1 /> 點<h>火力</h>。"
+    "Description": "對所有敵人造成 {{Damage}} 點傷害。<br />獲得 {{Value1}} 點<h>火力</h>。"
   },
   "AyaNews": {
     "Name": "《文文新聞》",
-    "Description": "對隨機敵人造成 <Damage /> 點傷害。"
+    "Description": "對隨機敵人造成 {{Damage}} 點傷害。"
   },
   "HatateNews": {
     "Name": "《花果子念報》"
   },
   "AyaNewsReimuSp": {
     "Name": "《文文新聞》靈夢特刊",
-    "Description": "<h>回合結束時</h>：失去 <Value1 /> 點<h>靈力</h>。"
+    "Description": "<h>回合結束時</h>：失去 {{Value1}} 點<h>靈力</h>。"
   },
   "AyaNewsMarisaSp": {
     "Name": "《文文新聞》魔理沙特刊",
-    "Description": "<h>回合結束時</h>：失去 <Value1 /> 點<h>靈力</h>。"
+    "Description": "<h>回合結束時</h>：失去 {{Value1}} 點<h>靈力</h>。"
   },
   "AyaNewsSakuyaSp": {
     "Name": "《文文新聞》咲夜特刊",
-    "Description": "<h>回合結束時</h>：失去 <Value1 /> 點<h>靈力</h>。"
+    "Description": "<h>回合結束時</h>：失去 {{Value1}} 點<h>靈力</h>。"
   },
   "AyaNewsCirnoSp": {
     "Name": "《文文新聞》琪露諾特刊",
-    "Description": "<h>回合結束時</h>：失去 <Value1 /> 點<h>靈力</h>。"
+    "Description": "<h>回合結束時</h>：失去 {{Value1}} 點<h>靈力</h>。"
   },
   "AyaNewsKoishiSp": {
     "Name": "《文文新聞》戀特刊",
-    "Description": "<h>回合結束時</h>：失去 <Value1 /> 點<h>靈力</h>。"
-  },
-  "AyaNewsAliceSp": {
-    "Name": "《文文新聞》愛麗絲特刊",
-    "Description": "<h>回合結束時</h>：失去 <Value1 /> 點<h>靈力</h>。"
+    "Description": "<h>回合結束時</h>：失去 {{Value1}} 點<h>靈力</h>。"
   },
   "Riguang": {
     "Name": "折射日光",
-    "Description": "<h>回合結束時</h>：受到 <Value1 /> 點傷害。"
+    "Description": "<h>回合結束時</h>：受到 {{Value1}} 點傷害。"
   },
   "Yueguang": {
     "Name": "寂靜月光",
-    "Description": "<h>抽取時</h>：失去 <Value1 /> 點隨機的法力。"
+    "Description": "<h>抽取時</h>：失去 {{Value1}} 點隨機的法力。"
   },
   "Xingguang": {
     "Name": "璀璨星光"
@@ -2759,7 +2639,7 @@
   },
   "CirnoFreeze": {
     "Name": "法力凍結",
-    "Description": "如果手中有<SelfName />，所有手牌費用增加<Mana />。<br />打出卡牌承受 <FreezeTimes /> 次費用增加後<h>放逐</h><SelfName />。"
+    "Description": "如果手中有<SelfName />，所有手牌費用增加<Mana />。<br />打出卡牌承受 {{FreezeTimes}} 次費用增加後<h>放逐</h><SelfName />。"
   },
   "KoishiDiscard": {
     "Name": "無意識的遺忘",
@@ -2772,7 +2652,7 @@
   },
   "BlackResidue": {
     "Name": "黑暗殘留",
-    "Description": "<h>回合結束時</h>：失去 <Value1 /> 點生命。"
+    "Description": "<h>回合結束時</h>：失去 {{Value1}} 點生命。"
   },
   "SakuyaLock": {
     "Name": "時間封鎖",
@@ -2780,47 +2660,47 @@
   },
   "Wushuai": {
     "Name": "凌冽劍光",
-    "Description": "<h>抽取時</h>：受到 <Value1 /> 層<h>鎖定</h>，然後<h>放逐</h><SelfName />。"
+    "Description": "<h>抽取時</h>：受到 {{Value1}} 層<h>鎖定</h>，然後<h>放逐</h><SelfName />。"
   },
   "Payment": {
     "Name": "轉帳",
-    "Description": "支付 <MoneyCost /> 點<Money />。<br /><color=#b7646b>詐騙兔子</color>直接離開戰鬥。"
+    "Description": "支付 {{MoneyCost}} 點<Money />。<br /><heFraudRabbit>詐騙兔子</heFraudRabbit>直接離開戰鬥。"
   },
   "LoveLetter": {
     "Name": "情書",
-    "Description": "送給<color=#eab8bf>戀愛怨靈少女</color>，她會高興。"
+    "Description": "送給<heLoveGirl>戀愛怨靈少女</heLoveGirl>，她會高興。"
   },
   "Lunatic": {
     "Name": "瘋狂",
-    "Description": "<PlayerName />的回合結束時，如果手牌、抽牌堆及棄牌堆中的<SelfName />超過 <Value1 /> 張，<h>放逐</h>它們，<PlayerName /> 失去<Value2 /> 點生命。"
+    "Description": "<PlayerName />的回合結束時，如果手牌、抽牌堆及棄牌堆中的<SelfName />超過 {{Value1}} 張，<h>放逐</h>它們，<PlayerName /> 失去{{Value2}} 點生命。"
   },
   "Chunguang": {
     "Name": "純粹的光芒",
-    "Description": "<h>抽取時</h>：<h>純化</h> <Value1 /> 。"
+    "Description": "<h>抽取時</h>：<h>純化</h> {{Value1}} 。"
   },
   "Bribery": {
     "Name": "賄賂",
-    "Description": "支付 <MoneyCost /> 點<Money />。<br /><color=#4f6e97>飯綱丸龍</color>會放水。"
+    "Description": "支付 {{MoneyCost}} 點<Money />。<br /><heLong>飯綱丸龍</heLong>會放水。"
   },
   "Nightmare": {
     "Name": "噩夢",
-    "Description": "手牌、抽牌堆及棄牌堆中總計有 <Value1 /> 張<SelfName />時，<h>放逐</h>它們，<PlayerName />立刻失敗，無法避免。"
+    "Description": "手牌、抽牌堆及棄牌堆中總計有 {{Value1}} 張<SelfName />時，<h>放逐</h>它們，<PlayerName />立刻失敗，無法避免。"
   },
   "NightMana1": {
     "Name": "月黑風高：子時",
-    "Description": "如果手中有<SelfName />，所有手牌費用增加<Mana />。<br />打出卡牌承受 <FreezeTimes /> 次費用增加後<h>放逐</h><SelfName />。"
+    "Description": "如果手中有<SelfName />，所有手牌費用增加<Mana />。<br />打出卡牌承受 {{FreezeTimes}} 次費用增加後<h>放逐</h><SelfName />。"
   },
   "NightMana2": {
     "Name": "月黑風高：丑時",
-    "Description": "如果手中有<SelfName />，所有手牌費用增加<Mana />。<br />打出卡牌承受 <FreezeTimes /> 次費用增加後<h>放逐</h><SelfName />。"
+    "Description": "如果手中有<SelfName />，所有手牌費用增加<Mana />。<br />打出卡牌承受 {{FreezeTimes}} 次費用增加後<h>放逐</h><SelfName />。"
   },
   "NightMana3": {
     "Name": "月黑風高：寅時",
-    "Description": "如果手中有<SelfName />，所有手牌費用增加<Mana />。<br />打出卡牌承受 <FreezeTimes /> 次費用增加後<h>放逐</h><SelfName />。"
+    "Description": "如果手中有<SelfName />，所有手牌費用增加<Mana />。<br />打出卡牌承受 {{FreezeTimes}} 次費用增加後<h>放逐</h><SelfName />。"
   },
   "NightMana4": {
     "Name": "月黑風高：卯時",
-    "Description": "如果手中有<SelfName />，所有手牌費用增加<Mana />。<br />打出卡牌承受 <FreezeTimes /> 次費用增加後<h>放逐</h><SelfName />。"
+    "Description": "如果手中有<SelfName />，所有手牌費用增加<Mana />。<br />打出卡牌承受 {{FreezeTimes}} 次費用增加後<h>放逐</h><SelfName />。"
   },
   "Regret": {
     "Name": "遺憾"
@@ -2833,109 +2713,53 @@
   },
   "XiaosanJingxia": {
     "Name": "驚嚇",
-    "Description": "<h>回合結束時</h>：受到 <Value1 /> 回合<h>虛弱</h>。"
+    "Description": "<h>回合結束時</h>：受到 {{Value1}} 回合<h>虛弱</h>。"
   },
   "MarisaForget": {
     "Name": "遺忘",
-    "Description": "<h>回合結束時</h>：受到 <Value1 /> 回合<h>脆弱</h>。"
+    "Description": "<h>回合結束時</h>：受到 {{Value1}} 回合<h>脆弱</h>。"
   },
   "Yuebiao": {
     "Name": "表之月",
-    "Description": "<h>抽取時</h>：<h>純化</h> <Value1 /> 。"
+    "Description": "<h>抽取時</h>：<h>純化</h> {{Value1}} 。"
   },
   "BuyPeace": {
     "Name": "破財消災",
-    "Description": "<h>回合結束時</h>：失去 <Value1 /> 點<Money />，獲得 <Value2 /> 點生命。"
+    "Description": "<h>回合結束時</h>：失去 {{Value1}} 點<Money />，獲得 {{Value2}} 點生命。"
   },
   "SweetPoison": {
     "Name": "甜蜜之毒",
-    "Description": "<h>回合結束時</h>：受到 <Value1 /> 層<h>中毒</h>。"
+    "Description": "<h>回合結束時</h>：受到 {{Value1}} 層<h>中毒</h>。"
   },
   "Pressure": {
     "Name": "無形的壓力",
-    "Description": "<h>回合結束時</h>：失去 <Value1 /> 點<Power />。"
+    "Description": "<h>回合結束時</h>：失去 {{Value1}} 點<Power />。"
   },
   "Misfortune": {
     "Name": "不幸",
-    "Description": "<h>回合結束時</h>：每持有 100 點<Money />，便失去 <Value1 /> 點生命。"
+    "Description": "<h>回合結束時</h>：每持有 100 點<Money />，便失去 {{Value1}} 點生命。"
   },
   "YuyukoMisfortune": {
     "Name": "餓靈附身",
-    "Description": "<h>手牌中</h>：每當<PlayerName />打出一張牌，失去 <Value1 /> 點生命。"
+    "Description": "<h>手牌中</h>：每當<PlayerName />打出一張牌，失去 {{Value1}} 點生命。"
   },
   "Drunk": {
     "Name": "醉酒",
-    "Description": "<h>手牌中</h>：本回合只能打出 <Value1 /> 張牌。"
+    "Description": "<h>手牌中</h>：本回合只能打出 {{Value1}} 張牌。"
   },
   "Zhukeling": {
     "Name": "逐客令"
   },
   "Psychedelic": {
     "Name": "迷幻",
-    "Description": "<h>回合結束時</h>：失去 <Value1 /> 點生命，獲得 <Value2 /> 點<Power />。"
+    "Description": "<h>回合結束時</h>：失去 {{Value1}} 點生命，獲得 {{Value2}} 點<Power />。"
   },
   "FanzhuanChongdong": {
     "Name": "反轉衝動",
-    "Description": "<h>回合結束時</h>：如果本回合沒有恢復過生命，便失去 <Value1 /> 點生命。"
-  },
-  "FakeCard": {
-    "Name": "竹取物語（偽）",
-    "Description": "這張卡牌是在EA版本中，代表將來會完成的卡牌。"
+    "Description": "<h>回合結束時</h>：如果本回合沒有恢復過生命，便失去 {{Value1}} 點生命。"
   },
   "HistoryCard": {
     "Name": "曆史卡牌",
-    "Description": "這張卡牌在當前版本已經被移除。<br />卡牌 Id: <CardId />"
-  },
-  "FlanBlack": {
-    "Name": "魔化",
-    "Description": "這張牌還沒有準備好。<br />請期待遊戲更新。"
-  },
-  "ShenziWake": {
-    "Name": "聖人復甦",
-    "Description": "從 <Value1 /> 張隨機的卡牌中選擇一張加入手中，這些卡牌的原始費用總數為 X+1 。<br />它<h>暫塑</h>為<Mana />，具有<h>放逐</h>、<h>虛無</h>。"
-  },
-  "AttackX": {
-    "Name": "目標死亡後繼續攻擊",
-    "Description": "<h>每支付</h><Mana />：造成 <Damage /> 點傷害。<br />目標被擊敗而攻擊次數仍有剩餘時，以另一個隨機敵人為目標繼續攻擊。"
-  },
-  "DebugExileDrawDiscard": {
-    "Name": "放逐抽牌棄牌堆",
-    "Description": "測試卡牌：放逐全部抽牌棄牌堆。"
-  },
-  "DebugAddRandomCards": {
-    "Name": "添加隨機卡牌",
-    "Description": "測試卡牌：添加隨機卡牌到抽牌棄牌堆，各 <Value1 /> 張。"
-  },
-  "DebugAddRandomCardsSlow": {
-    "Name": "添加隨機卡牌（慢）",
-    "Description": "測試卡牌：慢慢地添加隨機卡牌到抽牌棄牌堆，各 <Value1 /> 張。"
-  },
-  "DebugAddRandomCardsToExile": {
-    "Name": "添加隨機卡牌到放逐",
-    "Description": "測試卡牌：添加隨機 <Value1 /> 張卡牌放逐區。"
-  },
-  "DebugAddRandomCardsToExileSlow": {
-    "Name": "添加隨機卡牌到放逐（慢）",
-    "Description": "測試卡牌：慢慢地添加隨機 <Value1 /> 張卡牌到放逐區。"
-  },
-  "DebugAddDeckCards": {
-    "Name": "向牌庫添加卡牌",
-    "Description": "測試卡牌：添加 <Value1 /> 張隨機的卡牌到牌庫。"
-  },
-  "DebugAddHandCards": {
-    "Name": "放逐所有手牌然後添加卡牌",
-    "Description": "測試卡牌：放逐所有手牌，然後添加 <Value1 /> 張隨機的卡牌到手中。"
-  },
-  "DebugRemoveHand": {
-    "Name": "移除手牌",
-    "Description": "測試卡牌：選擇任意張手牌，將它們移出戰鬥。"
-  },
-  "DebugRemoveAllHandWhenDraw": {
-    "Name": "抽取時移除所有手牌",
-    "Description": "測試卡牌：抽取時，將所有手牌移出戰鬥（包括自身）。"
-  },
-  "DebugUpgradeAllZone": {
-    "Name": "升級各堆卡牌",
-    "Description": "測試卡牌：升級各堆卡牌中的前 <Value1 /> 張可升級卡牌。"
+    "Description": "這張卡牌在當前版本已經被移除。"
   }
 }

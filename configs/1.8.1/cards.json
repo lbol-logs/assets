@@ -6137,6 +6137,21 @@
       "Keywords": "Forbidden"
     }
   },
+  "QingeDraw": {
+    "Rarity": "Uncommon",
+    "Type": "Defense",
+    "Colors": "U",
+    "IsXCost": false,
+    "0": {
+      "Cost": "1U",
+      "Block": 8,
+      "Value1": 4
+    },
+    "1": {
+      "Block": 12,
+      "Value1": 5
+    }
+  },
   "HatateDiscard": {
     "Rarity": "Uncommon",
     "Type": "Skill",
@@ -6152,21 +6167,6 @@
       "Cost": 1,
       "Value1": 2,
       "Mana": "UUPP"
-    }
-  },
-  "QingeDraw": {
-    "Rarity": "Uncommon",
-    "Type": "Defense",
-    "Colors": "U",
-    "IsXCost": false,
-    "0": {
-      "Cost": "1U",
-      "Block": 8,
-      "Value1": 4
-    },
-    "1": {
-      "Block": 12,
-      "Value1": 5
     }
   },
   "HuiyinMoreDraw": {
@@ -9334,7 +9334,8 @@
     "0": {
       "Cost": 1,
       "Mana": 1,
-      "Keywords": "Forbidden"
+      "Keywords": "Forbidden",
+      "FreezeTimes": 1
     }
   },
   "KoishiDiscard": {

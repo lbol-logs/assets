@@ -17,7 +17,7 @@
   },
   "Start50": {
     "Name": "虹色主宰",
-    "Description": "以 <Value1 /> 張隨機的卡牌開始遊戲。<br />回合開始時，一點隨機的法力轉化為<Mana />。"
+    "Description": "以 {{Value1}} 張隨機的卡牌開始遊戲。<br />回合開始時，一點隨機的法力轉化為<Mana />。"
   },
   "NoRareCard": {
     "Name": "凡庸之樂",
@@ -25,19 +25,19 @@
   },
   "FastMana": {
     "Name": "先手致勝",
-    "Description": "戰鬥開始後，所有卡牌的費用減少<Mana />；<br /><PlayerName />每經過 <Value1 /> 個回合，所有卡牌的費用增加<Mana />。"
+    "Description": "戰鬥開始後，所有卡牌的費用減少<Mana />；<br /><PlayerName />每經過 {{Value1}} 個回合，所有卡牌的費用增加<Mana />。"
   },
   "SlowMana": {
     "Name": "超凡入聖",
-    "Description": "戰鬥開始時，非普通的牌費用增加<Mana />；<br />非普通的牌被打出後，費用隨機減少 <Value1 /> 點，直到戰鬥結束。"
+    "Description": "戰鬥開始時，非普通的牌費用增加<Mana />；<br />非普通的牌被打出後，費用隨機減少 {{Value1}} 點，直到戰鬥結束。"
   },
   "ExtraTurn": {
     "Name": "時空紊亂",
-    "Description": "戰鬥開始後，<PlayerName />每經過 <Value1 /> 個回合，將一張<h>重塑</h>為<Mana />的<h>膨脹空間</h>加入手中。"
+    "Description": "戰鬥開始後，<PlayerName />每經過 {{Value1}} 個回合，將一張<h>重塑</h>為<Mana />的<h>膨脹空間</h>加入手中。"
   },
   "Capital": {
     "Name": "資本積累",
-    "Description": "回合結束時，每有 <Value1 /><Money />，失去 <Value2 /> 點生命值。<br />戰鬥結束時，獲得現有<Money />的 <Value3 />% 。"
+    "Description": "回合結束時，每有 {{Value1}}<Money />，失去 {{Value2}} 點生命值。<br />戰鬥結束時，獲得現有<Money />的 {{Value3}}% 。"
   },
   "AllCharacterCards": {
     "Name": "通感通意",
@@ -45,7 +45,7 @@
   },
   "FourCards": {
     "Name": "四重存在",
-    "Description": "獎勵及商店卡牌進入牌庫時，如果它是普通/罕見牌，將它的 <Value1 />/<Value2 /> 張複製加入牌庫。"
+    "Description": "獎勵及商店卡牌進入牌庫時，如果它是普通/罕見牌，將它的 {{Value1}}/{{Value2}} 張複製加入牌庫。"
   },
   "DefensePhilosophy": {
     "Name": "幻繭之夢",
@@ -53,15 +53,15 @@
   },
   "HpToPower": {
     "Name": "沸血之舞",
-    "Description": "<PlayerName />每失去一點生命值，獲得 <Value1 /> 點<Power />。<br />使用符卡時，<PlayerName />失去 <Value2 /> 點最大生命值。"
+    "Description": "<PlayerName />每失去一點生命值，獲得 {{Value1}} 點<Power />。<br />使用符卡時，<PlayerName />失去 {{Value2}} 點最大生命值。"
   },
   "QuickAct1": {
     "Name": "電光石火",
-    "Description": "每一幕的第一節內，遭遇的敵人失去一半生命值。<br />每一幕開始時，<PlayerName />失去當前生命值的 <Value1 />%。"
+    "Description": "每一幕的第一節內，遭遇的敵人失去一半生命值。<br />每一幕開始時，<PlayerName />失去當前生命值的 {{Value1}}%。"
   },
   "CatchGoblin": {
     "Name": "福星高照",
-    "Description": "戰鬥開始時，一個隨機敵人受到的傷害減少 33%，擊敗後掉落 50<Money />，持續 <Value1 /> 回合。"
+    "Description": "戰鬥開始時，一個隨機敵人受到的傷害減少 33%，擊敗後掉落 50<Money />，持續 {{Value1}} 回合。"
   },
   "StartEthereal": {
     "Name": "大夢初醒",

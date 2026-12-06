@@ -3,103 +3,104 @@
     "It": "它",
     "It_other": "它们"
   },
+
   "TempFirepower": {
     "Name": "暂得火力",
-    "Description": "在一回合内，获得 <Level /> 点火力。<br />火力提高攻击造成的伤害。"
+    "Description": "在一回合内，获得 {{Level}} 点火力。<br />火力提高攻击造成的伤害。"
   },
   "Firepower": {
     "Name": "火力",
-    "Description": "获得 <Level /> 点火力。<br />火力提高攻击造成的伤害。"
+    "Description": "获得 {{Level}} 点火力。<br />火力提高攻击造成的伤害。"
   },
   "TempFirepowerNegative": {
     "Name": "暂失火力",
-    "Description": "在一回合内，失去 <Level /> 点火力。<br />火力提高攻击造成的伤害。"
+    "Description": "在一回合内，失去 {{Level}} 点火力。<br />火力提高攻击造成的伤害。"
   },
   "FirepowerNegative": {
     "Name": "失去火力",
-    "Description": "失去 <Level /> 点火力。<br />火力提高攻击造成的伤害。"
+    "Description": "失去 {{Level}} 点火力。<br />火力提高攻击造成的伤害。"
   },
   "TempSpirit": {
     "Name": "暂得灵力",
-    "Description": "在一回合内，获得 <Level /> 点灵力。<br />灵力提高使用牌所获得的<h>格挡</h>、<h>护盾</h>。"
+    "Description": "在一回合内，获得 {{Level}} 点灵力。<br />灵力提高使用牌所获得的<h>格挡</h>、<h>护盾</h>。"
   },
   "Spirit": {
     "Name": "灵力",
-    "Description": "获得 <Level /> 点灵力。<br />灵力提高使用牌所获得的<h>格挡</h>、<h>护盾</h>。"
+    "Description": "获得 {{Level}} 点灵力。<br />灵力提高使用牌所获得的<h>格挡</h>、<h>护盾</h>。"
   },
   "TempSpiritNegative": {
     "Name": "暂失灵力",
-    "Description": "在一回合内，失去 <Level /> 点灵力。<br />灵力提高使用牌所获得的<h>格挡</h>、<h>护盾</h>。"
+    "Description": "在一回合内，失去 {{Level}} 点灵力。<br />灵力提高使用牌所获得的<h>格挡</h>、<h>护盾</h>。"
   },
   "SpiritNegative": {
     "Name": "失去灵力",
-    "Description": "失去 <Level /> 点灵力。<br />灵力提高使用牌所获得的<h>格挡</h>、<h>护盾</h>。"
+    "Description": "失去 {{Level}} 点灵力。<br />灵力提高使用牌所获得的<h>格挡</h>、<h>护盾</h>。"
   },
   "TempControl": {
     "Name": "暂得操控力",
-    "Description": "在一回合内，获得 <Level /> 点操控力。<br />操控力提高部分人偶的效果。"
+    "Description": "在一回合内，获得 {{Level}} 点操控力。<br />操控力提高部分人偶的效果。"
   },
   "Control": {
     "Name": "操控力",
-    "Description": "获得 <Level /> 点操控力。<br />操控力提高部分人偶的效果。"
+    "Description": "获得 {{Level}} 点操控力。<br />操控力提高部分人偶的效果。"
   },
   "TempControlNegative": {
     "Name": "暂失操控力",
-    "Description": "在一回合内，失去 <Level /> 点操控力。<br />操控力提高部分人偶的效果。"
+    "Description": "在一回合内，失去 {{Level}} 点操控力。<br />操控力提高部分人偶的效果。"
   },
   "ControlNegative": {
     "Name": "失去操控力",
-    "Description": "失去 <Level /> 点操控力。<br />操控力提高部分人偶的效果。"
+    "Description": "失去 {{Level}} 点操控力。<br />操控力提高部分人偶的效果。"
   },
   "Fragil": {
     "Name": "脆弱",
-    "Description": "<PlayerName />通过打出牌获得<h>格挡</h>和<h>护盾</h>降低 <Value />%，剩余 <Duration /> 回合。"
+    "Description": "<PlayerName />通过打出牌获得<h>格挡</h>和<h>护盾</h>降低 {{Value}}%，剩余 {{Duration}} 回合。"
   },
   "Weak": {
     "Name": "虚弱",
-    "Description": "<OwnerName />攻击造成的伤害降低 <Value />%，剩余 <Duration /> 回合。"
+    "Description": "<OwnerName />攻击造成的伤害降低 {{Value}}%，剩余 {{Duration}} 回合。"
   },
   "Vulnerable": {
     "Name": "易伤",
-    "Description": "<OwnerName />受到攻击的伤害增加 <Value />%，剩余 <Duration /> 回合。"
+    "Description": "<OwnerName />受到攻击的伤害增加 {{Value}}%，剩余 {{Duration}} 回合。"
   },
   "EnemyVulnerable": {
     "Name": "即将施加易伤",
-    "Description": "所有敌人行动完毕后，对<PlayerName />施加 <Level /> 回合<h>易伤</h>。"
+    "Description": "所有敌人行动完毕后，对<PlayerName />施加 {{Level}} 回合<h>易伤</h>。"
   },
   "LockedOn": {
     "Name": "锁定",
-    "Description": "<OwnerName />受到的攻击伤害增加 <Level /> 点。<br />回合开始时降低 1 层。"
+    "Description": "<OwnerName />受到的攻击伤害增加 {{Level}} 点。<br />回合开始时降低 1 层。"
   },
   "EnemyLockedOn": {
     "Name": "即将施加锁定",
-    "Description": "所有敌人行动完毕后，对<PlayerName />施加 <Level /> 层<h>锁定</h>。"
+    "Description": "所有敌人行动完毕后，对<PlayerName />施加 {{Level}} 层<h>锁定</h>。"
   },
   "Graze": {
     "Name": "闪避",
-    "Description": "<OwnerName />受到的攻击伤害降至 0 ，剩余 <Level /> 次。<br />受到攻击或回合开始时降低 1 层。",
-    "Description_1.7.0": "<OwnerName />受到的攻击伤害降至 0 ，剩余 <Level /> 次。<br />受到攻击或<h>自然回合</h>开始时失去 1 层。"
+    "Description": "<OwnerName />受到的攻击伤害降至 0 ，剩余 {{Level}} 次。<br />受到攻击或回合开始时降低 1 层。",
+    "Description_1.7.0": "<OwnerName />受到的攻击伤害降至 0 ，剩余 {{Level}} 次。<br />受到攻击或<h>自然回合</h>开始时失去 1 层。"
   },
   "ExtraTurn": {
     "Name": "额外回合",
-    "Description": "<OwnerName />的回合结束后，进行额外的回合，剩余 <Level /> 次。"
+    "Description": "<OwnerName />的回合结束后，进行额外的回合，剩余 {{Level}} 次。"
   },
   "SuperExtraTurn": {
     "Name": "「永夜返」",
-    "Description": "<PlayerName />的<h>自然回合</h>结束时，进行一个额外的回合。<br />这一回合开始时不会失去<h>格挡</h>和<h>闪避</h>，只能打出 <Level /> 张牌。",
-    "Description_1.7.0": "<PlayerName />的<h>自然回合</h>结束时，进行一个额外的回合。<br />这一回合开始时不会失去<h>格挡</h>，只能打出 <Level /> 张牌。"
+    "Description": "<PlayerName />的<h>自然回合</h>结束时，进行一个额外的回合。<br />这一回合开始时不会失去<h>格挡</h>和<h>闪避</h>，只能打出 {{Level}} 张牌。",
+    "Description_1.7.0": "<PlayerName />的<h>自然回合</h>结束时，进行一个额外的回合。<br />这一回合开始时不会失去<h>格挡</h>，只能打出 {{Level}} 张牌。"
   },
   "LimitedDamage": {
     "Name": "道具的解放者",
-    "Description": "<OwnerName />每回合只能受到 <Limit /> 点伤害，剩余 <Count /> 点。"
+    "Description": "<OwnerName />每回合只能受到 {{Limit}} 点伤害，剩余 {{Count}} 点。"
   },
   "BossAct": {
     "Name": "转阶段",
-    "Description": "<OwnerName />受到 <Count /> 点伤害后立刻进行一次行动，不会结束<PlayerName />的回合。"
+    "Description": "<OwnerName />受到 {{Count}} 点伤害后立刻进行一次行动，不会结束<PlayerName />的回合。"
   },
   "Invincible": {
     "Name": "天衣无缝",
-    "Description": "<OwnerName />受到的伤害不会超过 1 ，剩余 <Duration /> 回合。"
+    "Description": "<OwnerName />受到的伤害不会超过 1 ，剩余 {{Duration}} 回合。"
   },
   "InvincibleEternal": {
     "Name": "天衣无缝",
@@ -107,36 +108,36 @@
   },
   "TurnStartDontLoseBlock": {
     "Name": "保留格挡",
-    "Description": "<OwnerName />的回合开始时，不会失去<h>格挡</h>，剩余 <Level /> 次。"
+    "Description": "<OwnerName />的回合开始时，不会失去<h>格挡</h>，剩余 {{Level}} 次。"
   },
   "WindGirl": {
     "Name": "风神少女",
-    "Description": "<OwnerName />的回合结束时，将<h>闪避</h>补充至 <Level /> 层。"
+    "Description": "<OwnerName />的回合结束时，将<h>闪避</h>补充至 {{Level}} 层。"
   },
   "Amulet": {
     "Name": "护身符",
-    "Description": "抵挡 <Level /> 次负面效果。"
+    "Description": "抵挡 {{Level}} 次负面效果。"
   },
   "AmuletForCard": {
     "Name": "庇护",
-    "Description": "抵挡接下来受到的 <Level /> 张状态牌（将$t(subjects.It, { 'count': {{Level}} })<h>放逐</h>）。"
+    "Description": "抵挡接下来受到的 {{Level}} 张状态牌（将$t(subjects.It, { 'count': {{Level}} })<h>放逐</h>）。"
   },
   "Electric": {
     "Name": "带电",
-    "Description": "受到攻击伤害时，对攻击者造成 <Level /> 点伤害。"
+    "Description": "受到攻击伤害时，对攻击者造成 {{Level}} 点伤害。"
   },
   "TempElectric": {
     "Name": "带电",
-    "Description": "受到攻击伤害时，对攻击者造成 <Level /> 点伤害。<br /><OwnerName />的下回合开始时移除本效果。",
-    "Description_1.7.0": "受到攻击伤害时，对攻击者造成 <Level /> 点伤害。<br /><OwnerName />的下个<h>自然回合</h>开始时移除本效果。"
+    "Description": "受到攻击伤害时，对攻击者造成 {{Level}} 点伤害。<br /><OwnerName />的下回合开始时移除本效果。",
+    "Description_1.7.0": "受到攻击伤害时，对攻击者造成 {{Level}} 点伤害。<br /><OwnerName />的下个<h>自然回合</h>开始时移除本效果。"
   },
   "Reflect": {
     "Name": "反射",
-    "Description": "受到攻击时，对攻击者造成 <Level /> 点伤害，然后移除本效果。"
+    "Description": "受到攻击时，对攻击者造成 {{Level}} 点伤害，然后移除本效果。"
   },
   "NextAttackUp": {
     "Name": "攻击伤害提高",
-    "Description": "下一张<h>攻击牌</h>的伤害提高 <Level /> 点。"
+    "Description": "下一张<h>攻击牌</h>的伤害提高 {{Level}} 点。"
   },
   "ManaFreezed": {
     "Name": "法力冻结",
@@ -144,19 +145,19 @@
   },
   "NextTurnLoseHp": {
     "Name": "下回合失去生命",
-    "Description": "<OwnerName />的下个回合开始时，失去 <Level /> 点生命。"
+    "Description": "<OwnerName />的下个回合开始时，失去 {{Level}} 点生命。"
   },
   "NextTurnGainBlock": {
     "Name": "下回合获得格挡",
-    "Description": "<OwnerName />的下个回合开始时，获得 <Level /> 点<h>格挡</h>。"
+    "Description": "<OwnerName />的下个回合开始时，获得 {{Level}} 点<h>格挡</h>。"
   },
   "NextTurnGainShield": {
     "Name": "下回合获得护盾",
-    "Description": "<OwnerName />的下个回合开始时，获得 <Level /> 点<h>护盾</h>。"
+    "Description": "<OwnerName />的下个回合开始时，获得 {{Level}} 点<h>护盾</h>。"
   },
   "NextTurnGainGraze": {
     "Name": "下回合获得闪避",
-    "Description": "<OwnerName />的下个回合开始时，获得 <Level /> 层<h>闪避</h>。"
+    "Description": "<OwnerName />的下个回合开始时，获得 {{Level}} 层<h>闪避</h>。"
   },
   "CantDrawThisTurn": {
     "Name": "无法抽牌",
@@ -168,15 +169,15 @@
   },
   "GuangxueMicai": {
     "Name": "光学迷彩",
-    "Description": "<OwnerName />受到的攻击伤害降低一半，剩余 <Duration /> 回合。"
+    "Description": "<OwnerName />受到的攻击伤害降低一半，剩余 {{Duration}} 回合。"
   },
   "DroneBlock": {
     "Name": "防御矩阵",
-    "Description": "<OwnerName />回合结束时，获得 <Level /> 点<h>格挡</h>。"
+    "Description": "<OwnerName />回合结束时，获得 {{Level}} 点<h>格挡</h>。"
   },
   "Drowning": {
     "Name": "溺水",
-    "Description": "<OwnerName />的回合结束时，受到 <Level /> 点伤害。"
+    "Description": "<OwnerName />的回合结束时，受到 {{Level}} 点伤害。"
   },
   "Vampire": {
     "Name": "吸血鬼",
@@ -184,11 +185,11 @@
   },
   "Poison": {
     "Name": "中毒",
-    "Description": "<OwnerName />的回合开始时，失去 <Level /> 点生命并降低一层<h>中毒</h>。"
+    "Description": "<OwnerName />的回合开始时，失去 {{Level}} 点生命并降低一层<h>中毒</h>。"
   },
   "MaoyuBlock": {
     "Name": "毛茸茸",
-    "Description": "<OwnerName />被攻击后获得 <Level /> 点<h>格挡</h>。"
+    "Description": "<OwnerName />被攻击后获得 {{Level}} 点<h>格挡</h>。"
   },
   "Servant": {
     "Name": "使魔",
@@ -196,43 +197,43 @@
   },
   "DeathExplodeNotCount": {
     "Name": "死亡弹幕",
-    "Description": "<OwnerName />被击败时对<PlayerName />造成 <Level /> 点攻击伤害。<br />主动引爆时伤害翻倍。"
+    "Description": "<OwnerName />被击败时对<PlayerName />造成 {{Level}} 点攻击伤害。<br />主动引爆时伤害翻倍。"
   },
   "DeathExplodeCount": {
     "Name": "死亡弹幕",
-    "Description": "<OwnerName />被击败时对<PlayerName />造成 <Level /> 点攻击伤害。<br /><Count /> 回合后主动引爆，伤害翻倍。"
+    "Description": "<OwnerName />被击败时对<PlayerName />造成 {{Level}} 点攻击伤害。<br />{{Count}} 回合后主动引爆，伤害翻倍。"
   },
   "DeathVulnerable": {
     "Name": "疾病缠身",
-    "Description": "<OwnerName />被击败时对<PlayerName />施加 <Level /> 回合<h>易伤</h>。"
+    "Description": "<OwnerName />被击败时对<PlayerName />施加 {{Level}} 回合<h>易伤</h>。"
   },
   "LoveGirlDamageReduce": {
     "Name": "留恋尘世",
-    "Description": "<OwnerName />还有未尽的心愿，她受到的所有伤害降低 <Rate />% 。"
+    "Description": "<OwnerName />还有未尽的心愿，她受到的所有伤害降低 {{Rate}}% 。"
   },
   "LoveGirlDamageIncrease": {
     "Name": "芳心荡漾",
-    "Description": "<OwnerName />的心愿已经满足了，她受到的所有伤害提高 <Rate />% 。"
+    "Description": "<OwnerName />的心愿已经满足了，她受到的所有伤害提高 {{Rate}}% 。"
   },
   "PhoneBillSe": {
     "Name": "电话费",
-    "Description": "<OwnerName />打电话时收取<PlayerName /> <Level /> 点<Money />。<br />被击败时额外掉落 <Count /> 点<Money />。"
+    "Description": "<OwnerName />打电话时收取<PlayerName /> {{Level}} 点<Money />。<br />被击败时额外掉落 {{Count}} 点<Money />。"
   },
   "FoxCharm": {
     "Name": "妖狐魅惑",
-    "Description": "一回合只能打出 <Limit /> 张牌，剩余 <Count /> 张。<br />击败妖狐移除本效果。"
+    "Description": "一回合只能打出 {{Limit}} 张牌，剩余 {{Count}} 张。<br />击败妖狐移除本效果。"
   },
   "DeathPoison": {
     "Name": "死亡剧毒",
-    "Description": "<OwnerName />被击败时对<PlayerName />施加 <Level /> 层<h>中毒</h>。"
+    "Description": "<OwnerName />被击败时对<PlayerName />施加 {{Level}} 层<h>中毒</h>。"
   },
   "AbsorbPower": {
     "Name": "红玉之力",
-    "Description": "<OwnerName />的回合结束时获得 <Level /> 点<h>火力</h>。"
+    "Description": "<OwnerName />的回合结束时获得 {{Level}} 点<h>火力</h>。"
   },
   "AbsorbSpirit": {
     "Name": "蓝玉之力",
-    "Description": "<OwnerName />的回合结束时获得 <Level /> 点<h>灵力</h>。"
+    "Description": "<OwnerName />的回合结束时获得 {{Level}} 点<h>灵力</h>。"
   },
   "Lunatic": {
     "Name": "疯狂",
@@ -252,15 +253,15 @@
   },
   "RinSummon": {
     "Name": "怨灵复活",
-    "Description": "<OwnerName />下一次能复活 <Level /> 个怨灵。<br />每 <Limit /> 回合自动恢复一层。"
+    "Description": "<OwnerName />下一次能复活 {{Level}} 个怨灵。<br />每 {{Limit}} 回合自动恢复一层。"
   },
   "RinAura": {
     "Name": "地狱灼热",
-    "Description": "<OwnerName />召唤出来的怨灵，死亡弹幕伤害提高 <Level /> 点。"
+    "Description": "<OwnerName />召唤出来的怨灵，死亡弹幕伤害提高 {{Level}} 点。"
   },
   "Fengyin": {
     "Name": "封印",
-    "Description": "<PlayerName />无法打出攻击牌，剩余 <Duration /> 回合。"
+    "Description": "<PlayerName />无法打出攻击牌，剩余 {{Duration}} 回合。"
   },
   "FirepowerIsJustice": {
     "Name": "火力就是正义！",
@@ -268,15 +269,15 @@
   },
   "PrivateSquare": {
     "Name": "银之封锁",
-    "Description": "每打出 <Limit /> 张卡牌，<OwnerName />就会对<PlayerName />造成 <Level /> 点攻击伤害。<br />剩余 <Count /> 张。"
+    "Description": "每打出 {{Limit}} 张卡牌，<OwnerName />就会对<PlayerName />造成 {{Level}} 点攻击伤害。<br />剩余 {{Count}} 张。"
   },
   "EnemyDayaojing": {
     "Name": "大妖精的支持",
-    "Description": "<OwnerName />的回合结束时，恢复 <Level /> 点生命。"
+    "Description": "<OwnerName />的回合结束时，恢复 {{Level}} 点生命。"
   },
   "EnemyLarva": {
     "Name": "拉尔瓦的振翅",
-    "Description": "<PlayerName />对<OwnerName />造成攻击伤害时，受到 <Level /> 层<h>中毒</h>。"
+    "Description": "<PlayerName />对<OwnerName />造成攻击伤害时，受到 {{Level}} 层<h>中毒</h>。"
   },
   "EnemyLily": {
     "Name": "莉莉白的报春",
@@ -284,7 +285,7 @@
   },
   "EnemyMaid": {
     "Name": "小霞的清扫",
-    "Description": "<OwnerName />的回合结束时，对<PlayerName />造成 <Level /> 点伤害。"
+    "Description": "<OwnerName />的回合结束时，对<PlayerName />造成 {{Level}} 点伤害。"
   },
   "KoishiUnknown": {
     "Name": "难以捉摸",
@@ -292,11 +293,11 @@
   },
   "ShenlingGold": {
     "Name": "富贵之赐",
-    "Description": "<OwnerName />被击败时掉落 <Level /> 点<Money />。"
+    "Description": "<OwnerName />被击败时掉落 {{Level}} 点<Money />。"
   },
   "ShenlingHp": {
     "Name": "优雅之赐",
-    "Description": "<OwnerName />被击败时，<PlayerName />的最大生命值提高 <Level /> 点。"
+    "Description": "<OwnerName />被击败时，<PlayerName />的最大生命值提高 {{Level}} 点。"
   },
   "Appliance": {
     "Name": "家用电器",
@@ -304,23 +305,23 @@
   },
   "Emi": {
     "Name": "电磁干扰",
-    "Description": "<OwnerName />无法行动，剩余 <Duration /> 回合。"
+    "Description": "<OwnerName />无法行动，剩余 {{Duration}} 回合。"
   },
   "TurnStartPurify": {
     "Name": "消毒完毕",
-    "Description": "<PlayerName />的回合开始时，<h>纯化</h> <Level /> 。<br />回合结束时移除本效果。"
+    "Description": "<PlayerName />的回合开始时，<h>纯化</h> {{Level}} 。<br />回合结束时移除本效果。"
   },
   "RockHard": {
     "Name": "硬！",
-    "Description": "<OwnerName />受到的未被阻挡的攻击伤害，降低 <Level /> 点。"
+    "Description": "<OwnerName />受到的未被阻挡的攻击伤害，降低 {{Level}} 点。"
   },
   "RockHardAura": {
     "Name": "要石庇护",
-    "Description": "<OwnerName />处于要石的庇护之下，受到的未被阻挡攻击的伤害降低 <Level /> 点。"
+    "Description": "<OwnerName />处于要石的庇护之下，受到的未被阻挡攻击的伤害降低 {{Level}} 点。"
   },
   "LouguanJianSe": {
     "Name": "楼观剑",
-    "Description": "<OwnerName />进行攻击后，对目标施加 <Level /> 层<h>锁定</h>。"
+    "Description": "<OwnerName />进行攻击后，对目标施加 {{Level}} 层<h>锁定</h>。"
   },
   "KokoroXi": {
     "Name": "喜",
@@ -328,15 +329,15 @@
   },
   "KokoroNu": {
     "Name": "怒",
-    "Description": "<OwnerName />行动后所有敌人获得 <Level /> 点<h>火力</h>。（已经发生）"
+    "Description": "<OwnerName />行动后所有敌人获得 {{Level}} 点<h>火力</h>。（已经发生）"
   },
   "KokoroYou": {
     "Name": "忧",
-    "Description": "<OwnerName />行动后对<PlayerName />施加 <Level /> 回合<h>虚弱</h>。（已经发生）"
+    "Description": "<OwnerName />行动后对<PlayerName />施加 {{Level}} 回合<h>虚弱</h>。（已经发生）"
   },
   "KokoroRenzhen": {
     "Name": "认真",
-    "Description": "<OwnerName />行动后清空<h>黑暗情绪</h>，每一点对<PlayerName />造成 <Level /> 点直接伤害。（已经发生）"
+    "Description": "<OwnerName />行动后清空<h>黑暗情绪</h>，每一点对<PlayerName />造成 {{Level}} 点直接伤害。（已经发生）"
   },
   "KokoroDarkPower": {
     "Name": "黑暗情绪聚集",
@@ -349,12 +350,12 @@
   },
   "LongEscape": {
     "Name": "放水",
-    "Description": "<OwnerName />会在生命值低于 <Level /> 时离开战斗。",
-    "Description_1.7.0": "<OwnerName />会在生命值低于 <Level /> 时离开战斗；<br />被击败时额外掉落 <Level /> 点<Money />。"
+    "Description": "<OwnerName />会在生命值低于 {{Level}} 时离开战斗。",
+    "Description_1.7.0": "<OwnerName />会在生命值低于 {{Level}} 时离开战斗；<br />被击败时额外掉落 {{Level}} 点<Money />。"
   },
   "FlatPeach": {
     "Name": "仙桃",
-    "Description": "<OwnerName />受到伤害时，恢复 <Level /> 点生命。"
+    "Description": "<OwnerName />受到伤害时，恢复 {{Level}} 点生命。"
   },
   "EnemyEnergy": {
     "Name": "能量",
@@ -366,23 +367,23 @@
   },
   "YuyukoDeath": {
     "Name": "生者必灭",
-    "Description": "<OwnerName />的回合结束时，失去 <Level /> 点生命。<br /><OwnerName />无法恢复生命。"
+    "Description": "<OwnerName />的回合结束时，失去 {{Level}} 点生命。<br /><OwnerName />无法恢复生命。"
   },
   "FastAttack": {
     "Name": "唯快不破",
-    "Description": "每回合使用第一张牌后，<OwnerName />就会对<PlayerName />造成 <Level /> 点<h>攻击</h>伤害。"
+    "Description": "每回合使用第一张牌后，<OwnerName />就会对<PlayerName />造成 {{Level}} 点<h>攻击</h>伤害。"
   },
   "PowerByDefense": {
     "Name": "无坚不摧",
-    "Description": "每打出一张防御牌，<OwnerName />获得 <Level /> 点<h>火力</h>。"
+    "Description": "每打出一张防御牌，<OwnerName />获得 {{Level}} 点<h>火力</h>。"
   },
   "PurifyModule": {
     "Name": "净化模组",
-    "Description": "<OwnerName />的攻击命中时，<h>净化</h>下回合的法力 <Level /> 点。"
+    "Description": "<OwnerName />的攻击命中时，<h>净化</h>下回合的法力 {{Level}} 点。"
   },
   "LightingModule": {
     "Name": "闪光模组",
-    "Description": "<OwnerName />的攻击命中时，将 <Level /> 张<h>璀璨星光</h>洗入抽牌堆。"
+    "Description": "<OwnerName />的攻击命中时，将 {{Level}} 张<h>璀璨星光</h>洗入抽牌堆。"
   },
   "AccuracyModule": {
     "Name": "制导模组",
@@ -390,7 +391,7 @@
   },
   "EnemyTuanzi": {
     "Name": "好吃的团子",
-    "Description": "<OwnerName />的回合结束时，恢复 <Level /> 点生命。"
+    "Description": "<OwnerName />的回合结束时，恢复 {{Level}} 点生命。"
   },
   "LimaoDisguiser": {
     "Name": "变身戏法",
@@ -414,7 +415,7 @@
   },
   "Sleep": {
     "Name": "食梦者",
-    "Description": "<OwnerName />的回合结束时，将<h>护盾</h>补至 <Level /> 点。<br /><Count /> 回合后或受到伤害时醒来。"
+    "Description": "<OwnerName />的回合结束时，将<h>护盾</h>补至 {{Level}} 点。<br />{{Count}} 回合后或受到伤害时醒来。"
   },
   "DreamMaster": {
     "Name": "造梦者",
@@ -426,19 +427,19 @@
   },
   "Curiosity": {
     "Name": "我很好奇！",
-    "Description": "每当<PlayerName />打出一张能力牌，<OwnerName />获得 <Level /> 点<h>火力</h>。"
+    "Description": "每当<PlayerName />打出一张能力牌，<OwnerName />获得 {{Level}} 点<h>火力</h>。"
   },
   "ScarletDestiny": {
     "Name": "绯色命运",
-    "Description": "在一回合内打出 <Limit /> 张牌后，<OwnerName />会强制结束<PlayerName />的回合。<br />剩余 <Count /> 张。"
+    "Description": "在一回合内打出 {{Limit}} 张牌后，<OwnerName />会强制结束<PlayerName />的回合。<br />剩余 {{Count}} 张。"
   },
   "JunkoPurify": {
     "Name": "纯化光耀",
-    "Description": "每当<PlayerName />打出一张牌，<h>纯化</h> <Level /> 。"
+    "Description": "每当<PlayerName />打出一张牌，<h>纯化</h> {{Level}} 。"
   },
   "JunkoLily": {
     "Name": "杀意的百合",
-    "Description": "<h>纯化光耀</h>生效时还会使<PlayerName />失去 <Level /> 点生命。"
+    "Description": "<h>纯化光耀</h>生效时还会使<PlayerName />失去 {{Level}} 点生命。"
   },
   "JunkoColor": {
     "Name": "溢出的瑕秽",
@@ -446,12 +447,12 @@
   },
   "SingleJiandaoSe": {
     "Name": "巨大的单片剪刀",
-    "Description": "每当<PlayerName />打出一张牌，受到 <Level /> 点伤害。"
+    "Description": "每当<PlayerName />打出一张牌，受到 {{Level}} 点伤害。"
   },
   "ShendengSe": {
     "Name": "前端很长的茶壶",
-    "Description": "<OwnerName />的回合结束时，对<PlayerName />施加 <Level /> 回合负面状态。从<h>虚弱</h>、<h>脆弱</h>和<h>易伤</h>中随机。",
-    "Description_1.7.0": "所有敌人行动完毕后，对<PlayerName />施加 <Level /> 回合负面状态。从<h>虚弱</h>、<h>脆弱</h>和<h>易伤</h>中随机。"
+    "Description": "<OwnerName />的回合结束时，对<PlayerName />施加 {{Level}} 回合负面状态。从<h>虚弱</h>、<h>脆弱</h>和<h>易伤</h>中随机。",
+    "Description_1.7.0": "所有敌人行动完毕后，对<PlayerName />施加 {{Level}} 回合负面状态。从<h>虚弱</h>、<h>脆弱</h>和<h>易伤</h>中随机。"
   },
   "HolyGrailSe": {
     "Name": "装饰浮夸的金杯",
@@ -463,16 +464,16 @@
   },
   "MadokaBowSe": {
     "Name": "迸发光芒的长弓",
-    "Description": "<OwnerName />回合结束时，将 <Level /> 张随机的状态牌洗入抽牌堆。",
-    "Description_1.6.0": "<OwnerName />回合结束时，将 <Level /> 张随机的状态牌，一半洗入抽牌堆，一半洗入弃牌堆。"
+    "Description": "<OwnerName />回合结束时，将 {{Level}} 张随机的状态牌洗入抽牌堆。",
+    "Description_1.6.0": "<OwnerName />回合结束时，将 {{Level}} 张随机的状态牌，一半洗入抽牌堆，一半洗入弃牌堆。"
   },
   "QiannianShenqiSe": {
     "Name": "金字塔形状的积木",
-    "Description": "<PlayerName />每回合只能抽 <Limit /> 张牌，剩余 <Count /> 张。"
+    "Description": "<PlayerName />每回合只能抽 {{Limit}} 张牌，剩余 {{Count}} 张。"
   },
   "InfinityGemsSe": {
     "Name": "镶有宝石的手套",
-    "Description": "<OwnerName />的回合开始时，随机<h>放逐</h><PlayerName />一半的卡牌，无论它们在哪里。剩余 <Count /> 次。"
+    "Description": "<OwnerName />的回合开始时，随机<h>放逐</h><PlayerName />一半的卡牌，无论它们在哪里。剩余 {{Count}} 次。"
   },
   "SakuraWandSe": {
     "Name": "长翅膀的钥匙",
@@ -492,60 +493,60 @@
   },
   "FreeFlySe": {
     "Name": "自由飞行",
-    "Description": "<PlayerName />的回合开始时，获得 <Level /> 点<Mana />。"
+    "Description": "<PlayerName />的回合开始时，获得 {{Level}} 点<Mana />。"
   },
   "DoubleLianhuadieSe": {
     "Name": "二色莲花蝶",
-    "Description": "每当<PlayerName />获得<h>格挡</h>或<h>护盾</h>时，对随机一名敌人造成 <Level /> 点伤害。"
+    "Description": "每当<PlayerName />获得<h>格挡</h>或<h>护盾</h>时，对随机一名敌人造成 {{Level}} 点伤害。"
   },
   "DanceAroundLakeSe": {
     "Name": "池边起舞",
-    "Description": "每<h>放逐</h>一张牌，就抽 <Level /> 张牌。"
+    "Description": "每<h>放逐</h>一张牌，就抽 {{Level}} 张牌。"
   },
   "EvilTuiZhiSe": {
     "Name": "妖邪退治",
-    "Description": "下 <Level /> 张攻击牌造成双倍伤害。",
-    "Description_1.6.0": "本回合内，下 <Level /> 张攻击牌会打出两次。"
+    "Description": "下 {{Level}} 张攻击牌造成双倍伤害。",
+    "Description_1.6.0": "本回合内，下 {{Level}} 张攻击牌会打出两次。"
   },
   "YinyangXueyinSe": {
     "Name": "阴阳血印",
-    "Description": "打出<h>阴阳玉</h>后获得 <Level /> 点<h>暂得火力</h>和<h>暂得灵力</h>。"
+    "Description": "打出<h>阴阳玉</h>后获得 {{Level}} 点<h>暂得火力</h>和<h>暂得灵力</h>。"
   },
   "BoliPhantomSe": {
     "Name": "博丽幻影",
-    "Description": "每<h>放逐</h>一张不是<h>封魔针</h>的牌，将 <Level /> 张<h>封魔针</h>加入手中，$t(subjects.It, { 'count': {{Level}} })<h>暂塑</h>为<Mana />。"
+    "Description": "每<h>放逐</h>一张不是<h>封魔针</h>的牌，将 {{Level}} 张<h>封魔针</h>加入手中，$t(subjects.It, { 'count': {{Level}} })<h>暂塑</h>为<Mana />。"
   },
   "TaijiLiangyiSe": {
     "Name": "太极生两仪",
-    "Description": "<PlayerName />的回合开始时，如果手中<h>阴阳玉</h>不足 <Level /> 张，将<h>阴阳玉</h>加入手中直到 <Level /> 张。"
+    "Description": "<PlayerName />的回合开始时，如果手中<h>阴阳玉</h>不足 {{Level}} 张，将<h>阴阳玉</h>加入手中直到 {{Level}} 张。"
   },
   "HuanxiangBlockSe": {
     "Name": "幻想防御",
-    "Description": "每当一张牌被<h>放逐</h>时，<PlayerName />获得 <Level /> 点<h>格挡</h>。"
+    "Description": "每当一张牌被<h>放逐</h>时，<PlayerName />获得 {{Level}} 点<h>格挡</h>。"
   },
   "ReimuFestivalSe": {
     "Name": "神樱之舞",
-    "Description": "<PlayerName />的回合开始时获得 <Level /> 点<h>暂得火力</h>。"
+    "Description": "<PlayerName />的回合开始时获得 {{Level}} 点<h>暂得火力</h>。"
   },
   "ReimuShrineSe": {
     "Name": "博丽庙会",
-    "Description": "<PlayerName />的回合开始时获得 <Level /> 点<h>暂得灵力</h>。"
+    "Description": "<PlayerName />的回合开始时获得 {{Level}} 点<h>暂得灵力</h>。"
   },
   "ReverseJiejieSe": {
     "Name": "逆转结界",
-    "Description": "当<PlayerName />失去一个正面效果时，获得 <Level /> 点<h>护盾</h>。"
+    "Description": "当<PlayerName />失去一个正面效果时，获得 {{Level}} 点<h>护盾</h>。"
   },
   "ReimuFreeAttackSe": {
     "Name": "幻想一重",
-    "Description": "下 <Level /> 张攻击牌费用为<Mana />。"
+    "Description": "下 {{Level}} 张攻击牌费用为<Mana />。"
   },
   "MomentPowerSe": {
     "Name": "刹那亚空穴",
-    "Description": "每当<OwnerName />获得<h>暂得火力</h>和<h>暂得灵力</h>时，其中 <Level /> 点转化为<h>火力</h>和<h>灵力</h>。"
+    "Description": "每当<OwnerName />获得<h>暂得火力</h>和<h>暂得灵力</h>时，其中 {{Level}} 点转化为<h>火力</h>和<h>灵力</h>。"
   },
   "ReimuSilenceSe": {
     "Name": "「梦想封印 寂」",
-    "Description": "抽牌阶段外每抽 <Limit /> 张牌，对所有敌人造成 <Damage /> 点攻击伤害。<br />剩余 <Count /> 张。"
+    "Description": "抽牌阶段外每抽 {{Limit}} 张牌，对所有敌人造成 {{Damage}} 点攻击伤害。<br />剩余 {{Count}} 张。"
   },
   "SenluoJiejieSe": {
     "Name": "森罗结界",
@@ -557,7 +558,7 @@
   },
   "ReimuGraceSe": {
     "Name": "博丽的眷顾",
-    "Description": "<PlayerName />的回合开始时获得 <Level /> 点<h>神恩</h>。"
+    "Description": "<PlayerName />的回合开始时获得 {{Level}} 点<h>神恩</h>。"
   },
   "ReimuEvilTerminatorSe": {
     "Name": "除魔专家",
@@ -565,19 +566,19 @@
   },
   "AutoQumobangSe": {
     "Name": "暴走驱魔棒",
-    "Description": "抽牌阶段多抽 <Level /> 张牌，剩余 <Count /> 回合。"
+    "Description": "抽牌阶段多抽 {{Level}} 张牌，剩余 {{Count}} 回合。"
   },
   "Charging": {
     "Name": "充能",
-    "Description": "<PlayerName />累计 <TriggerLevel /> 层<h>充能</h>时，进入<h>爆发</h>状态。"
+    "Description": "<PlayerName />累计 {{TriggerLevel}} 层<h>充能</h>时，进入<h>爆发</h>状态。"
   },
   "Burst": {
     "Name": "爆发",
-    "Description": "<PlayerName />进入<h>爆发</h>状态时，获得<Mana />。<br />攻击造成 <DamageRate /> 倍伤害。<br />回合结束时离开<h>爆发</h>状态。"
+    "Description": "<PlayerName />进入<h>爆发</h>状态时，获得<Mana />。<br />攻击造成 {{DamageRate}} 倍伤害。<br />回合结束时离开<h>爆发</h>状态。"
   },
   "Concentration": {
     "Name": "专注",
-    "Description": "免费触发卡牌的<h>超载</h>效果，剩余 <Level /> 次。"
+    "Description": "免费触发卡牌的<h>超载</h>效果，剩余 {{Level}} 次。"
   },
   "BurstUpgrade": {
     "Name": "火力全开",
@@ -585,47 +586,47 @@
   },
   "BurstDrawSe": {
     "Name": "速度对决",
-    "Description": "进入<h>爆发</h>时抽 <Level /> 张牌。"
+    "Description": "进入<h>爆发</h>时抽 {{Level}} 张牌。"
   },
   "SolarSystemSe": {
     "Name": "太阳系仪",
-    "Description": "<PlayerName />的回合开始时，获得 <Level /> 层<h>充能</h>。"
+    "Description": "<PlayerName />的回合开始时，获得 {{Level}} 层<h>充能</h>。"
   },
   "ScryBlockSe": {
     "Name": "早有预谋",
-    "Description": "每次<h>占卜</h>时，<PlayerName />获得 <Level /> 点<h>格挡</h>。"
+    "Description": "每次<h>占卜</h>时，<PlayerName />获得 {{Level}} 点<h>格挡</h>。"
   },
   "LearnAstrologySe": {
     "Name": "天文研修",
-    "Description": "<PlayerName />的回合开始时，如果手中<h>占星</h>不足 <Level /> 张，将<h>占星</h>加入手中直到 <Level /> 张。"
+    "Description": "<PlayerName />的回合开始时，如果手中<h>占星</h>不足 {{Level}} 张，将<h>占星</h>加入手中直到 {{Level}} 张。"
   },
   "PotionJungleSe": {
     "Name": "荧光森林",
-    "Description": "<PlayerName />的回合结束时，将 <Level /> 张<h>不稳定魔药</h>洗入弃牌堆。"
+    "Description": "<PlayerName />的回合结束时，将 {{Level}} 张<h>不稳定魔药</h>洗入弃牌堆。"
   },
   "UpgradePotionSe": {
     "Name": "精研药水",
-    "Description": "<PlayerName />的回合结束时，抽牌堆和弃牌堆中的<h>不稳定魔药</h>伤害提高 <Level /> 点。"
+    "Description": "<PlayerName />的回合结束时，抽牌堆和弃牌堆中的<h>不稳定魔药</h>伤害提高 {{Level}} 点。"
   },
   "PotionBaseDamageSe": {
     "Name": "易爆成分",
-    "Description": "<h>不稳定魔药</h>的基础伤害提高 <Level /> 点。"
+    "Description": "<h>不稳定魔药</h>的基础伤害提高 {{Level}} 点。"
   },
   "MasterOfCollectionSe": {
     "Name": "收集专家",
-    "Description": "每当一张牌被<h>保留</h>时，降低 <Level /> 点它的随机费用，直到战斗结束。"
+    "Description": "每当一张牌被<h>保留</h>时，降低 {{Level}} 点它的随机费用，直到战斗结束。"
   },
   "PotionDefenseSe": {
     "Name": "流星共鸣",
-    "Description": "本回合内，每当一张<h>不稳定魔药</h>触发时，获得 <Level /> 点<h>护盾</h>。"
+    "Description": "本回合内，每当一张<h>不稳定魔药</h>触发时，获得 {{Level}} 点<h>护盾</h>。"
   },
   "ChargingPotionSe": {
     "Name": "放射元素",
-    "Description": "每当一张<h>不稳定魔药</h>触发时，获得 <Level /> 层<h>充能</h>。"
+    "Description": "每当一张<h>不稳定魔药</h>触发时，获得 {{Level}} 层<h>充能</h>。"
   },
   "PoisonPotionSe": {
     "Name": "魔女坩埚",
-    "Description": "<h>不稳定魔药</h>还会施加 <Level /> 层<h>中毒</h>。"
+    "Description": "<h>不稳定魔药</h>还会施加 {{Level}} 层<h>中毒</h>。"
   },
   "ColdPotionSe": {
     "Name": "冷却剂",
@@ -633,63 +634,63 @@
   },
   "SplitPotionSe": {
     "Name": "增产剂",
-    "Description": "<h>不稳定魔药</h>额外攻击 <Level /> 个目标。"
+    "Description": "<h>不稳定魔药</h>额外攻击 {{Level}} 个目标。"
   },
   "TimeAuraSe": {
     "Name": "时域冲击",
-    "Description": "<PlayerName />的回合结束时，对所有敌人造成 <Level /> 点伤害。<br />每对一个敌人造成伤害就降低一层。"
+    "Description": "<PlayerName />的回合结束时，对所有敌人造成 {{Level}} 点伤害。<br />每对一个敌人造成伤害就降低一层。"
   },
   "GainKnifeSe": {
     "Name": "星剑飞舞",
-    "Description": "<PlayerName />的回合开始时，将 <Level /> 张<h>飞刀</h>加入手中。"
+    "Description": "<PlayerName />的回合开始时，将 {{Level}} 张<h>飞刀</h>加入手中。"
   },
   "SakuyaInvestigateSe": {
     "Name": "时停侦探",
-    "Description": "<PlayerName />的额外回合开始时，对所有敌人施加 <Level /> 层<h>锁定</h>。"
+    "Description": "<PlayerName />的额外回合开始时，对所有敌人施加 {{Level}} 层<h>锁定</h>。"
   },
   "BladePowerSe": {
     "Name": "快闪之银",
-    "Description": "主动使用<h>飞刀</h>后将 <Level /> 张随机的攻击牌加入手中，$t(subjects.It, { 'count': {{Level}} })<h>暂塑</h>为<Mana />，具有<h>放逐</h>、<h>虚无</h>。"
+    "Description": "主动使用<h>飞刀</h>后将 {{Level}} 张随机的攻击牌加入手中，$t(subjects.It, { 'count': {{Level}} })<h>暂塑</h>为<Mana />，具有<h>放逐</h>、<h>虚无</h>。"
   },
   "PerfectServantUSe": {
     "Name": "额外备案",
-    "Description": "<OwnerName />的下个回合开始时，获得 <Level /> 点<Mana />，额外抽 <Level /> 张牌。"
+    "Description": "<OwnerName />的下个回合开始时，获得 {{Level}} 点<Mana />，额外抽 {{Level}} 张牌。"
   },
   "PerfectServantWSe": {
     "Name": "准备就绪",
-    "Description": "<OwnerName />的下回合抽牌阶段结束时，所有手牌<h>暂时降低</h> <Level /> 点随机的费用。"
+    "Description": "<OwnerName />的下回合抽牌阶段结束时，所有手牌<h>暂时降低</h> {{Level}} 点随机的费用。"
   },
   "EvilMaidSe": {
     "Name": "恶魔的女仆",
-    "Description": "下面 <Level /> 个回合的攻击伤害翻倍。"
+    "Description": "下面 {{Level}} 个回合的攻击伤害翻倍。"
   },
   "EvilMaidDoubleAttack": {
     "Name": "恶魔之力",
-    "Description": "<PlayerName />的攻击伤害翻倍，剩余 <Duration /> 回合。"
+    "Description": "<PlayerName />的攻击伤害翻倍，剩余 {{Duration}} 回合。"
   },
   "MihuanJackSe": {
     "Name": "迷幻杰克",
-    "Description": "回合开始时，获得 <Level /> 层<h>时域冲击</h>。"
+    "Description": "回合开始时，获得 {{Level}} 层<h>时域冲击</h>。"
   },
   "StopTimeSe": {
     "Name": "凝固时间",
-    "Description": "<PlayerName />的回合结束时，剩余法力中随机的 <Level /> 点，不会流失。"
+    "Description": "<PlayerName />的回合结束时，剩余法力中随机的 {{Level}} 点，不会流失。"
   },
   "SakuyaKillerSe": {
     "Name": "夜雾幻影杀人鬼",
-    "Description": "<PlayerName />的回合结束时，将 <Level /> 张<h>飞刀</h>洗入抽牌堆。<br />每当一名敌人被击败时亦如此。"
+    "Description": "<PlayerName />的回合结束时，将 {{Level}} 张<h>飞刀</h>洗入抽牌堆。<br />每当一名敌人被击败时亦如此。"
   },
   "SilverBladeSe": {
     "Name": "银色异次元",
-    "Description": "每一张攻击牌生效后，获得 <Level /> 点<h>护盾</h>。"
+    "Description": "每一张攻击牌生效后，获得 {{Level}} 点<h>护盾</h>。"
   },
   "SpecialClockSe": {
     "Name": "特制的秒表",
-    "Description": "在<PlayerName />的回合开始时，选择至多 <Level /> 张手牌丢弃，抽等量的牌。"
+    "Description": "在<PlayerName />的回合开始时，选择至多 {{Level}} 张手牌丢弃，抽等量的牌。"
   },
   "KnifeWithLockedOn": {
     "Name": "下一个就轮到你了！",
-    "Description": "主动使用的<h>飞刀</h>额外施加 <Level /> 层<h>锁定</h>。"
+    "Description": "主动使用的<h>飞刀</h>额外施加 {{Level}} 层<h>锁定</h>。"
   },
   "ClockCorpseSe": {
     "Name": "钟表的残骸",
@@ -701,7 +702,7 @@
   },
   "DrawPhaseAddKnife": {
     "Name": "抽牌阶段获得飞刀",
-    "Description": "跳过抽牌阶段，改为将 <Limit /> 张<h>飞刀</h>加入手中。"
+    "Description": "跳过抽牌阶段，改为将 {{Limit}} 张<h>飞刀</h>加入手中。"
   },
   "BrokenTimelineSe": {
     "Name": "破碎的时间线",
@@ -709,7 +710,7 @@
   },
   "DangerousMagicianSe": {
     "Name": "危险的魔术师",
-    "Description": "每当一张<h>飞刀</h>生效时，<PlayerName />获得 <Level /> 层<h>时域冲击</h>。"
+    "Description": "每当一张<h>飞刀</h>生效时，<PlayerName />获得 {{Level}} 层<h>时域冲击</h>。"
   },
   "AutoKnifeSe": {
     "Name": "妖器「银质飞刀」",
@@ -721,59 +722,59 @@
   },
   "KnifeDamageUpSe": {
     "Name": "推进之银",
-    "Description": "<h>飞刀</h>造成的伤害提高 <Level /> 点。"
+    "Description": "<h>飞刀</h>造成的伤害提高 {{Level}} 点。"
   },
   "TimeMagicSe": {
     "Name": "时间魔术",
-    "Description": "<PlayerName />的每个额外回合开始时：从 <Limit /> 张<hp>完全随机</hp>的非普通卡牌卡牌中选择 <Level /> 张加入手中，$t(subjects.It, { 'count': {{Value1}} })具有<h>放逐</h>、<h>虚无</h>，费用可以用任意颜色支付并减少<Mana />。"
+    "Description": "<PlayerName />的每个额外回合开始时：从 {{Limit}} 张<hp>完全随机</hp>的非普通卡牌卡牌中选择 {{Level}} 张加入手中，$t(subjects.It, { 'count': {{Level}} })具有<h>放逐</h>、<h>虚无</h>，费用可以用任意颜色支付并减少<Mana />。"
   },
   "Cold": {
     "Name": "寒冷",
-    "Description": "<OwnerName />回合开始时失去 <BaseDamage /> 点生命，移除<h>寒冷</h>。<br />再次受到<h>寒冷</h>效果时失去 <StackMultiply /> 倍生命（<StackDamage />点）。"
+    "Description": "<OwnerName />回合开始时失去 {{BaseDamage}} 点生命，移除<h>寒冷</h>。<br />再次受到<h>寒冷</h>效果时失去 {{StackMultiply}} 倍生命（{{StackDamage}}点）。"
   },
   "ColdUp": {
     "Name": "严寒刺骨",
-    "Description": "提高 <Level /> 倍<h>寒冷</h>的叠加伤害。"
+    "Description": "提高 {{Level}} 倍<h>寒冷</h>的叠加伤害。"
   },
   "NextTurnColdAll": {
     "Name": "冷气滞留",
-    "Description": "<OwnerName />的下回合开始时，对所有敌人施加<h>寒冷</h>，生效 <Level /> 次。"
+    "Description": "<OwnerName />的下回合开始时，对所有敌人施加<h>寒冷</h>，生效 {{Level}} 次。"
   },
   "FreezeBulletSe": {
     "Name": "冻结弹幕",
-    "Description": "对接下来攻击<OwnerName />的敌人施加<h>寒冷</h>，可以生效 <Level /> 次。<br /><OwnerName />的下回合开始时移除本效果。"
+    "Description": "对接下来攻击<OwnerName />的敌人施加<h>寒冷</h>，可以生效 {{Level}} 次。<br /><OwnerName />的下回合开始时移除本效果。"
   },
   "FrostArmor": {
     "Name": "寒冰甲",
-    "Description": "<OwnerName />的回合开始时，获得 <Level /> 点<h>格挡</h>，降低 1 层。<br />受到攻击伤害时，降低 1 层。"
+    "Description": "<OwnerName />的回合开始时，获得 {{Level}} 点<h>格挡</h>，降低 1 层。<br />受到攻击伤害时，降低 1 层。"
   },
   "IceMatrixSe": {
     "Name": "冰冻矩阵",
-    "Description": "<PlayerName />对敌人施加<h>寒冷</h>时，获得 <Level /> 层<h>寒冰甲</h>。"
+    "Description": "<PlayerName />对敌人施加<h>寒冷</h>时，获得 {{Level}} 层<h>寒冰甲</h>。"
   },
   "DeepFreezeSe": {
     "Name": "冰尖之舞",
-    "Description": "打出蓝色卡牌后，<PlayerName />获得 <Level /> 点<h>暂得火力</h>。"
+    "Description": "打出蓝色卡牌后，<PlayerName />获得 {{Level}} 点<h>暂得火力</h>。"
   },
   "Immune": {
     "Name": "寒冰屏障",
-    "Description": "<OwnerName />免疫所有伤害 ，剩余 <Duration /> 回合。"
+    "Description": "<OwnerName />免疫所有伤害 ，剩余 {{Duration}} 回合。"
   },
   "ExtraBlizzard": {
     "Name": "风雪来袭",
-    "Description": "<OwnerName />的下回合开始时，对所有敌人造成 <Damage /> 点<h>精准</h>的伤害，施加<h>寒冷</h>。"
+    "Description": "<OwnerName />的下回合开始时，对所有敌人造成 {{Damage}} 点<h>精准</h>的伤害，施加<h>寒冷</h>。"
   },
   "ExtraDraw": {
     "Name": "妖精智慧",
-    "Description": "<OwnerName />的下回合开始时，额外抽 <Level /> 张牌。"
+    "Description": "<OwnerName />的下回合开始时，额外抽 {{Level}} 张牌。"
   },
   "FairyTreeSe": {
     "Name": "妖精之家",
-    "Description": "主动打出而召唤一名<h>同伴</h>时，获得 <Level /> 点<h>格挡</h>。"
+    "Description": "主动打出而召唤一名<h>同伴</h>时，获得 {{Level}} 点<h>格挡</h>。"
   },
   "MinengZhuruSe": {
     "Name": "秘能注入",
-    "Description": "已召唤的<h>同伴</h>牌，被动效果额外触发 <Level /> 次。"
+    "Description": "已召唤的<h>同伴</h>牌，被动效果额外触发 {{Level}} 次。"
   },
   "ColdHeartedSe": {
     "Name": "冰冷血脉",
@@ -781,39 +782,39 @@
   },
   "FriendDrawSe": {
     "Name": "花园集会",
-    "Description": "使用<h>同伴</h>的<ha>主动技能</ha>或<hu>终结技</hu>时，抽 <Level /> 张牌。<br />使用<hu>终结技</hu>时额外获得 <Level /> 点随机的法力。"
+    "Description": "使用<h>同伴</h>的<ha>主动技能</ha>或<hu>终结技</hu>时，抽 {{Level}} 张牌。<br />使用<hu>终结技</hu>时额外获得 {{Level}} 点随机的法力。"
   },
   "ForeverCoolSe": {
     "Name": "永远凉爽的幻想四季",
-    "Description": "使用<h>同伴</h>的<ha>主动技能</ha>或<hu>终结技</hu>时，对随机 <Level /> 名敌人施加<h>寒冷</h>。<br />任意敌人受到<h>寒冷</h>时，手中随机 <Level /> 张<h>同伴</h>牌获得一点<h>支援度</h>。"
+    "Description": "使用<h>同伴</h>的<ha>主动技能</ha>或<hu>终结技</hu>时，对随机 {{Level}} 名敌人施加<h>寒冷</h>。<br />任意敌人受到<h>寒冷</h>时，手中随机 {{Level}} 张<h>同伴</h>牌获得一点<h>支援度</h>。"
   },
   "MoreFriendsSe": {
     "Name": "社交达人",
-    "Description": "<PlayerName />的回合开始时，将 <Level /> 张随机的<h>同伴</h>牌加入手中。<br />如此获得的<h>同伴</h>牌具有<h>虚无</h>，被召唤后会移除<h>虚无</h>。"
+    "Description": "<PlayerName />的回合开始时，将 {{Level}} 张随机的<h>同伴</h>牌加入手中。<br />如此获得的<h>同伴</h>牌具有<h>虚无</h>，被召唤后会移除<h>虚无</h>。"
   },
   "FrozenThroneSe": {
     "Name": "冰封王座",
-    "Description": "<PlayerName />的回合开始时，如果手中<h>冰弹</h>不足 <Level /> 张，将<h>冰弹</h>加入手中直到 <Level /> 张。"
+    "Description": "<PlayerName />的回合开始时，如果手中<h>冰弹</h>不足 {{Level}} 张，将<h>冰弹</h>加入手中直到 {{Level}} 张。"
   },
   "WhiteWorldSe": {
     "Name": "纯白的世界",
-    "Description": "<PlayerName />的回合开始时，对所有敌人施加<h>寒冷</h> <Level /> 次。"
+    "Description": "<PlayerName />的回合开始时，对所有敌人施加<h>寒冷</h> {{Level}} 次。"
   },
   "SummerFlowerSe": {
     "Name": "盛夏花开",
-    "Description": "<SourceCardName />额外造成 <Level /> 点伤害。"
+    "Description": "<SourceCardName />额外造成 {{Level}} 点伤害。"
   },
   "MaidFriendSe": {
     "Name": "飞刀陪练",
-    "Description": "<SourceCardName />额外造成 <Level /> 点伤害。"
+    "Description": "<SourceCardName />额外造成 {{Level}} 点伤害。"
   },
   "StarFriendSe": {
     "Name": "星罗棋布",
-    "Description": "<SourceCardName />造成伤害时，施加 <Level /> 层<h>锁定</h>。"
+    "Description": "<SourceCardName />造成伤害时，施加 {{Level}} 层<h>锁定</h>。"
   },
   "MaxHandSe": {
     "Name": "妖精集结",
-    "Description": "手牌上限提高至 <MaxHand /> 张。"
+    "Description": "手牌上限提高至 {{MaxHand}} 张。"
   },
   "PaidTdm": {
     "Name": "无限续杯",
@@ -821,7 +822,7 @@
   },
   "MoodPassion": {
     "Name": "热情",
-    "Description": "处于<h>热情</h>时，<PlayerName />造成和受到的攻击伤害提高 <Percentage />%。<br /><h>热情</h>是一种<h>心境</h>，<PlayerName />只能处于一种<h>心境</h>中。"
+    "Description": "处于<h>热情</h>时，<PlayerName />造成和受到的攻击伤害提高 {{Percentage}}%。<br /><h>热情</h>是一种<h>心境</h>，<PlayerName />只能处于一种<h>心境</h>中。"
   },
   "MoodPeace": {
     "Name": "平静",
@@ -829,24 +830,24 @@
   },
   "MoodEpiphany": {
     "Name": "神游",
-    "Description": "处于<h>神游</h>时，每打出一张牌就获得<Mana />并抽一张牌。<br />回合结束或打出 <Count /> 张牌后离开<h>神游</h>。<br /><h>神游</h>是一种<h>心境</h>，<PlayerName />只能处于一种<h>心境</h>中。"
+    "Description": "处于<h>神游</h>时，每打出一张牌就获得<Mana />并抽一张牌。<br />回合结束或打出 {{Count}} 张牌后离开<h>神游</h>。<br /><h>神游</h>是一种<h>心境</h>，<PlayerName />只能处于一种<h>心境</h>中。"
   },
   "NextTurnPassion": {
     "Name": "下回合进入热情",
-    "Description": "<PlayerName />的下回合开始时，进入<h>热情</h>，抽 <Level /> 张牌。"
+    "Description": "<PlayerName />的下回合开始时，进入<h>热情</h>，抽 {{Level}} 张牌。"
   },
   "PassionDrawSe": {
     "Name": "相思之情",
-    "Description": "每当<PlayerName />进入<h>热情</h>时，抽 <Level /> 张牌。"
+    "Description": "每当<PlayerName />进入<h>热情</h>时，抽 {{Level}} 张牌。"
   },
   "LunaticPassionSe": {
     "Name": "疯狂之爱",
-    "Description": "<h>热情</h>的伤害提高改为 <Percentage />%。",
-    "Description_1.6.1": "<h>热情</h>的伤害提高改为 <Percentage />%。<br /><PlayerName />处于<h>热情</h>时，攻击牌造成的伤害都具有<h>精准</h>。"
+    "Description": "<h>热情</h>的伤害提高改为 {{Percentage}}%。",
+    "Description_1.6.1": "<h>热情</h>的伤害提高改为 {{Percentage}}%。<br /><PlayerName />处于<h>热情</h>时，攻击牌造成的伤害都具有<h>精准</h>。"
   },
   "PeaceBlockSe": {
     "Name": "掌控自我",
-    "Description": "<PlayerName />的回合结束时如果处于<h>平静</h>，获得 <Level /> 点<h>格挡</h>。"
+    "Description": "<PlayerName />的回合结束时如果处于<h>平静</h>，获得 {{Level}} 点<h>格挡</h>。"
   },
   "UpgradePeace": {
     "Name": "无我之境",
@@ -854,44 +855,44 @@
   },
   "Inspiration": {
     "Name": "灵感",
-    "Description": "<PlayerName />累计 <TriggerLevel /> 层<h>灵感</h>时，进入<h>神游</h>。"
+    "Description": "<PlayerName />累计 {{TriggerLevel}} 层<h>灵感</h>时，进入<h>神游</h>。"
   },
   "Tired": {
     "Name": "疲惫",
-    "Description": "本回合只能打出 <Limit /> 张牌，剩余 <Count /> 张。"
+    "Description": "本回合只能打出 {{Limit}} 张牌，剩余 {{Count}} 张。"
   },
   "GainInspirationSe": {
     "Name": "持续获得灵感",
-    "Description": "<PlayerName />的回合结束时，将 <Level /> 张<h>找到灵感了！</h>洗入抽牌堆。"
+    "Description": "<PlayerName />的回合结束时，将 {{Level}} 张<h>找到灵感了！</h>洗入抽牌堆。"
   },
   "MoodChangeBlockSe": {
     "Name": "A.T. 力场",
-    "Description": "每当<PlayerName />转化<h>心境</h>时，获得 <Level /> 点<h>格挡</h>。"
+    "Description": "每当<PlayerName />转化<h>心境</h>时，获得 {{Level}} 点<h>格挡</h>。"
   },
   "SelfControlSe": {
     "Name": "掌控自我",
-    "Description": "<PlayerName />的回合结束时：处于<h>热情</h>则获得 <Level /> 点<h>火力</h>；处于<h>平静</h>则获得 <Count /> 点<h>格挡</h>。"
+    "Description": "<PlayerName />的回合结束时：处于<h>热情</h>则获得 {{Level}} 点<h>火力</h>；处于<h>平静</h>则获得 {{Count}} 点<h>格挡</h>。"
   },
   "CloseEyeSe": {
     "Name": "紧闭的眼",
-    "Description": "无法看到敌人的意图，剩余 <Level /> 次。"
+    "Description": "无法看到敌人的意图，剩余 {{Level}} 次。"
   },
   "GainZeroAttackSe": {
     "Name": "DNA 的瑕疵",
-    "Description": "<PlayerName />的回合开始时，将 <Level /> 张<h>DNA 转录</h>加入手中，$t(subjects.It, { 'count': {{Level}} })具有<h>放逐</h>、<h>虚无</h>。"
+    "Description": "<PlayerName />的回合开始时，将 {{Level}} 张<h>DNA 转录</h>加入手中，$t(subjects.It, { 'count': {{Level}} })具有<h>放逐</h>、<h>虚无</h>。"
   },
   "KoishiDnaSe": {
     "Name": "DNA 的瑕疵",
-    "Description": "<PlayerName />的回合开始时，打出抽牌堆顶的 <Level /> 张牌。",
-    "Description_1.7.0": "<PlayerName />的回合开始时，将 <Level /> 张<h>DNA 转录</h>加入手中。"
+    "Description": "<PlayerName />的回合开始时，打出抽牌堆顶的 {{Level}} 张牌。",
+    "Description_1.7.0": "<PlayerName />的回合开始时，将 {{Level}} 张<h>DNA 转录</h>加入手中。"
   },
   "KoishiUltimateSe": {
     "Name": "真我降临",
-    "Description": "<PlayerName />的回合开始时，打出抽牌堆顶的 <Level /> 张牌。"
+    "Description": "<PlayerName />的回合开始时，打出抽牌堆顶的 {{Level}} 张牌。"
   },
   "LoveFireSe": {
     "Name": "恋之埋火",
-    "Description": "<PlayerName />的回合结束时，如果本回合进行过<h>追加攻击</h>，获得 <Level /> 点<h>火力</h>。<br />已进行过<h>追加攻击</h>。"
+    "Description": "<PlayerName />的回合结束时，如果本回合进行过<h>追加攻击</h>，获得 {{Level}} 点<h>火力</h>。<br />已进行过<h>追加攻击</h>。"
   },
   "UpgradeAllHandSe": {
     "Name": "心灵解放",
@@ -899,12 +900,12 @@
   },
   "ButterflyDreamSe": {
     "Name": "庄周梦蝶",
-    "Description": "<PlayerName />的回合开始时，将 <Level /> 张<hp>完全随机</hp>的稀有牌加入手中，$t(subjects.It, { 'count': {{Level}} })具有<h>放逐</h>、<h>虚无</h>，费用可以用任意颜色支付。",
-    "Description_1.6.1": "<PlayerName />的回合开始时，将 <Level /> 张<hp>完全随机</hp>的稀有牌置于抽牌堆顶，$t(subjects.It, { 'count': {{Level}} })具有<h>填充</h>、具有<h>放逐</h>、<h>虚无</h>，费用可以用任意颜色支付。"
+    "Description": "<PlayerName />的回合开始时，将 {{Level}} 张<hp>完全随机</hp>的稀有牌加入手中，$t(subjects.It, { 'count': {{Level}} })具有<h>放逐</h>、<h>虚无</h>，费用可以用任意颜色支付。",
+    "Description_1.6.1": "<PlayerName />的回合开始时，将 {{Level}} 张<hp>完全随机</hp>的稀有牌置于抽牌堆顶，$t(subjects.It, { 'count': {{Level}} })具有<h>填充</h>、具有<h>放逐</h>、<h>虚无</h>，费用可以用任意颜色支付。"
   },
   "KoishiPhoneSe": {
     "Name": "恐怖的可爱来电",
-    "Description": "每打出一张攻击牌，进行 <Level /> 次<h>追加攻击</h>。<br />当抽牌堆没有<h>追击</h>牌时，将以<h>电话响了</h>进行追击。"
+    "Description": "每打出一张攻击牌，进行 {{Level}} 次<h>追加攻击</h>。<br />当抽牌堆没有<h>追击</h>牌时，将以<h>电话响了</h>进行追击。"
   },
   "ShanghaiTarget": {
     "Name": "优先目标",
@@ -912,23 +913,23 @@
   },
   "YukariFlyObjectSe": {
     "Name": "超高速飞行物体",
-    "Description": "<PlayerName />的下回合开始时，对生命值最高的敌人造成 <Level /> 点伤害。"
+    "Description": "<PlayerName />的下回合开始时，对生命值最高的敌人造成 {{Level}} 点伤害。"
   },
   "LoseSpiritSe": {
     "Name": "丢失的羽衣",
-    "Description": "<PlayerName />回合开始时，失去 <Level /> 点<h>灵力</h>。"
+    "Description": "<PlayerName />回合开始时，失去 {{Level}} 点<h>灵力</h>。"
   },
   "MoreDraw": {
     "Name": "传道授业",
-    "Description": "抽牌阶段多抽 <Level /> 张牌。"
+    "Description": "抽牌阶段多抽 {{Level}} 张牌。"
   },
   "YonglinCardSe": {
     "Name": "贤者的归隐",
-    "Description": "<PlayerName />的回合结束时，将 <Level /> 张<h>虚假之月</h>洗入抽牌堆。"
+    "Description": "<PlayerName />的回合结束时，将 {{Level}} 张<h>虚假之月</h>洗入抽牌堆。"
   },
   "UseCardToLoseGame": {
     "Name": "余命无多",
-    "Description": "打出 <Count /> 张牌后死亡。"
+    "Description": "打出 {{Count}} 张牌后死亡。"
   },
   "NextTurnLoseGame": {
     "Name": "行将就木",
@@ -940,7 +941,7 @@
   },
   "ShannvAbilitySe": {
     "Name": "原因不明的热病",
-    "Description": "<PlayerName />的回合结束时，对所有敌人施加 <Level /> 层<h>中毒</h>。"
+    "Description": "<PlayerName />的回合结束时，对所有敌人施加 {{Level}} 层<h>中毒</h>。"
   },
   "BailianBlackSe": {
     "Name": "拥抱黑暗",
@@ -948,35 +949,35 @@
   },
   "DreamExpressSe": {
     "Name": "梦幻快车",
-    "Description": "<PlayerName />的回合结束时，<h>入梦</h> <Level /> ，对所有敌人造成两倍于$t(subjects.It, { 'count': {{Level}} })基础费用之和的伤害。"
+    "Description": "<PlayerName />的回合结束时，<h>入梦</h> {{Level}} ，对所有敌人造成两倍于$t(subjects.It, { 'count': {{Level}} })基础费用之和的伤害。"
   },
   "MeihongFireSe": {
     "Name": "无差别起火符",
-    "Description": "<PlayerName />的回合结束时，对所有敌人造成 <Level /> 点伤害。<br />每抽到一张<h>厄运</h>或状态牌时亦如此。"
+    "Description": "<PlayerName />的回合结束时，对所有敌人造成 {{Level}} 点伤害。<br />每抽到一张<h>厄运</h>或状态牌时亦如此。"
   },
   "MeihongPowerSe": {
     "Name": "不死的烈焰",
-    "Description": "<PlayerName />的回合开始时，获得 <Level /> 点<h>火力</h>。<br />战斗结束时，如果<PlayerName />的生命值低于一半，恢复 <Heal /> 点生命。"
+    "Description": "<PlayerName />的回合开始时，获得 {{Level}} 点<h>火力</h>。<br />战斗结束时，如果<PlayerName />的生命值低于一半，恢复 {{Heal}} 点生命。"
   },
   "HuiyeManaSe": {
     "Name": "竹取物语",
-    "Description": "<PlayerName />的回合开始时，获得 <Count /> 点随机的法力。<br />每次生效前提高 <Level /> 点。"
+    "Description": "<PlayerName />的回合开始时，获得 {{Count}} 点随机的法力。<br />每次生效前提高 {{Level}} 点。"
   },
   "YouxiangMoonSe": {
     "Name": "花鸟风月",
-    "Description": "<PlayerName />的回合开始时，获得 <Level /> 点<Mana />。"
+    "Description": "<PlayerName />的回合开始时，获得 {{Level}} 点<Mana />。"
   },
   "RangziFanshuSe": {
     "Name": "香甜的番薯",
-    "Description": "战斗结束后恢复 <Level /> 点生命。"
+    "Description": "战斗结束后恢复 {{Level}} 点生命。"
   },
   "DizangLoveSe": {
     "Name": "即席菩提",
-    "Description": "打出普通卡牌后，<OwnerName />获得 <Level /> 点<h>暂得火力</h>。"
+    "Description": "打出普通卡牌后，<OwnerName />获得 {{Level}} 点<h>暂得火力</h>。"
   },
   "YonglinBurstSe": {
     "Name": "蝴蝶梦丸",
-    "Description": "<PlayerName />的攻击伤害翻倍，剩余 <Duration /> 回合。"
+    "Description": "<PlayerName />的攻击伤害翻倍，剩余 {{Duration}} 回合。"
   },
   "ZhenmiaowanAttackSe": {
     "Name": "一寸法师的末裔",
@@ -985,43 +986,43 @@
   },
   "ModuoluoFireSe": {
     "Name": "秽那之火",
-    "Description": "每当<ManaP />被支付时，对所有敌人造成 <Level /> 点伤害。"
+    "Description": "每当<ManaP />被支付时，对所有敌人造成 {{Level}} 点伤害。"
   },
   "RinDrawSe": {
     "Name": "支配怨灵",
-    "Description": "每抽到一张状态牌，抽 <Level /> 张牌。"
+    "Description": "每抽到一张状态牌，抽 {{Level}} 张牌。"
   },
   "HekaHellRainSe": {
     "Name": "地狱之雨",
-    "Description": "每打出一张牌，回合结束时对所有敌人造成 <Level /> 点伤害。<br />已累计 <Count /> 点。"
+    "Description": "每打出一张牌，回合结束时对所有敌人造成 {{Level}} 点伤害。<br />已累计 {{Count}} 点。"
   },
   "TiangouOrderSe": {
     "Name": "大天狗的号令",
-    "Description": "当<OwnerName />受到攻击时，<PlayerName />获得 <Level /> 点<h>格挡</h>。"
+    "Description": "当<OwnerName />受到攻击时，<PlayerName />获得 {{Level}} 点<h>格挡</h>。"
   },
   "SeeFengshuiSe": {
     "Name": "考察风水",
-    "Description": "<PlayerName />的回合开始时，<h>占卜</h> <Scry /> 。<br />这次<h>占卜</h>中每丢弃一张防御牌，获得 <Block /> 点<h>格挡</h>。"
+    "Description": "<PlayerName />的回合开始时，<h>占卜</h> {{Scry}} 。<br />这次<h>占卜</h>中每丢弃一张防御牌，获得 {{Block}} 点<h>格挡</h>。"
   },
   "RainbowMarketSe": {
     "Name": "月虹市场",
-    "Description": "每当一张牌被<h>放逐</h>时，增加 <Level /> 张随机的卡牌进入手中。"
+    "Description": "每当一张牌被<h>放逐</h>时，增加 {{Level}} 张随机的卡牌进入手中。"
   },
   "KokoroDanceSe": {
     "Name": "假面丧心舞",
-    "Description": "每当敌人受到负面状态时，<PlayerName />对他造成 <Level /> 点伤害。"
+    "Description": "每当敌人受到负面状态时，<PlayerName />对他造成 {{Level}} 点伤害。"
   },
   "YachieDefendSe": {
     "Name": "龟甲地狱",
-    "Description": "阻挡<OwnerName />的下 <Level /> 次生命损失。<br />如果伤害来源是敌人，还会反弹给他。"
+    "Description": "阻挡<OwnerName />的下 {{Level}} 次生命损失。<br />如果伤害来源是敌人，还会反弹给他。"
   },
   "TodayYesterdaySe": {
     "Name": "今昔幻想乡",
-    "Description": "<OwnerName /><h>闪避</h>伤害时，获得 <Level /> 点<h>火力</h>。"
+    "Description": "<OwnerName /><h>闪避</h>伤害时，获得 {{Level}} 点<h>火力</h>。"
   },
   "BlackPoisonSe": {
     "Name": "黑暗演舞",
-    "Description": "<PlayerName />每次攻击造成未被阻挡的伤害时，施加 <Level /> 层<h>中毒</h>。"
+    "Description": "<PlayerName />每次攻击造成未被阻挡的伤害时，施加 {{Level}} 层<h>中毒</h>。"
   },
   "MeilingAbilitySe": {
     "Name": "烈虹真拳",
@@ -1029,36 +1030,36 @@
   },
   "YonglinUpgradeSe": {
     "Name": "仙香玉兔",
-    "Description": "<PlayerName />的回合开始时，升级 <Level /> 张随机的手牌。"
+    "Description": "<PlayerName />的回合开始时，升级 {{Level}} 张随机的手牌。"
   },
   "YinyangQueenSe": {
     "Name": "能工巧匠魅须丸",
-    "Description": "所有的<h>阴阳玉</h>效果提高 <Level /> 倍。"
+    "Description": "所有的<h>阴阳玉</h>效果提高 {{Level}} 倍。"
   },
   "HuiyeTimeSe": {
     "Name": "须臾之间",
-    "Description": "本回合只能打出 <Limit /> 张牌，剩余 <Count /> 张。"
+    "Description": "本回合只能打出 {{Limit}} 张牌，剩余 {{Count}} 张。"
   },
   "MeilingWaterSe": {
     "Name": "无处可退",
-    "Description": "<OwnerName />的回合开始时，失去 <Level /> 点生命。"
+    "Description": "<OwnerName />的回合开始时，失去 {{Level}} 点生命。"
   },
   "YouxiangWakeSe": {
     "Name": "按时起床",
-    "Description": "<Count /> 回合后的回合开始时：获得 <Level /> 点<h>火力</h>，将抽牌堆中随机的 <Limit /> 张攻击牌移入手中，<h>暂塑</h>为<Mana />。"
+    "Description": "{{Count}} 回合后的回合开始时：获得 {{Level}} 点<h>火力</h>，将抽牌堆中随机的 {{Limit}} 张攻击牌移入手中，<h>暂塑</h>为<Mana />。"
   },
   "SanaeSummonGodSe": {
     "Name": "召请建御名方神",
-    "Description": "<Count /> 回合后的回合开始时：获得 <Level /> 点<h>火力</h>和<h>灵力</h>。"
+    "Description": "{{Count}} 回合后的回合开始时：获得 {{Level}} 点<h>火力</h>和<h>灵力</h>。"
   },
   "TianziRockSe": {
     "Name": "绝壁！",
-    "Description": "<OwnerName />受到的攻击伤害降低 <Level /> 点。",
-    "ExtraDescription": "<OwnerName />受到的攻击伤害降低 <Level /> 点。<br /><OwnerName />免疫于<h>锁定</h>。"
+    "Description": "<OwnerName />受到的攻击伤害降低 {{Level}} 点。",
+    "ExtraDescription": "<OwnerName />受到的攻击伤害降低 {{Level}} 点。<br /><OwnerName />免疫于<h>锁定</h>。"
   },
   "BailianMagicSe": {
     "Name": "魔神复诵",
-    "Description": "本回合内，下 <Level /> 张<h>能力</h>牌会打出两次。"
+    "Description": "本回合内，下 {{Level}} 张<h>能力</h>牌会打出两次。"
   },
   "PrismriverSe": {
     "Name": "棱镜协奏曲",
@@ -1066,11 +1067,11 @@
   },
   "BailianFireSe": {
     "Name": "法界之火",
-    "Description": "<PlayerName />的回合开始时，将 <Level /> 张随机的技能牌加入手中，它<h>暂塑</h>为<Mana />，具有<h>放逐</h>、<h>虚无</h>。"
+    "Description": "<PlayerName />的回合开始时，将 {{Level}} 张随机的技能牌加入手中，它<h>暂塑</h>为<Mana />，具有<h>放逐</h>、<h>虚无</h>。"
   },
   "JinziDoppelgangerSe": {
     "Name": "世纪的二重身超人",
-    "Description": "<PlayerName />每回合打出的前 <Level /> 张牌会打出两次，剩余 <Count /> 张。"
+    "Description": "<PlayerName />每回合打出的前 {{Level}} 张牌会打出两次，剩余 {{Count}} 张。"
   },
   "ZhenmiaowanAbilitySe": {
     "Name": "小锤的魔力",
@@ -1078,15 +1079,15 @@
   },
   "YukariFriendSe": {
     "Name": "幻想的境界",
-    "Description": "<PlayerName />的回合开始时，将 <Level /> 张随机的其它中立三色牌加入手中，<h>暂塑</h>为<Mana />，具有<h>虚无</h>。"
+    "Description": "<PlayerName />的回合开始时，将 {{Level}} 张随机的其它中立三色牌加入手中，<h>暂塑</h>为<Mana />，具有<h>虚无</h>。"
   },
   "CommonFireSe": {
     "Name": "平凡之力",
-    "Description": "打出普通卡牌后，<OwnerName />获得 <Level /> 点<h>暂得火力</h>。"
+    "Description": "打出普通卡牌后，<OwnerName />获得 {{Level}} 点<h>暂得火力</h>。"
   },
   "MoonWorldSe": {
     "Name": "无秽的世界",
-    "Description": "<PlayerName />的回合开始后，<h>净化</h> <Level /> 张随机手牌，移除其有色费用。"
+    "Description": "<PlayerName />的回合开始后，<h>净化</h> {{Level}} 张随机手牌，移除其有色费用。"
   },
   "CatchGoblinSe": {
     "Name": "福星高照",

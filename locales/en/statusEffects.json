@@ -10,20 +10,20 @@
     "-y_other": "ies",
     "-fe": "fe",
     "-fe_other": "ves",
-    "level": "",
-    "level_other": "<Level /> ",
+    "count": "",
+    "count_other": "{{count}} ",
     "turns": "until end of turn",
-    "turns_other": "for the next <Duration /> turns",
+    "turns_other": "for the next {{count}} turns",
     "theSumOf": "",
     "theSumOf_other": "the sum of ",
     "upTo": "a",
     "upTo_other": "up to",
-    "since": "",
-    "since_other": " from now",
+    "fromNow": "",
+    "fromNow_other": " from now",
     "less": "no",
-    "less_other": "less than <Level />",
+    "less_other": "less than {{count}}",
     "until": "",
-    "until_other": " until there are <Level />"
+    "until_other": " until there are {{count}}"
   },
   "subjects": {
     "It": "It",
@@ -49,103 +49,104 @@
     "This": "This",
     "This_other": "These"
   },
-  "ordinal_1": "next",
-  "ordinal_2": "<Count />nd",
-  "ordinal_3": "<Count />rd",
-  "ordinal": "<Count />th",
+  "ordinalNext_1": "next",
+  "ordinalNext_2": "2nd",
+  "ordinalNext_3": "3rd",
+  "ordinalNext": "{{context}}th",
+
   "TempFirepower": {
     "Name": "Temporary Firepower",
-    "Description": "Until end of turn, gain <Level /> <h>Firepower</h>.<br /><h>Firepower</h> increases damage dealt with attacks."
+    "Description": "Until end of turn, gain {{Level}} <h>Firepower</h>.<br /><h>Firepower</h> increases damage dealt with attacks."
   },
   "Firepower": {
     "Name": "Firepower",
-    "Description": "Gain <Level /> <h>Firepower</h>.<br /><h>Firepower</h> increases damage dealt with attacks."
+    "Description": "Gain {{Level}} <h>Firepower</h>.<br /><h>Firepower</h> increases damage dealt with attacks."
   },
   "TempFirepowerNegative": {
     "Name": "Temporary Firepower Down",
-    "Description": "Until end of turn, lose <Level /> <h>Firepower</h>.<br /><h>Firepower</h> increases damage dealt with attacks."
+    "Description": "Until end of turn, lose {{Level}} <h>Firepower</h>.<br /><h>Firepower</h> increases damage dealt with attacks."
   },
   "FirepowerNegative": {
     "Name": "Firepower Down",
-    "Description": "Lose <Level /> <h>Firepower</h>.<br /><h>Firepower</h> increases damage dealt with attacks."
+    "Description": "Lose {{Level}} <h>Firepower</h>.<br /><h>Firepower</h> increases damage dealt with attacks."
   },
   "TempSpirit": {
     "Name": "Temporary Spirit",
-    "Description": "Until end of turn, gain <Level /> <h>Spirit</h>.<br /><h>Spirit</h> increases <h>Block</h> and <h>Barrier</h> gained from playing cards."
+    "Description": "Until end of turn, gain {{Level}} <h>Spirit</h>.<br /><h>Spirit</h> increases <h>Block</h> and <h>Barrier</h> gained from playing cards."
   },
   "Spirit": {
     "Name": "Spirit",
-    "Description": "Gain <Level /> <h>Spirit</h>.<br /><h>Spirit</h> increases <h>Block</h> and <h>Barrier</h> gained from playing cards."
+    "Description": "Gain {{Level}} <h>Spirit</h>.<br /><h>Spirit</h> increases <h>Block</h> and <h>Barrier</h> gained from playing cards."
   },
   "TempSpiritNegative": {
     "Name": "Temporary Spirit Down",
-    "Description": "Until end of turn, lose <Level /> <h>Spirit</h>.<br /><h>Spirit</h> increases <h>Block</h> and <h>Barrier</h> gained from playing cards."
+    "Description": "Until end of turn, lose {{Level}} <h>Spirit</h>.<br /><h>Spirit</h> increases <h>Block</h> and <h>Barrier</h> gained from playing cards."
   },
   "SpiritNegative": {
     "Name": "Spirit Down",
-    "Description": "Lose <Level /> <h>Spirit</h>.<br /><h>Spirit</h> increases <h>Block</h> and <h>Barrier</h> gained from playing cards."
+    "Description": "Lose {{Level}} <h>Spirit</h>.<br /><h>Spirit</h> increases <h>Block</h> and <h>Barrier</h> gained from playing cards."
   },
   "TempControl": {
     "Name": "Temporary Control",
-    "Description": "Until end of turn, gain <Level /> <h>Control</h>.<br /><h>Control</h> increases certain <h>Doll</h> effects."
+    "Description": "Until end of turn, gain {{Level}} <h>Control</h>.<br /><h>Control</h> increases certain <h>Doll</h> effects."
   },
   "Control": {
     "Name": "Control",
-    "Description": "Gain <Level /> <h>Control</h>.<br /><h>Control</h> increases certain <h>Doll</h> effects."
+    "Description": "Gain {{Level}} <h>Control</h>.<br /><h>Control</h> increases certain <h>Doll</h> effects."
   },
   "TempControlNegative": {
     "Name": "Temporary Control Down",
-    "Description": "Until end of turn, lose <Level /> <h>Control</h>.<br /><h>Control</h> increases certain <h>Doll</h> effects."
+    "Description": "Until end of turn, lose {{Level}} <h>Control</h>.<br /><h>Control</h> increases certain <h>Doll</h> effects."
   },
   "ControlNegative": {
     "Name": "Control Down",
-    "Description": "Lose <Level /> <h>Control</h>.<br /><h>Control</h> increases certain <h>Doll</h> effects."
+    "Description": "Lose {{Level}} <h>Control</h>.<br /><h>Control</h> increases certain <h>Doll</h> effects."
   },
   "Fragil": {
     "Name": "Frail",
-    "Description": "<PlayerName /> gains <Value />% less <h>Block</h> and <h>Barrier</h> from cards $t(plurals.turns, { 'count': {{Duration}} })."
+    "Description": "<PlayerName /> gains {{Value}}% less <h>Block</h> and <h>Barrier</h> from cards $t(plurals.turns, { 'count': {{Duration}} })."
   },
   "Weak": {
     "Name": "Weak",
-    "Description": "<OwnerName />'s attacks deal <Value />% less damage $t(plurals.turns, { 'count': {{Duration}} })."
+    "Description": "<OwnerName />'s attacks deal {{Value}}% less damage $t(plurals.turns, { 'count': {{Duration}} })."
   },
   "Vulnerable": {
     "Name": "Vulnerable",
-    "Description": "<OwnerName /> takes <Value />% more damage from attacks $t(plurals.turns, { 'count': {{Duration}} })."
+    "Description": "<OwnerName /> takes {{Value}}% more damage from attacks $t(plurals.turns, { 'count': {{Duration}} })."
   },
   "EnemyVulnerable": {
     "Name": "Incoming Vulnerable",
-    "Description": "After all enemies take their turn, <PlayerName /> gains <Level /> <h>Vulnerable</h>."
+    "Description": "After all enemies take their turn, <PlayerName /> gains {{Level}} <h>Vulnerable</h>."
   },
   "LockedOn": {
     "Name": "Lock On",
-    "Description": "<OwnerName /> takes <Level /> more damage from attacks.<br />Lose 1 <h>Lock On</h> at the start of each turn."
+    "Description": "<OwnerName /> takes {{Level}} more damage from attacks.<br />Lose 1 <h>Lock On</h> at the start of each turn."
   },
   "EnemyLockedOn": {
     "Name": "Incoming Lock On",
-    "Description": "After all enemies take their turn, <PlayerName /> gains <Level /> <h>Lock On</h>."
+    "Description": "After all enemies take their turn, <PlayerName /> gains {{Level}} <h>Lock On</h>."
   },
   "Graze": {
     "Name": "Graze",
-    "Description": "<OwnerName /> takes 0 damage from the next attack$t(plurals.-s, { 'count': {{Level}} }).<br />Lose 1 <h>Graze</h> when attacked or when turn starts.",
-    "Description_1.7.0": "<OwnerName /> takes 0 damage from the next attack$t(plurals.-s, { 'count': {{Level}} }).<br />Lose 1 <h>Graze</h> when attacked or when a <h>Natural Turn</h> starts."
+    "Description": "<OwnerName /> takes 0 damage from the next $t(plurals.count, { 'count': {{Level}} })attack$t(plurals.-s, { 'count': {{Level}} }).<br />Lose 1 <h>Graze</h> when attacked or when turn starts.",
+    "Description_1.7.0": "<OwnerName /> takes 0 damage from the next $t(plurals.count, { 'count': {{Level}} })attack$t(plurals.-s, { 'count': {{Level}} }).<br />Lose 1 <h>Graze</h> when attacked or when a <h>Natural Turn</h> starts."
   },
   "ExtraTurn": {
     "Name": "Extra Turn",
-    "Description": "<OwnerName /> will take <Level /> extra turn$t(plurals.-s, { 'count': {{Level}} }) after this turn."
+    "Description": "<OwnerName /> will take {{Level}} extra turn$t(plurals.-s, { 'count': {{Level}} }) after this turn."
   },
   "SuperExtraTurn": {
     "Name": "\"End of Imperishable Night\"",
-    "Description": "At the end of <PlayerName />'s <h>Natural Turn</h>, take an extra turn.<br /><h>Block</h> and <h>Graze</h> aren't lost at the start of that extra turn, and only <Level /> card$t(plurals.-s, { 'count': {{Level}} }) can be played.",
-    "Description_1.7.0": "At the end of <PlayerName />'s <h>Natural Turn</h>, take an extra turn.<br /><h>Block</h> is not lost at the start of that extra turn, and only <Level /> card$t(plurals.-s, { 'count': {{Level}} }) can be played."
+    "Description": "At the end of <PlayerName />'s <h>Natural Turn</h>, take an extra turn.<br /><h>Block</h> and <h>Graze</h> aren't lost at the start of that extra turn, and only {{Level}} card$t(plurals.-s, { 'count': {{Level}} }) can be played.",
+    "Description_1.7.0": "At the end of <PlayerName />'s <h>Natural Turn</h>, take an extra turn.<br /><h>Block</h> is not lost at the start of that extra turn, and only {{Level}} card$t(plurals.-s, { 'count': {{Level}} }) can be played."
   },
   "LimitedDamage": {
     "Name": "Liberator of Items",
-    "Description": "<OwnerName /> may only be dealt up to <Limit /> damage each turn. Can still be dealt <Count /> damage this turn."
+    "Description": "<OwnerName /> may only be dealt up to {{Limit}} damage each turn. Can still be dealt {{Count}} damage this turn."
   },
   "BossAct": {
     "Name": "Stage Transition",
-    "Description": "After <OwnerName /> takes <Count /> damage, immediately acts once, without ending <PlayerName />'s turn."
+    "Description": "After <OwnerName /> takes {{Count}} damage, immediately acts once, without ending <PlayerName />'s turn."
   },
   "Invincible": {
     "Name": "Flawless",
@@ -157,11 +158,11 @@
   },
   "TurnStartDontLoseBlock": {
     "Name": "Retain Block",
-    "Description": "<OwnerName /> does not lose <h>Block</h> at the start of the next $t(plurals.level, { 'count': {{Level}} })turn$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "<OwnerName /> does not lose <h>Block</h> at the start of the next $t(plurals.count, { 'count': {{Level}} })turn$t(plurals.-s, { 'count': {{Level}} })."
   },
   "WindGirl": {
     "Name": "Wind God Girl",
-    "Description": "<OwnerName />'s <h>Graze</h> is replenished to <Level /> at the end of her turn."
+    "Description": "<OwnerName />'s <h>Graze</h> is replenished to {{Level}} at the end of her turn."
   },
   "Amulet": {
     "Name": "Amulet",
@@ -169,24 +170,24 @@
   },
   "AmuletForCard": {
     "Name": "Ward",
-    "Description": "Negate the next <Level /> Status card$t(plurals.-s, { 'count': {{Level}} }) that would be added (<h>Exile</h> $t(objects.it, { 'count': {{Level}} }) instead)."
+    "Description": "Negate the next {{Level}} Status card$t(plurals.-s, { 'count': {{Level}} }) that would be added (<h>Exile</h> $t(objects.it, { 'count': {{Level}} }) instead)."
   },
   "Electric": {
     "Name": "Static Charge",
-    "Description": "When damaged, deal <Level /> damage back to the attacker."
+    "Description": "When damaged, deal {{Level}} damage back to the attacker."
   },
   "TempElectric": {
     "Name": "Static Charge",
-    "Description": "When damaged, deal <Level /> damage back to the attacker.<br />Removed at the start of <OwnerName />'s next turn.",
-    "Description_1.7.0": "When damaged, deal <Level /> damage back to the attacker.<br />Removed at the start of <OwnerName />'s next <h>Natural Turn</h>."
+    "Description": "When damaged, deal {{Level}} damage back to the attacker.<br />Removed at the start of <OwnerName />'s next turn.",
+    "Description_1.7.0": "When damaged, deal {{Level}} damage back to the attacker.<br />Removed at the start of <OwnerName />'s next <h>Natural Turn</h>."
   },
   "Reflect": {
     "Name": "Reflection",
-    "Description": "When attacked, deal <Level /> damage back to the attacker and remove this effect."
+    "Description": "When attacked, deal {{Level}} damage back to the attacker and remove this effect."
   },
   "NextAttackUp": {
     "Name": "Attack Boost",
-    "Description": "The next attack card played deals <Level /> more damage."
+    "Description": "The next attack card played deals {{Level}} more damage."
   },
   "ManaFreezed": {
     "Name": "Mana Freeze",
@@ -194,19 +195,19 @@
   },
   "NextTurnLoseHp": {
     "Name": "Next Turn Life Loss",
-    "Description": "At the start of <OwnerName />'s next turn, lose <Level /> life."
+    "Description": "At the start of <OwnerName />'s next turn, lose {{Level}} life."
   },
   "NextTurnGainBlock": {
     "Name": "Next Turn Block",
-    "Description": "At the start of <OwnerName />'s next turn, gain <Level /> <h>Block</h>."
+    "Description": "At the start of <OwnerName />'s next turn, gain {{Level}} <h>Block</h>."
   },
   "NextTurnGainShield": {
     "Name": "Next Turn Barrier",
-    "Description": "At the start of <OwnerName />'s next turn, gain <Level /> <h>Barrier</h>."
+    "Description": "At the start of <OwnerName />'s next turn, gain {{Level}} <h>Barrier</h>."
   },
   "NextTurnGainGraze": {
     "Name": "Next Turn Graze",
-    "Description": "At the start of <OwnerName />'s next turn, gain <Level /> <h>Graze</h>."
+    "Description": "At the start of <OwnerName />'s next turn, gain {{Level}} <h>Graze</h>."
   },
   "CantDrawThisTurn": {
     "Name": "Draw Negation",
@@ -222,11 +223,11 @@
   },
   "DroneBlock": {
     "Name": "Defense Matrix",
-    "Description": "At the end of <OwnerName />'s turn, gain <Level /> <h>Block</h>."
+    "Description": "At the end of <OwnerName />'s turn, gain {{Level}} <h>Block</h>."
   },
   "Drowning": {
     "Name": "Drowning",
-    "Description": "<OwnerName /> takes <Level /> damage at the end of their turn."
+    "Description": "<OwnerName /> takes {{Level}} damage at the end of their turn."
   },
   "Vampire": {
     "Name": "Vampire",
@@ -234,11 +235,11 @@
   },
   "Poison": {
     "Name": "Poison",
-    "Description": "At the start of <OwnerName />'s turn, they lose <Level /> life, then lose 1 <h>Poison</h>."
+    "Description": "At the start of <OwnerName />'s turn, they lose {{Level}} life, then lose 1 <h>Poison</h>."
   },
   "MaoyuBlock": {
     "Name": "Fluffy",
-    "Description": "<OwnerName /> gains <Level /> <h>Block</h> after being attacked."
+    "Description": "<OwnerName /> gains {{Level}} <h>Block</h> after being attacked."
   },
   "Servant": {
     "Name": "Summon",
@@ -246,43 +247,43 @@
   },
   "DeathExplodeNotCount": {
     "Name": "Revenge Bullet",
-    "Description": "Deal <Level /> damage to <PlayerName /> when <OwnerName /> is defeated.<br />Deal twice as much damage if detonated."
+    "Description": "Deal {{Level}} damage to <PlayerName /> when <OwnerName /> is defeated.<br />Deal twice as much damage if detonated."
   },
   "DeathExplodeCount": {
     "Name": "Revenge Bullet",
-    "Description": "When <OwnerName /> is defeated, it deals <Level /> damage to <PlayerName />.<br />Will detonate after <Count /> more turn$t(plurals.-s, { 'count': {{Count}} }), dealing twice that much damage."
+    "Description": "When <OwnerName /> is defeated, it deals {{Level}} damage to <PlayerName />.<br />Will detonate after {{Count}} more turn$t(plurals.-s, { 'count': {{Count}} }), dealing twice that much damage."
   },
   "DeathVulnerable": {
     "Name": "Deathly Pale",
-    "Description": "When <OwnerName /> is defeated, <PlayerName /> gains <Level /> <h>Vulnerable</h>."
+    "Description": "When <OwnerName /> is defeated, <PlayerName /> gains {{Level}} <h>Vulnerable</h>."
   },
   "LoveGirlDamageReduce": {
     "Name": "Lingering Regrets",
-    "Description": "<OwnerName />'s feelings are yet to be requited. She takes <Rate />% less damage."
+    "Description": "<OwnerName />'s feelings are yet to be requited. She takes {{Rate}}% less damage."
   },
   "LoveGirlDamageIncrease": {
     "Name": "Fluttering Heart",
-    "Description": "<OwnerName />'s feelings have been requited. She takes <Rate />% more damage."
+    "Description": "<OwnerName />'s feelings have been requited. She takes {{Rate}}% more damage."
   },
   "PhoneBillSe": {
     "Name": "Phone Bill",
-    "Description": "<OwnerName /> collects <Level /> <Money /> for every phone call.<br />Will drop <Count /> <Money /> when defeated."
+    "Description": "<OwnerName /> collects {{Level}} <Money /> for every phone call.<br />Will drop {{Count}} <Money /> when defeated."
   },
   "FoxCharm": {
     "Name": "Fox Charm",
-    "Description": "Only up to <Limit /> card$t(plurals.-s, { 'count': {{Limit}} }) can be played each turn.<br /><Count /> card$t(plurals.-s, { 'count': {{Count}} }) left.<br />Defeat the <h>Fox Youkai</h> to remove this effect."
+    "Description": "Only up to {{Limit}} card$t(plurals.-s, { 'count': {{Limit}} }) can be played each turn.<br />{{Count}} card$t(plurals.-s, { 'count': {{Count}} }) left.<br />Defeat the <h>Fox Youkai</h> to remove this effect."
   },
   "DeathPoison": {
     "Name": "Poison Death",
-    "Description": "When <OwnerName /> is defeated, <PlayerName /> gains <Level /> <h>Poison</h>."
+    "Description": "When <OwnerName /> is defeated, <PlayerName /> gains {{Level}} <h>Poison</h>."
   },
   "AbsorbPower": {
     "Name": "Red Orb",
-    "Description": "At the end of <OwnerName />'s turn, gain <Level /> <h>Firepower</h>."
+    "Description": "At the end of <OwnerName />'s turn, gain {{Level}} <h>Firepower</h>."
   },
   "AbsorbSpirit": {
     "Name": "Blue Orb",
-    "Description": "At the end of <OwnerName />'s turn, gain <Level /> <h>Spirit</h>."
+    "Description": "At the end of <OwnerName />'s turn, gain {{Level}} <h>Spirit</h>."
   },
   "Lunatic": {
     "Name": "Lunacy",
@@ -302,11 +303,11 @@
   },
   "RinSummon": {
     "Name": "Spirit Resurrection",
-    "Description": "<OwnerName /> can revive <Level /> Vengeful Spirits.<br />One is added every <Limit /> turns."
+    "Description": "<OwnerName /> can revive {{Level}} Vengeful Spirits.<br />One is added every {{Limit}} turns."
   },
   "RinAura": {
     "Name": "Blazing Fire",
-    "Description": "<h>Vengeful Spirits</h> summoned by <OwnerName /> deal <Level /> more damage with <h>Revenge Bullet</h>."
+    "Description": "<h>Vengeful Spirits</h> summoned by <OwnerName /> deal {{Level}} more damage with <h>Revenge Bullet</h>."
   },
   "Fengyin": {
     "Name": "Sealed",
@@ -318,15 +319,15 @@
   },
   "PrivateSquare": {
     "Name": "Silver Lockdown",
-    "Description": "For every <Limit /> cards played, <OwnerName /> deals <Level /> damage to <PlayerName />.<br /><Count /> card$t(plurals.-s, { 'count': {{Count}} }) left."
+    "Description": "For every {{Limit}} cards played, <OwnerName /> deals {{Level}} damage to <PlayerName />.<br />{{Count}} card$t(plurals.-s, { 'count': {{Count}} }) left."
   },
   "EnemyDayaojing": {
     "Name": "Daiyousei's Support",
-    "Description": "At the end of <OwnerName />'s turn, she gains <Level /> life."
+    "Description": "At the end of <OwnerName />'s turn, she gains {{Level}} life."
   },
   "EnemyLarva": {
     "Name": "Larva's Wings",
-    "Description": "Whenever <PlayerName /> deals attack damage to <OwnerName />, she gains <Level /> <h>Poison</h>."
+    "Description": "Whenever <PlayerName /> deals attack damage to <OwnerName />, she gains {{Level}} <h>Poison</h>."
   },
   "EnemyLily": {
     "Name": "Lily White's Announcement",
@@ -334,7 +335,7 @@
   },
   "EnemyMaid": {
     "Name": "Kasumi's Cleanup",
-    "Description": "At the end of <OwnerName />'s turn, she deals <Level /> damage to <PlayerName />."
+    "Description": "At the end of <OwnerName />'s turn, she deals {{Level}} damage to <PlayerName />."
   },
   "KoishiUnknown": {
     "Name": "Unpredictable",
@@ -342,11 +343,11 @@
   },
   "ShenlingGold": {
     "Name": "Gift of Wealth",
-    "Description": "<OwnerName /> drops <Level /> <Money /> when defeated."
+    "Description": "<OwnerName /> drops {{Level}} <Money /> when defeated."
   },
   "ShenlingHp": {
     "Name": "Gift of Elegance",
-    "Description": "When <OwnerName /> is defeated, <PlayerName /> gains <Level /> maximum life."
+    "Description": "When <OwnerName /> is defeated, <PlayerName /> gains {{Level}} maximum life."
   },
   "Appliance": {
     "Name": "Household Appliance",
@@ -358,19 +359,19 @@
   },
   "TurnStartPurify": {
     "Name": "Next Turn Purify",
-    "Description": "At the start of <PlayerName />'s next turn, <h>Purify</h> <Level />.<br />Remove this effect at the end of the turn."
+    "Description": "At the start of <PlayerName />'s next turn, <h>Purify</h> {{Level}}.<br />Remove this effect at the end of the turn."
   },
   "RockHard": {
     "Name": "Rock Hard!",
-    "Description": "<OwnerName /> takes <Level /> less damage from unblocked attacks."
+    "Description": "<OwnerName /> takes {{Level}} less damage from unblocked attacks."
   },
   "RockHardAura": {
     "Name": "Keystone Protection",
-    "Description": "<OwnerName /> is protected by a keystone, taking <Level /> less damage from unblocked attacks."
+    "Description": "<OwnerName /> is protected by a keystone, taking {{Level}} less damage from unblocked attacks."
   },
   "LouguanJianSe": {
     "Name": "Roukanken",
-    "Description": "After <OwnerName /> deals attack damage, apply <Level /> <h>Lock On</h> to the target."
+    "Description": "After <OwnerName /> deals attack damage, apply {{Level}} <h>Lock On</h> to the target."
   },
   "KokoroXi": {
     "Name": "Joy",
@@ -378,15 +379,15 @@
   },
   "KokoroNu": {
     "Name": "Anger",
-    "Description": "After <OwnerName /> acts, all enemies gain <Level /> <h>Firepower</h>. (Already occurred)"
+    "Description": "After <OwnerName /> acts, all enemies gain {{Level}} <h>Firepower</h>. (Already occurred)"
   },
   "KokoroYou": {
     "Name": "Sorrow",
-    "Description": "After <OwnerName /> acts, <PlayerName /> gains <Level /> <h>Weak</h>. (Already occurred)"
+    "Description": "After <OwnerName /> acts, <PlayerName /> gains {{Level}} <h>Weak</h>. (Already occurred)"
   },
   "KokoroRenzhen": {
     "Name": "Serious",
-    "Description": "After <OwnerName /> acts, she loses all <h>Dark Emotions</h> and deals <Level /> more damage to <PlayerName /> for each 1 <h>Dark Emotion</h> lost this way. (Already occurred)"
+    "Description": "After <OwnerName /> acts, she loses all <h>Dark Emotions</h> and deals {{Level}} more damage to <PlayerName /> for each 1 <h>Dark Emotion</h> lost this way. (Already occurred)"
   },
   "KokoroDarkPower": {
     "Name": "Gathering of Dark Emotions",
@@ -399,12 +400,12 @@
   },
   "LongEscape": {
     "Name": "Ease Up",
-    "Description": "<OwnerName /> will leave combat when her life is less than <Level />.",
-    "Description_1.7.0": "<OwnerName /> will leave combat when her life is less than <Level />.<br />Will drop <Level /> <Money /> when defeated."
+    "Description": "<OwnerName /> will leave combat when her life is less than {{Level}}.",
+    "Description_1.7.0": "<OwnerName /> will leave combat when her life is less than {{Level}}.<br />Will drop {{Level}} <Money /> when defeated."
   },
   "FlatPeach": {
     "Name": "Heavenly Peach",
-    "Description": "Whenever <OwnerName /> takes damage, she gains <Level /> life."
+    "Description": "Whenever <OwnerName /> takes damage, she gains {{Level}} life."
   },
   "EnemyEnergy": {
     "Name": "Energy",
@@ -416,23 +417,23 @@
   },
   "YuyukoDeath": {
     "Name": "Law of Mortality",
-    "Description": "At the end of <OwnerName />'s turn, lose <Level /> life.<br /><OwnerName /> can't gain life."
+    "Description": "At the end of <OwnerName />'s turn, lose {{Level}} life.<br /><OwnerName /> can't gain life."
   },
   "FastAttack": {
     "Name": "Apex Speedster",
-    "Description": "After playing the first card each turn, <OwnerName /> deals <Level /> <h>Attack</h> damage to <PlayerName />."
+    "Description": "After playing the first card each turn, <OwnerName /> deals {{Level}} <h>Attack</h> damage to <PlayerName />."
   },
   "PowerByDefense": {
     "Name": "Unfaltering Shield",
-    "Description": "Whenever a defense card is played, <OwnerName /> gains <Level /> <h>Firepower</h>."
+    "Description": "Whenever a defense card is played, <OwnerName /> gains {{Level}} <h>Firepower</h>."
   },
   "PurifyModule": {
     "Name": "Purification Module",
-    "Description": "Whenever <OwnerName /> hits <PlayerName /> with an attack, <h>Purify</h> <Level /> at the start of <PlayerName />'s next turn."
+    "Description": "Whenever <OwnerName /> hits <PlayerName /> with an attack, <h>Purify</h> {{Level}} at the start of <PlayerName />'s next turn."
   },
   "LightingModule": {
     "Name": "Flash Module",
-    "Description": "Whenever <OwnerName /> hits <PlayerName /> with an attack, add <Level /> <h>Glamorous Starlight$t(plurals.-s, { 'count': {{Level}} })</h> to the draw pile."
+    "Description": "Whenever <OwnerName /> hits <PlayerName /> with an attack, add {{Level}} <h>Glamorous Starlight$t(plurals.-s, { 'count': {{Level}} })</h> to the draw pile."
   },
   "AccuracyModule": {
     "Name": "Guidance Module",
@@ -440,7 +441,7 @@
   },
   "EnemyTuanzi": {
     "Name": "Delicious Dango",
-    "Description": "At the end of <OwnerName />'s turn, they gain <Level /> life."
+    "Description": "At the end of <OwnerName />'s turn, they gain {{Level}} life."
   },
   "LimaoDisguiser": {
     "Name": "Transforming Trick",
@@ -464,7 +465,7 @@
   },
   "Sleep": {
     "Name": "Devourer of Dreams",
-    "Description": "<OwnerName />'s <h>Barrier</h> is replenished to <Level /> at the end of her turn.<br />Wakes up when dealt damage or after <Count /> turns."
+    "Description": "<OwnerName />'s <h>Barrier</h> is replenished to {{Level}} at the end of her turn.<br />Wakes up when dealt damage or after {{Count}} turns."
   },
   "DreamMaster": {
     "Name": "Creator of Dreams",
@@ -476,19 +477,19 @@
   },
   "Curiosity": {
     "Name": "I'm Really Curious!",
-    "Description": "Whenever <PlayerName /> plays an ability card, <OwnerName /> gains <Level /> <h>Firepower</h>."
+    "Description": "Whenever <PlayerName /> plays an ability card, <OwnerName /> gains {{Level}} <h>Firepower</h>."
   },
   "ScarletDestiny": {
     "Name": "Scarlet Fate",
-    "Description": "After <Limit /> cards are played, <OwnerName /> ends <PlayerName />'s turn.<br /><hd>(<Count /> card$t(plurals.-s, { 'count': {{Count}} }) left.)</hd>"
+    "Description": "After {{Limit}} cards are played, <OwnerName /> ends <PlayerName />'s turn.<br /><hd>({{Count}} card$t(plurals.-s, { 'count': {{Count}} }) left.)</hd>"
   },
   "JunkoPurify": {
     "Name": "Purifying Light",
-    "Description": "Whenever <PlayerName /> plays a card, <h>Purify</h> <Level />."
+    "Description": "Whenever <PlayerName /> plays a card, <h>Purify</h> {{Level}}."
   },
   "JunkoLily": {
     "Name": "Lilies of Murderous Intent",
-    "Description": "Whenever <h>Purifying Light</h> triggers, <PlayerName /> loses <Level /> life."
+    "Description": "Whenever <h>Purifying Light</h> triggers, <PlayerName /> loses {{Level}} life."
   },
   "JunkoColor": {
     "Name": "Overflowing Blemishes",
@@ -496,12 +497,12 @@
   },
   "SingleJiandaoSe": {
     "Name": "Giant Scissor Blade",
-    "Description": "Whenever <PlayerName /> plays a card, she takes <Level /> damage."
+    "Description": "Whenever <PlayerName /> plays a card, she takes {{Level}} damage."
   },
   "ShendengSe": {
     "Name": "Teapot With Long Spout",
-    "Description": "At the end of <OwnerName />'s turn, <PlayerName /> randomly gains <Level /> <h>Weak</h>, <h>Frail</h> or <h>Vulnerable</h>.",
-    "Description_1.7.0": "After all enemies take their turn, <PlayerName /> randomly gains <Level /> <h>Weak</h>, <h>Frail</h> or <h>Vulnerable</h>."
+    "Description": "At the end of <OwnerName />'s turn, <PlayerName /> randomly gains {{Level}} <h>Weak</h>, <h>Frail</h> or <h>Vulnerable</h>.",
+    "Description_1.7.0": "After all enemies take their turn, <PlayerName /> randomly gains {{Level}} <h>Weak</h>, <h>Frail</h> or <h>Vulnerable</h>."
   },
   "HolyGrailSe": {
     "Name": "Overdecorated Gold Cup",
@@ -513,16 +514,16 @@
   },
   "MadokaBowSe": {
     "Name": "Bow Which Shoots Light",
-    "Description": "At the end of <OwnerName />'s turn, add <Level /> random Status cards to the draw pile.",
-    "Description_1.6.0": "At the end of <OwnerName />'s turn, add <Level /> random Status cards, shuffle half of them to the draw pile and the other half to the discard pile."
+    "Description": "At the end of <OwnerName />'s turn, add {{Level}} random Status cards to the draw pile.",
+    "Description_1.6.0": "At the end of <OwnerName />'s turn, add {{Level}} random Status cards, shuffle half of them to the draw pile and the other half to the discard pile."
   },
   "QiannianShenqiSe": {
     "Name": "Pyramid-Shaped Puzzle",
-    "Description": "<PlayerName /> may only draw up to <Limit /> cards each turn.<br /><hd>(<Count /> card$t(plurals.-s, { 'count': {{Count}} }) left.)</hd>"
+    "Description": "<PlayerName /> may only draw up to {{Limit}} cards each turn.<br /><hd>({{Count}} card$t(plurals.-s, { 'count': {{Count}} }) left.)</hd>"
   },
   "InfinityGemsSe": {
     "Name": "Glove With Embedded Gems",
-    "Description": "At the start of <OwnerName />'s turn, <h>Exile</h> half of all cards in combat, regardless of where they are located.<br /><Count /> times remain."
+    "Description": "At the start of <OwnerName />'s turn, <h>Exile</h> half of all cards in combat, regardless of where they are located.<br />{{Count}} times remain."
   },
   "SakuraWandSe": {
     "Name": "Winged Key",
@@ -542,28 +543,28 @@
   },
   "FreeFlySe": {
     "Name": "Freefly",
-    "Description": "At the start of <PlayerName />'s turn, add <Level /> <Mana />."
+    "Description": "At the start of <PlayerName />'s turn, add {{Level}} <Mana />."
   },
   "DoubleLianhuadieSe": {
     "Name": "Dichromatic Lotus Butterfly",
-    "Description": "Whenever <PlayerName /> gains <h>Block</h> or <h>Barrier</h>, she deals <Level /> damage to a random enemy."
+    "Description": "Whenever <PlayerName /> gains <h>Block</h> or <h>Barrier</h>, she deals {{Level}} damage to a random enemy."
   },
   "DanceAroundLakeSe": {
     "Name": "Lakeside Dance",
-    "Description": "Whenever a card is <h>Exiled</h>, draw <Level /> card$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "Whenever a card is <h>Exiled</h>, draw {{Level}} card$t(plurals.-s, { 'count': {{Level}} })."
   },
   "EvilTuiZhiSe": {
     "Name": "Evil Exterminate",
     "Description": "The next attack card$t(plurals.-s, { 'count': {{Level}} }) activated deal$t(subjects.-s, { 'count': {{Level}} }) double damage.",
-    "Description_1.6.0": "The next attack card$t(plurals.-s, { 'count': {{Level}} }) activated will be played twice this turn."
+    "Description_1.6.0": "The next $t(plurals.count, { 'count': {{Level}} })attack card$t(plurals.-s, { 'count': {{Level}} }) activated will be played twice this turn."
   },
   "YinyangXueyinSe": {
     "Name": "Yin-Yang Rune",
-    "Description": "After playing a <h>Yin-Yang Orb</h>, gain <Level /> <h>Temporary Firepower</h> and <h>Temporary Spirit</h>."
+    "Description": "After playing a <h>Yin-Yang Orb</h>, gain {{Level}} <h>Temporary Firepower</h> and <h>Temporary Spirit</h>."
   },
   "BoliPhantomSe": {
     "Name": "Hakurei Phantom",
-    "Description": "Whenever a card that isn't <h>Persuasion Needle</h> is <h>Exiled</h>, add <Level /> <h>Persuasion Needle$t(plurals.-s, { 'count': {{Level}} })</h> to the hand that <h>temporarily cost$t(subjects.-s, { 'count': {{Level}} })</h> <Mana />."
+    "Description": "Whenever a card that isn't <h>Persuasion Needle</h> is <h>Exiled</h>, add {{Level}} <h>Persuasion Needle$t(plurals.-s, { 'count': {{Level}} })</h> to the hand that <h>temporarily cost$t(subjects.-s, { 'count': {{Level}} })</h> <Mana />."
   },
   "TaijiLiangyiSe": {
     "Name": "The Birth of Yin-Yang",
@@ -571,31 +572,31 @@
   },
   "HuanxiangBlockSe": {
     "Name": "Edge of Fantasy",
-    "Description": "Whenever a card is <h>Exiled</h>, <PlayerName /> gains <Level /> <h>Block</h>."
+    "Description": "Whenever a card is <h>Exiled</h>, <PlayerName /> gains {{Level}} <h>Block</h>."
   },
   "ReimuFestivalSe": {
     "Name": "Dance of Sacred Sakura",
-    "Description": "At the start of <PlayerName />'s turn, gain <Level /> <h>Temporary Firepower</h>."
+    "Description": "At the start of <PlayerName />'s turn, gain {{Level}} <h>Temporary Firepower</h>."
   },
   "ReimuShrineSe": {
     "Name": "Hakurei Temple Fair",
-    "Description": "At the start of <PlayerName />'s turn, gain <Level /> <h>Temporary Spirit</h>."
+    "Description": "At the start of <PlayerName />'s turn, gain {{Level}} <h>Temporary Spirit</h>."
   },
   "ReverseJiejieSe": {
     "Name": "Reverse Boundary",
-    "Description": "Whenever <PlayerName /> loses a <h>Buff</h>, she gains <Level /> <h>Barrier</h>."
+    "Description": "Whenever <PlayerName /> loses a <h>Buff</h>, she gains {{Level}} <h>Barrier</h>."
   },
   "ReimuFreeAttackSe": {
     "Name": "Fleeting Fantasy",
-    "Description": "The next <Level /> attack card$t(plurals.-s, { 'count': {{Level}} }) played cost <Mana /> to play."
+    "Description": "The next {{Level}} attack card$t(plurals.-s, { 'count': {{Level}} }) played cost <Mana /> to play."
   },
   "MomentPowerSe": {
     "Name": "Instant Dimensional Rift",
-    "Description": "Whenever <OwnerName /> gains <h>Temporary Firepower</h> or <h>Temporary Spirit</h>, convert <Level /> of them into <h>Firepower</h> or <h>Spirit</h>, respectively."
+    "Description": "Whenever <OwnerName /> gains <h>Temporary Firepower</h> or <h>Temporary Spirit</h>, convert {{Level}} of them into <h>Firepower</h> or <h>Spirit</h>, respectively."
   },
   "ReimuSilenceSe": {
     "Name": "\"Fantasy Seal -Silence-\"",
-    "Description": "For every <Limit /> card$t(plurals.-s, { 'count': {{Limit}} }) drawn outside of the draw step, deal <Damage /> attack damage to each enemy.<br /><Count /> card$t(plurals.-s, { 'count': {{Count}} }) left."
+    "Description": "For every {{Limit}} card$t(plurals.-s, { 'count': {{Limit}} }) drawn outside of the draw step, deal {{Damage}} attack damage to each enemy.<br />{{Count}} card$t(plurals.-s, { 'count': {{Count}} }) left."
   },
   "SenluoJiejieSe": {
     "Name": "Aggregate Border",
@@ -607,7 +608,7 @@
   },
   "ReimuGraceSe": {
     "Name": "Hakurei's Providence",
-    "Description": "At the start of <PlayerName />'s turn, gain <Level /> <h>Divine Favor</h>."
+    "Description": "At the start of <PlayerName />'s turn, gain {{Level}} <h>Divine Favor</h>."
   },
   "ReimuEvilTerminatorSe": {
     "Name": "Ace Exterminator",
@@ -615,19 +616,19 @@
   },
   "AutoQumobangSe": {
     "Name": "Furious Purification Rod",
-    "Description": "Draw <Level /> more card$t(plurals.-s, { 'count': {{Level}} }) during the draw step.<br />Remaining Turns: <Count />"
+    "Description": "Draw {{Level}} more card$t(plurals.-s, { 'count': {{Level}} }) during the draw step.<br />Remaining Turns: {{Count}}"
   },
   "Charging": {
     "Name": "Charge",
-    "Description": "When <PlayerName /> has <TriggerLevel /> or more <h>Charge</h>, she enters <h>Burst</h>."
+    "Description": "When <PlayerName /> has {{TriggerLevel}} or more <h>Charge</h>, she enters <h>Burst</h>."
   },
   "Burst": {
     "Name": "Burst",
-    "Description": "When <PlayerName /> enters <h>Burst</h>, gain <Mana />.<br />All attacks deal <DamageRate /> times as much damage.<br />At the end of the turn, lose <h>Burst</h>."
+    "Description": "When <PlayerName /> enters <h>Burst</h>, gain <Mana />.<br />All attacks deal {{DamageRate}} times as much damage.<br />At the end of the turn, lose <h>Burst</h>."
   },
   "Concentration": {
     "Name": "Concentration",
-    "Description": "The next $t(plurals.level, { 'count': {{Level}} })<h>Overdrive</h> effect$t(plurals.-s, { 'count': {{Level}} }) do$t(subjects.-es, { 'count': {{Level}} }) not cost <h>Charge</h> to activate."
+    "Description": "The next $t(plurals.count, { 'count': {{Level}} })<h>Overdrive</h> effect$t(plurals.-s, { 'count': {{Level}} }) do$t(subjects.-es, { 'count': {{Level}} }) not cost <h>Charge</h> to activate."
   },
   "BurstUpgrade": {
     "Name": "All Out",
@@ -635,15 +636,15 @@
   },
   "BurstDrawSe": {
     "Name": "Speed Duel",
-    "Description": "When entering <h>Burst</h>, draw <Level /> card$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "When entering <h>Burst</h>, draw {{Level}} card$t(plurals.-s, { 'count': {{Level}} })."
   },
   "SolarSystemSe": {
     "Name": "Orrery's Sun",
-    "Description": "At the start of <PlayerName />'s turn, gain <Level /> <h>Charge</h>."
+    "Description": "At the start of <PlayerName />'s turn, gain {{Level}} <h>Charge</h>."
   },
   "ScryBlockSe": {
     "Name": "Premeditation",
-    "Description": "Whenever <PlayerName /> <h>scries</h>, she gains <Level /> <h>Block</h>."
+    "Description": "Whenever <PlayerName /> <h>scries</h>, she gains {{Level}} <h>Block</h>."
   },
   "LearnAstrologySe": {
     "Name": "Astrology Study",
@@ -651,31 +652,31 @@
   },
   "PotionJungleSe": {
     "Name": "Fluorescent Forest",
-    "Description": "At the end of <PlayerName />'s turn, add <h><Level /> Unstable Potion$t(plurals.-s, { 'count': {{Level}} })</h> to the discard pile."
+    "Description": "At the end of <PlayerName />'s turn, add <h>{{Level}} Unstable Potion$t(plurals.-s, { 'count': {{Level}} })</h> to the discard pile."
   },
   "UpgradePotionSe": {
     "Name": "Refine Potion",
-    "Description": "At the end of <PlayerName />'s turn, increase the damage dealt by <h>Unstable Potions</h> in the draw and discard piles by <Level />."
+    "Description": "At the end of <PlayerName />'s turn, increase the damage dealt by <h>Unstable Potions</h> in the draw and discard piles by {{Level}}."
   },
   "PotionBaseDamageSe": {
     "Name": "Explosive Components",
-    "Description": "<h>Unstable Potions</h> deal <Level /> more damage."
+    "Description": "<h>Unstable Potions</h> deal {{Level}} more damage."
   },
   "MasterOfCollectionSe": {
     "Name": "Master of Collection",
-    "Description": "Whenever a card is <h>Retained</h>, reduce its cost by <Level /> random mana this combat."
+    "Description": "Whenever a card is <h>Retained</h>, reduce its cost by {{Level}} random mana this combat."
   },
   "PotionDefenseSe": {
     "Name": "Shooting Echo",
-    "Description": "In this turn, whenever an <h>Unstable Potion</h> is activated, gain <Level /> <h>Barrier</h>."
+    "Description": "In this turn, whenever an <h>Unstable Potion</h> is activated, gain {{Level}} <h>Barrier</h>."
   },
   "ChargingPotionSe": {
     "Name": "Radioactive Elements",
-    "Description": "Whenever an <h>Unstable Potion</h> is activated, gain <Level /> <h>Charge</h>."
+    "Description": "Whenever an <h>Unstable Potion</h> is activated, gain {{Level}} <h>Charge</h>."
   },
   "PoisonPotionSe": {
     "Name": "Witch's Crucible",
-    "Description": "Whenever an <h>Unstable Potion</h> is activated, it also applies <Level /> <h>Poison</h> to its target."
+    "Description": "Whenever an <h>Unstable Potion</h> is activated, it also applies {{Level}} <h>Poison</h> to its target."
   },
   "ColdPotionSe": {
     "Name": "Cooling Agent",
@@ -683,35 +684,35 @@
   },
   "SplitPotionSe": {
     "Name": "Twofold Chemicals",
-    "Description": "<h>Unstable Potions</h> deal damage <Level /> additional time$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "<h>Unstable Potions</h> deal damage {{Level}} additional time$t(plurals.-s, { 'count': {{Level}} })."
   },
   "TimeAuraSe": {
     "Name": "Time Pulse",
-    "Description": "At the end of <PlayerName />'s turn, deal <Level /> damage to all enemies.<br />Lose a level for each enemy damaged this way."
+    "Description": "At the end of <PlayerName />'s turn, deal {{Level}} damage to all enemies.<br />Lose a level for each enemy damaged this way."
   },
   "GainKnifeSe": {
     "Name": "Starry Sword Dance",
-    "Description": "At the start of <PlayerName />'s turn, add <Level /> <h>Throwing Kni$t(plurals.-fe, { 'count': {{Level}} })</h> to the hand."
+    "Description": "At the start of <PlayerName />'s turn, add {{Level}} <h>Throwing Kni$t(plurals.-fe, { 'count': {{Level}} })</h> to the hand."
   },
   "SakuyaInvestigateSe": {
     "Name": "Time Stop Detective",
-    "Description": "At the start of <PlayerName />'s extra turn, apply <Level /> <h>Lock On</h> to each enemy."
+    "Description": "At the start of <PlayerName />'s extra turn, apply {{Level}} <h>Lock On</h> to each enemy."
   },
   "BladePowerSe": {
     "Name": "Dazzling Dash",
-    "Description": "Whenever a <h>Throwing Knife</h> is played, add <Level /> random attack card$t(plurals.-s, { 'count': {{Level}} }) to the hand. $t(subjects.It, { 'count': {{Level}} }) <h>temporarily cost$t(subjects.-s, { 'count': {{Level}} })</h> <Mana /> and $t(subjects.has, { 'count': {{Level}} }) <h>Exile</h> and <h>Ethereal</h>."
+    "Description": "Whenever a <h>Throwing Knife</h> is played, add {{Level}} random attack card$t(plurals.-s, { 'count': {{Level}} }) to the hand. $t(subjects.It, { 'count': {{Level}} }) <h>temporarily cost$t(subjects.-s, { 'count': {{Level}} })</h> <Mana /> and $t(subjects.has, { 'count': {{Level}} }) <h>Exile</h> and <h>Ethereal</h>."
   },
   "PerfectServantUSe": {
     "Name": "Additional Solutions",
-    "Description": "At the start of <OwnerName />'s next turn, gain <Level /> <Mana /> and draw <Level /> card$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "At the start of <OwnerName />'s next turn, gain {{Level}} <Mana /> and draw {{Level}} card$t(plurals.-s, { 'count': {{Level}} })."
   },
   "PerfectServantWSe": {
     "Name": "Ready to Go",
-    "Description": "After <OwnerName />'s next draw step, all cards in the hand <h>temporarily cost</h> <Level /> random mana less to play."
+    "Description": "After <OwnerName />'s next draw step, all cards in the hand <h>temporarily cost</h> {{Level}} random mana less to play."
   },
   "EvilMaidSe": {
     "Name": "Devil's Maid",
-    "Description": "<OwnerName />'s attacks deal double damage for the next $t(plurals.level, { 'count': {{Level}} })turn$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "<OwnerName />'s attacks deal double damage for the next $t(plurals.count, { 'count': {{Level}} })turn$t(plurals.-s, { 'count': {{Level}} })."
   },
   "EvilMaidDoubleAttack": {
     "Name": "Power of the Devil",
@@ -719,27 +720,27 @@
   },
   "MihuanJackSe": {
     "Name": "Jack the Ludo Bile",
-    "Description": "At the start of <PlayerName />'s turn, gain <Level /> <h>Time Pulse</h>."
+    "Description": "At the start of <PlayerName />'s turn, gain {{Level}} <h>Time Pulse</h>."
   },
   "StopTimeSe": {
     "Name": "Frozen Time",
-    "Description": "When <PlayerName />'s turn ends, keep <Level /> random unspent mana instead of losing it."
+    "Description": "When <PlayerName />'s turn ends, keep {{Level}} random unspent mana instead of losing it."
   },
   "SakuyaKillerSe": {
     "Name": "Ripper in the Fog",
-    "Description": "At the end of <PlayerName />'s turn and whenever an enemy is defeated, add <h><Level /> Throwing Kni$t(plurals.-fe, { 'count': {{Level}} })</h> to the draw pile."
+    "Description": "At the end of <PlayerName />'s turn and whenever an enemy is defeated, add <h>{{Level}} Throwing Kni$t(plurals.-fe, { 'count': {{Level}} })</h> to the draw pile."
   },
   "SilverBladeSe": {
     "Name": "Silver Dimension",
-    "Description": "After an attack card is activated, gain <Level /> <h>Barrier</h>."
+    "Description": "After an attack card is activated, gain {{Level}} <h>Barrier</h>."
   },
   "SpecialClockSe": {
     "Name": "Special Stopwatch",
-    "Description": "At the start of <PlayerName />'s turn, select $t(plurals.upTo, { 'count': {{Level}} }) $t(plurals.level, { 'count': {{Level}} })card$t(plurals.-s, { 'count': {{Level}} }) and discard them, draw as much as discarded."
+    "Description": "At the start of <PlayerName />'s turn, select $t(plurals.upTo, { 'count': {{Level}} }) $t(plurals.count, { 'count': {{Level}} })card$t(plurals.-s, { 'count': {{Level}} }) and discard them, draw as much as discarded."
   },
   "KnifeWithLockedOn": {
     "Name": "You Are Next!",
-    "Description": "<h>Throwing Knives</h> apply <Level /> <h>Lock On</h> when played."
+    "Description": "<h>Throwing Knives</h> apply {{Level}} <h>Lock On</h> when played."
   },
   "ClockCorpseSe": {
     "Name": "Clock Corpse",
@@ -750,8 +751,8 @@
     "Description": "<PlayerName />'s attacks deal no damage this turn."
   },
   "DrawPhaseAddKnife": {
-    "Name": "Turn Start Gain <h>Knives</h> Instead of Draw Cards",
-    "Description": "Skip the card drawing phase of turn starting, add <Limit /> <h>Knives</h> to hand instead."
+    "Name": "Turn Start Gain Knives Instead of Draw Cards",
+    "Description": "Skip the card drawing phase of turn starting, add {{Limit}} <h>Knives</h> to hand instead."
   },
   "BrokenTimelineSe": {
     "Name": "Broken Timeline",
@@ -759,7 +760,7 @@
   },
   "DangerousMagicianSe": {
     "Name": "Dangerous Illusionist",
-    "Description": "Whenever a <h>Throwing Knife</h> is activated, <PlayerName /> gains <Level /> <h>Time Pulse</h>."
+    "Description": "Whenever a <h>Throwing Knife</h> is activated, <PlayerName /> gains {{Level}} <h>Time Pulse</h>."
   },
   "AutoKnifeSe": {
     "Name": "Bewitched Silver Knife",
@@ -771,59 +772,59 @@
   },
   "KnifeDamageUpSe": {
     "Name": "Propelling Silver",
-    "Description": "<h>Throwing Knives</h> deal <Level /> more damage."
+    "Description": "<h>Throwing Knives</h> deal {{Level}} more damage."
   },
   "TimeMagicSe": {
     "Name": "Time Magic",
-    "Description": "At the start of <PlayerName />'s extra turn, choose <Level /> of <Limit /> <hp>completely random</hp> non-Common card$t(plurals.-s, { 'count': {{Limit}} }) to the hand. $t(subjects.It, { 'count': {{Level}} }) $t(subjects.has, { 'count': {{Level}} }) <h>Exile</h>, and <h>Ethereal</h>, and mana of any color can be spent to pay $t(dependentPossessives.its, { 'count': {{Level}} }) cost$t(plurals.-s, { 'count': {{Level}} }), which is reduced by <Mana />."
+    "Description": "At the start of <PlayerName />'s extra turn, choose {{Level}} of {{Limit}} <hp>completely random</hp> non-Common card$t(plurals.-s, { 'count': {{Limit}} }) to the hand. $t(subjects.It, { 'count': {{Level}} }) $t(subjects.has, { 'count': {{Level}} }) <h>Exile</h>, and <h>Ethereal</h>, and mana of any color can be spent to pay $t(dependentPossessives.its, { 'count': {{Level}} }) cost$t(plurals.-s, { 'count': {{Level}} }), which is reduced by <Mana />."
   },
   "Cold": {
     "Name": "Cold",
-    "Description": "At the start of <OwnerName />'s turn, they lose <BaseDamage /> life and lose <h>Cold</h>.<br />Whenever <h>Cold</h> is applied to <OwnerName />, they lose <StackMultiply /> times that much life. (<StackDamage /> life.)"
+    "Description": "At the start of <OwnerName />'s turn, they lose {{BaseDamage}} life and lose <h>Cold</h>.<br />Whenever <h>Cold</h> is applied to <OwnerName />, they lose {{StackMultiply}} times that much life. ({{StackDamage}} life.)"
   },
   "ColdUp": {
     "Name": "Bone-chilling Cold",
-    "Description": "The damage multiplier when re-applying <h>Cold</h> is increased by <Level />."
+    "Description": "The damage multiplier when re-applying <h>Cold</h> is increased by {{Level}}."
   },
   "NextTurnColdAll": {
     "Name": "Winter is Coming",
-    "Description": "At the start of <OwnerName />'s next turn, apply <h>Cold</h> to each enemy <Level /> time$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "At the start of <OwnerName />'s next turn, apply <h>Cold</h> to each enemy {{Level}} time$t(plurals.-s, { 'count': {{Level}} })."
   },
   "FreezeBulletSe": {
     "Name": "Freeze Shot",
-    "Description": "Apply <h>Cold</h> to the next enem$t(plurals.-y, { 'count': {{Level}} }) to attack <OwnerName />.<br />Remove this effect at the start of <OwnerName />'s next turn."
+    "Description": "Apply <h>Cold</h> to the next $t(plurals.count, { 'count': {{Level}} })enem$t(plurals.-y, { 'count': {{Level}} }) to attack <OwnerName />.<br />Remove this effect at the start of <OwnerName />'s next turn."
   },
   "FrostArmor": {
     "Name": "Frost Armor",
-    "Description": "At the start of <OwnerName />'s turn, gain <Level /> <h>Block</h> and lose 1 <h>Frost Armor</h>.<br />Whenever <OwnerName /> is dealt attack damage, they lose 1 <h>Frost Armor</h>."
+    "Description": "At the start of <OwnerName />'s turn, gain {{Level}} <h>Block</h> and lose 1 <h>Frost Armor</h>.<br />Whenever <OwnerName /> is dealt attack damage, they lose 1 <h>Frost Armor</h>."
   },
   "IceMatrixSe": {
     "Name": "Frozen Matrix",
-    "Description": "Whenever <PlayerName /> applies <h>Cold</h> to an enemy, gain <Level /> <h>Frost Armor</h>."
+    "Description": "Whenever <PlayerName /> applies <h>Cold</h> to an enemy, gain {{Level}} <h>Frost Armor</h>."
   },
   "DeepFreezeSe": {
     "Name": "Icicle Dance",
-    "Description": "Whenever a blue card is played, <PlayerName /> gains <Level /> <h>Temporary Firepower</h>."
+    "Description": "Whenever a blue card is played, <PlayerName /> gains {{Level}} <h>Temporary Firepower</h>."
   },
   "Immune": {
     "Name": "Ice Block",
-    "Description": "<OwnerName /> can't lose life for <Duration /> turn$t(plurals.-s, { 'count': {{Duration}} })."
+    "Description": "<OwnerName /> can't lose life for {{Duration}} turn$t(plurals.-s, { 'count': {{Duration}} })."
   },
   "ExtraBlizzard": {
     "Name": "Blizzard's Advent",
-    "Description": "At the start of <OwnerName />'s next turn, she deals <Damage /> <h>Accurate</h> damage and applies <h>Cold</h> to each enemy."
+    "Description": "At the start of <OwnerName />'s next turn, she deals {{Damage}} <h>Accurate</h> damage and applies <h>Cold</h> to each enemy."
   },
   "ExtraDraw": {
     "Name": "Fairy Intellect",
-    "Description": "At the start of <OwnerName />'s turn, draw <Level /> additional card$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "At the start of <OwnerName />'s turn, draw {{Level}} additional card$t(plurals.-s, { 'count': {{Level}} })."
   },
   "FairyTreeSe": {
     "Name": "Fairies' Abode",
-    "Description": "Whenever a <h>Teammate</h> is summoned by playing <h>Teammate</h> card, gain <Level /> <h>Block</h>."
+    "Description": "Whenever a <h>Teammate</h> is summoned by playing <h>Teammate</h> card, gain {{Level}} <h>Block</h>."
   },
   "MinengZhuruSe": {
     "Name": "Mental Energy Injection",
-    "Description": "The passive effects of summoned <h>Teammate</h> cards in the hand trigger <Level /> additional time$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "The passive effects of summoned <h>Teammate</h> cards in the hand trigger {{Level}} additional time$t(plurals.-s, { 'count': {{Level}} })."
   },
   "ColdHeartedSe": {
     "Name": "Ice-Blooded",
@@ -831,15 +832,15 @@
   },
   "FriendDrawSe": {
     "Name": "Garden Gathering",
-    "Description": "Whenever a <h>Teammate</h>'s <ha>Active Skill</ha> or <hu>Ultimate Skill</hu> is activated, draw <Level /> card$t(plurals.-s, { 'count': {{Level}} }).<br />Whenever an <hu>Ultimate Skill</hu> is activated, gain <Level /> random mana."
+    "Description": "Whenever a <h>Teammate</h>'s <ha>Active Skill</ha> or <hu>Ultimate Skill</hu> is activated, draw {{Level}} card$t(plurals.-s, { 'count': {{Level}} }).<br />Whenever an <hu>Ultimate Skill</hu> is activated, gain {{Level}} random mana."
   },
   "ForeverCoolSe": {
     "Name": "The Ever Cool Season Fantasia",
-    "Description": "When a <h>Teammate</h>'s <ha>Active Skill</ha> or <hu>Ultimate Skill</hu> is activated, apply <h>Cold</h> to <Level /> random enem$t(plurals.-y, { 'count': {{Level}} }).<br />Whenever an enemy gains <h>Cold</h>, <Level /> random <h>Teammate$t(plurals.-s, { 'count': {{Level}} })</h> in the hand gain$t(subjects.-s, { 'count': {{Level}} }) 1 <h>Unity</h>."
+    "Description": "When a <h>Teammate</h>'s <ha>Active Skill</ha> or <hu>Ultimate Skill</hu> is activated, apply <h>Cold</h> to {{Level}} random enem$t(plurals.-y, { 'count': {{Level}} }).<br />Whenever an enemy gains <h>Cold</h>, {{Level}} random <h>Teammate$t(plurals.-s, { 'count': {{Level}} })</h> in the hand gain$t(subjects.-s, { 'count': {{Level}} }) 1 <h>Unity</h>."
   },
   "MoreFriendsSe": {
     "Name": "Social Butterfly",
-    "Description": "At the start of <PlayerName />'s turn, add <Level /> random <h>Teammate</h> card$t(plurals.-s, { 'count': {{Level}} }) to the hand.<br />$t(subjects.It, { 'count': {{Level}} }) $t(subjects.has, { 'count': {{Level}} }) <h>Ethereal</h> and lose$t(subjects.-s, { 'count': {{Level}} }) <h>Ethereal</h> after being summoned."
+    "Description": "At the start of <PlayerName />'s turn, add {{Level}} random <h>Teammate</h> card$t(plurals.-s, { 'count': {{Level}} }) to the hand.<br />$t(subjects.It, { 'count': {{Level}} }) $t(subjects.has, { 'count': {{Level}} }) <h>Ethereal</h> and lose$t(subjects.-s, { 'count': {{Level}} }) <h>Ethereal</h> after being summoned."
   },
   "FrozenThroneSe": {
     "Name": "Frozen Throne",
@@ -847,23 +848,23 @@
   },
   "WhiteWorldSe": {
     "Name": "Pure White World",
-    "Description": "At the start of <PlayerName />'s turn, apply <h>Cold</h> to each enemy <Level /> time$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "At the start of <PlayerName />'s turn, apply <h>Cold</h> to each enemy {{Level}} time$t(plurals.-s, { 'count': {{Level}} })."
   },
   "SummerFlowerSe": {
     "Name": "Midsummer Blossoms",
-    "Description": "<SourceCardName /> deals <Level /> additional damage."
+    "Description": "<SourceCardName /> deals {{Level}} additional damage."
   },
   "MaidFriendSe": {
     "Name": "Throwing Knife Coach",
-    "Description": "<SourceCardName />s deal <Level /> additional damage."
+    "Description": "<SourceCardName />s deal {{Level}} additional damage."
   },
   "StarFriendSe": {
     "Name": "Like Stars in the Sky",
-    "Description": "When <SourceCardName /> deals damage, apply <Level /> <h>Lock On</h>."
+    "Description": "When <SourceCardName /> deals damage, apply {{Level}} <h>Lock On</h>."
   },
   "MaxHandSe": {
     "Name": "Fairy Assembly",
-    "Description": "Maximum hand size increased to <MaxHand />."
+    "Description": "Maximum hand size increased to {{MaxHand}}."
   },
   "PaidTdm": {
     "Name": "Free Refill",
@@ -871,7 +872,7 @@
   },
   "MoodPassion": {
     "Name": "Passion",
-    "Description": "While in <h>Passion</h>, <PlayerName /> deals and takes <Percentage />% more attack damage.<br /><h>Passion</h> is a <h>Mental State</h>, of which <PlayerName /> can only have one at a time."
+    "Description": "While in <h>Passion</h>, <PlayerName /> deals and takes {{Percentage}}% more attack damage.<br /><h>Passion</h> is a <h>Mental State</h>, of which <PlayerName /> can only have one at a time."
   },
   "MoodPeace": {
     "Name": "Serenity",
@@ -879,24 +880,24 @@
   },
   "MoodEpiphany": {
     "Name": "Fugue",
-    "Description": "While in <h>Fugue</h>, gain <Mana /> and draw a card for each card played.<br />At the end of <PlayerName />'s turn, or when <Count /> card$t(plurals.-s, { 'count': {{Count}} }) $t(subjects.is, { 'count': {{Count}} }) played, exit <h>Fugue</h>.<br /><h>Fugue</h> is a <h>Mental State</h>, of which <PlayerName /> can only have one at a time."
+    "Description": "While in <h>Fugue</h>, gain <Mana /> and draw a card for each card played.<br />At the end of <PlayerName />'s turn, or when {{Count}} card$t(plurals.-s, { 'count': {{Count}} }) $t(subjects.is, { 'count': {{Count}} }) played, exit <h>Fugue</h>.<br /><h>Fugue</h> is a <h>Mental State</h>, of which <PlayerName /> can only have one at a time."
   },
   "NextTurnPassion": {
     "Name": "Next Turn Passion",
-    "Description": "At the start of <PlayerName />'s next turn, enter <h>Passion</h> and draw <Level /> card$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "At the start of <PlayerName />'s next turn, enter <h>Passion</h> and draw {{Level}} card$t(plurals.-s, { 'count': {{Level}} })."
   },
   "PassionDrawSe": {
     "Name": "Lovesickness",
-    "Description": "Whenever <PlayerName /> enters <h>Passion</h>, draw <Level /> card$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "Whenever <PlayerName /> enters <h>Passion</h>, draw {{Level}} card$t(plurals.-s, { 'count': {{Level}} })."
   },
   "LunaticPassionSe": {
     "Name": "Lunatic Love",
-    "Description": "<h>Passion</h>'s damage modifier is changed to <Percentage />%.",
-    "Description_1.6.1": "<h>Passion</h>'s damage modifier is changed to <Percentage />%.<br />While <PlayerName /> is in <h>Passion</h>, damage from attack cards is <h>Accurate</h>."
+    "Description": "<h>Passion</h>'s damage modifier is changed to {{Percentage}}%.",
+    "Description_1.6.1": "<h>Passion</h>'s damage modifier is changed to {{Percentage}}%.<br />While <PlayerName /> is in <h>Passion</h>, damage from attack cards is <h>Accurate</h>."
   },
   "PeaceBlockSe": {
     "Name": "Self-Control",
-    "Description": "At the end of <PlayerName />'s turn, if she's in <h>Serenity</h>, gain <Level /> <h>Block</h>."
+    "Description": "At the end of <PlayerName />'s turn, if she's in <h>Serenity</h>, gain {{Level}} <h>Block</h>."
   },
   "UpgradePeace": {
     "Name": "Anatta",
@@ -904,44 +905,44 @@
   },
   "Inspiration": {
     "Name": "Inspiration",
-    "Description": "When <PlayerName /> has <TriggerLevel /> <h>Inspiration</h>, enter <h>Fugue</h>."
+    "Description": "When <PlayerName /> has {{TriggerLevel}} <h>Inspiration</h>, enter <h>Fugue</h>."
   },
   "Tired": {
     "Name": "Fatigue",
-    "Description": "Only <Limit /> cards may be played this turn. (<Count /> left)"
+    "Description": "Only {{Limit}} cards may be played this turn. ({{Count}} left)"
   },
   "GainInspirationSe": {
     "Name": "Unceasing Inspiration",
-    "Description": "At the end of <PlayerName />'s turn, add <Level /> <h>Eureka!</h> to the draw pile."
+    "Description": "At the end of <PlayerName />'s turn, add {{Level}} <h>Eureka!</h> to the draw pile."
   },
   "MoodChangeBlockSe": {
     "Name": "A.T. Field",
-    "Description": "Whenever <PlayerName /> changes <h>Mental States</h>, gain <Level /> <h>Block</h>."
+    "Description": "Whenever <PlayerName /> changes <h>Mental States</h>, gain {{Level}} <h>Block</h>."
   },
   "SelfControlSe": {
     "Name": "Self-Fulfillment",
-    "Description": "At the end of <PlayerName />'s turn, gain <Level /> <h>Firepower</h> if she's in <h>Passion</h>, or <Count /> <h>Block</h> if she's in <h>Serenity</h>."
+    "Description": "At the end of <PlayerName />'s turn, gain {{Level}} <h>Firepower</h> if she's in <h>Passion</h>, or {{Count}} <h>Block</h> if she's in <h>Serenity</h>."
   },
   "CloseEyeSe": {
     "Name": "Closed Eye",
-    "Description": "Enemy's intentions are unknown.<br />Remaining Turns: <Level />"
+    "Description": "Enemy's intentions are unknown.<br />Remaining Turns: {{Level}}"
   },
   "GainZeroAttackSe": {
     "Name": "DNA's Flaw",
-    "Description": "At the start of <PlayerName />'s turn, add <Level /> <h>DNA Transcript$t(plurals.-s, { 'count': {{Level}} })</h> to the hand. $t(subjects.It, { 'count': {{Level}} }) $t(subjects.has, { 'count': {{Level}} }) <h>Exile</h> and <h>Ethereal</h>."
+    "Description": "At the start of <PlayerName />'s turn, add {{Level}} <h>DNA Transcript$t(plurals.-s, { 'count': {{Level}} })</h> to the hand. $t(subjects.It, { 'count': {{Level}} }) $t(subjects.has, { 'count': {{Level}} }) <h>Exile</h> and <h>Ethereal</h>."
   },
   "KoishiDnaSe": {
     "Name": "DNA's Flaw",
-    "Description": "At the start of <PlayerName />'s turn, immediately play the top $t(plurals.level, { 'count': {{Level}} })card$t(plurals.-s, { 'count': {{Level}} }) in the draw pile.",
-    "Description_1.7.0": "At the start of <PlayerName />'s turn, add <Level /> <h>DNA Transcript$t(plurals.-s, { 'count': {{Level}} })</h> to the hand."
+    "Description": "At the start of <PlayerName />'s turn, immediately play the top $t(plurals.count, { 'count': {{Level}} })card$t(plurals.-s, { 'count': {{Level}} }) in the draw pile.",
+    "Description_1.7.0": "At the start of <PlayerName />'s turn, add {{Level}} <h>DNA Transcript$t(plurals.-s, { 'count': {{Level}} })</h> to the hand."
   },
   "LoveFireSe": {
     "Name": "Embers of Love",
-    "Description": "At the end of <PlayerName />'s turn, if a <h>Follow-Up Attack</h> was performed, gain <Level /> <h>Firepower</h>.<br />A <h>Follow-Up Attack</h> was performed this turn."
+    "Description": "At the end of <PlayerName />'s turn, if a <h>Follow-Up Attack</h> was performed, gain {{Level}} <h>Firepower</h>.<br />A <h>Follow-Up Attack</h> was performed this turn."
   },
   "KoishiUltimateSe": {
     "Name": "True Self's Awakening",
-    "Description": "At the start of <PlayerName />'s turn, immediately play the top $t(plurals.level, { 'count': {{Level}} })card$t(plurals.-s, { 'count': {{Level}} }) in the draw pile."
+    "Description": "At the start of <PlayerName />'s turn, immediately play the top $t(plurals.count, { 'count': {{Level}} })card$t(plurals.-s, { 'count': {{Level}} }) in the draw pile."
   },
   "UpgradeAllHandSe": {
     "Name": "Psyche-Lock",
@@ -949,12 +950,12 @@
   },
   "ButterflyDreamSe": {
     "Name": "The Butterfly Dream",
-    "Description": "At the start of <PlayerName />'s turn, add <Level /> <hp>completely random</hp> Rare card$t(plurals.-s, { 'count': {{Level}} }) to the hand. $t(demonstratives.This, { 'count': {{Level}} }) card$t(plurals.-s, { 'count': {{Level}} }) $t(subjects.has, { 'count': {{Level}} }) <h>Exile</h>, <h>Ethereal</h> and mana of any color can be spent to pay the mana cost.",
-    "Description_1.6.1": "At the start of <PlayerName />'s turn, add <Level /> <hp>completely random</hp> Rare card$t(plurals.-s, { 'count': {{Level}} }) to the top of the draw pile. $t(demonstratives.This, { 'count': {{Level}} }) card$t(plurals.-s, { 'count': {{Level}} }) $t(subjects.has, { 'count': {{Level}} }) <h>Replenish</h>, <h>Exile</h>, <h>Ethereal</h> and mana of any color can be spent to pay the mana cost."
+    "Description": "At the start of <PlayerName />'s turn, add {{Level}} <hp>completely random</hp> Rare card$t(plurals.-s, { 'count': {{Level}} }) to the hand. $t(demonstratives.This, { 'count': {{Level}} }) card$t(plurals.-s, { 'count': {{Level}} }) $t(subjects.has, { 'count': {{Level}} }) <h>Exile</h>, <h>Ethereal</h> and mana of any color can be spent to pay the mana cost.",
+    "Description_1.6.1": "At the start of <PlayerName />'s turn, add {{Level}} <hp>completely random</hp> Rare card$t(plurals.-s, { 'count': {{Level}} }) to the top of the draw pile. $t(demonstratives.This, { 'count': {{Level}} }) card$t(plurals.-s, { 'count': {{Level}} }) $t(subjects.has, { 'count': {{Level}} }) <h>Replenish</h>, <h>Exile</h>, <h>Ethereal</h> and mana of any color can be spent to pay the mana cost."
   },
   "KoishiPhoneSe": {
     "Name": "Terrifyingly Cute Call",
-    "Description": "Whenever an attack card is played, perform <Level /> <h>Follow-Up Attack$t(plurals.-s, { 'count': {{Level}} })</h>.<br />If there are no <h>Follow-Up</h> cards in the draw pile, <h>Ring-Ring</h> will be used as a <h>Follow-Up</h>."
+    "Description": "Whenever an attack card is played, perform {{Level}} <h>Follow-Up Attack$t(plurals.-s, { 'count': {{Level}} })</h>.<br />If there are no <h>Follow-Up</h> cards in the draw pile, <h>Ring-Ring</h> will be used as a <h>Follow-Up</h>."
   },
   "ShanghaiTarget": {
     "Name": "Main Target",
@@ -962,23 +963,23 @@
   },
   "YukariFlyObjectSe": {
     "Name": "Superspeed Flier",
-    "Description": "At the start of <PlayerName />'s next turn, deal <Level /> damage to the enemy with the most life."
+    "Description": "At the start of <PlayerName />'s next turn, deal {{Level}} damage to the enemy with the most life."
   },
   "LoseSpiritSe": {
     "Name": "Lost Cloak of Feathers",
-    "Description": "At the start of <PlayerName />'s turn, lose <Level /> <h>Spirit</h>."
+    "Description": "At the start of <PlayerName />'s turn, lose {{Level}} <h>Spirit</h>."
   },
   "MoreDraw": {
     "Name": "Teacher's Dedication",
-    "Description": "Draw <Level /> more card$t(plurals.-s, { 'count': {{Level}} }) during the draw step."
+    "Description": "Draw {{Level}} more card$t(plurals.-s, { 'count': {{Level}} }) during the draw step."
   },
   "YonglinCardSe": {
     "Name": "The Reclusive Sage",
-    "Description": "At the end of <PlayerName />'s turn, add <Level /> <h>False Moon$t(plurals.-s, { 'count': {{Level}} })</h> to the draw pile."
+    "Description": "At the end of <PlayerName />'s turn, add {{Level}} <h>False Moon$t(plurals.-s, { 'count': {{Level}} })</h> to the draw pile."
   },
   "UseCardToLoseGame": {
     "Name": "Short Life Expectancy",
-    "Description": "Lose the game after playing <Count /> more card$t(plurals.-s, { 'count': {{Count}} })."
+    "Description": "Lose the game after playing {{Count}} more card$t(plurals.-s, { 'count': {{Count}} })."
   },
   "NextTurnLoseGame": {
     "Name": "Next Turn Lose",
@@ -990,7 +991,7 @@
   },
   "ShannvAbilitySe": {
     "Name": "Unexplained Fever",
-    "Description": "At the end of <PlayerName />'s turn, apply <Level /> <h>Poison</h> to each enemy."
+    "Description": "At the end of <PlayerName />'s turn, apply {{Level}} <h>Poison</h> to each enemy."
   },
   "BailianBlackSe": {
     "Name": "Embrace the Darkness",
@@ -998,31 +999,31 @@
   },
   "DreamExpressSe": {
     "Name": "Dream Express",
-    "Description": "At the end of <PlayerName />'s turn, <h>Dream</h> <Level />, then deal damage to each enemy equal to twice $t(plurals.theSumOf, { 'count': {{Level}} })the total cost$t(plurals.-s, { 'count': {{Level}} }) of the <h>Dreamed</h> card$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "At the end of <PlayerName />'s turn, <h>Dream</h> {{Level}}, then deal damage to each enemy equal to twice $t(plurals.theSumOf, { 'count': {{Level}} })the total cost$t(plurals.-s, { 'count': {{Level}} }) of the <h>Dreamed</h> card$t(plurals.-s, { 'count': {{Level}} })."
   },
   "MeihongFireSe": {
     "Name": "Indiscriminate Ignition",
-    "Description": "At the end of <PlayerName />'s turn, deal <Level /> damage to each enemy.<br />This also happens when a <h>Misfortune</h> or Status card is drawn."
+    "Description": "At the end of <PlayerName />'s turn, deal {{Level}} damage to each enemy.<br />This also happens when a <h>Misfortune</h> or Status card is drawn."
   },
   "MeihongPowerSe": {
     "Name": "The Immortal Flame",
-    "Description": "At the start of <PlayerName />'s turn, gain <Level /> <h>Firepower</h><br />At the end of combat, if <PlayerName />'s life is less than half, gain <Heal /> life."
+    "Description": "At the start of <PlayerName />'s turn, gain {{Level}} <h>Firepower</h><br />At the end of combat, if <PlayerName />'s life is less than half, gain {{Heal}} life."
   },
   "HuiyeManaSe": {
     "Name": "Tale of the Bamboo Cutter",
-    "Description": "At the start of <PlayerName />'s turn, gain <Count /> random mana; increase by <Level /> every turn."
+    "Description": "At the start of <PlayerName />'s turn, gain {{Count}} random mana; increase by {{Level}} every turn."
   },
   "YouxiangMoonSe": {
     "Name": "Beauties of Nature",
-    "Description": "At the start of <PlayerName />'s turn, gain <Level /> <Mana />."
+    "Description": "At the start of <PlayerName />'s turn, gain {{Level}} <Mana />."
   },
   "RangziFanshuSe": {
     "Name": "Sweet Sweet Potato",
-    "Description": "After this combat, gain <Level /> life."
+    "Description": "After this combat, gain {{Level}} life."
   },
   "DizangLoveSe": {
     "Name": "Instant Bodhi",
-    "Description": "After a Common card is played, <OwnerName /> gains <Level /> <h>Temporary Firepower</h>."
+    "Description": "After a Common card is played, <OwnerName /> gains {{Level}} <h>Temporary Firepower</h>."
   },
   "YonglinBurstSe": {
     "Name": "Butterfly Dream Pill",
@@ -1035,43 +1036,43 @@
   },
   "ModuoluoFireSe": {
     "Name": "Fire of Ena",
-    "Description": "Whenever <ManaP /> is spent, deal <Level /> damage to each enemy."
+    "Description": "Whenever <ManaP /> is spent, deal {{Level}} damage to each enemy."
   },
   "RinDrawSe": {
     "Name": "Spirit Assignment",
-    "Description": "Whenever a Status card is drawn, draw <Level /> card$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "Whenever a Status card is drawn, draw {{Level}} card$t(plurals.-s, { 'count': {{Level}} })."
   },
   "HekaHellRainSe": {
     "Name": "Rain of Hell",
-    "Description": "At the end of <OwnerName />'s turn, deal <Level /> damage to each enemy for each card played that turn.<br />(Accumulated damage: <Count />)"
+    "Description": "At the end of <OwnerName />'s turn, deal {{Level}} damage to each enemy for each card played that turn.<br />(Accumulated damage: {{Count}})"
   },
   "TiangouOrderSe": {
     "Name": "Great Tengu's Decree",
-    "Description": "When <OwnerName /> takes attack damage, <PlayerName /> gains <Level /> <h>Block</h>."
+    "Description": "When <OwnerName /> takes attack damage, <PlayerName /> gains {{Level}} <h>Block</h>."
   },
   "SeeFengshuiSe": {
     "Name": "Feng Shui Manipulation",
-    "Description": "At the start of <PlayerName />'s turn, <h>Scry</h> <Scry />.<br />Whenever a defense card is sent to the discard pile while <h>Scrying</h>, gain <Block /> <h>Block</h>."
+    "Description": "At the start of <PlayerName />'s turn, <h>Scry</h> {{Scry}}.<br />Whenever a defense card is sent to the discard pile while <h>Scrying</h>, gain {{Block}} <h>Block</h>."
   },
   "RainbowMarketSe": {
     "Name": "Lunar Rainbow Market",
-    "Description": "Whenever a card is <h>Exiled</h>, add <Level /> random card$t(plurals.-s, { 'count': {{Level}} }) to the hand."
+    "Description": "Whenever a card is <h>Exiled</h>, add {{Level}} random card$t(plurals.-s, { 'count': {{Level}} }) to the hand."
   },
   "KokoroDanceSe": {
     "Name": "Dance of Empty Masks",
-    "Description": "Whenever an enemy gets a <h>Debuff</h>, <PlayerName /> deals <Level /> damage to them."
+    "Description": "Whenever an enemy gets a <h>Debuff</h>, <PlayerName /> deals {{Level}} damage to them."
   },
   "YachieDefendSe": {
     "Name": "Tortoiseshell Hell",
-    "Description": "Prevent the next <Level /> time$t(plurals.-s, { 'count': {{Level}} }) <OwnerName /> would lose life.<br />If the source is an enemy, that enemy loses that much life instead."
+    "Description": "Prevent the next {{Level}} time$t(plurals.-s, { 'count': {{Level}} }) <OwnerName /> would lose life.<br />If the source is an enemy, that enemy loses that much life instead."
   },
   "TodayYesterdaySe": {
     "Name": "Gensokyo, Past and Present",
-    "Description": "Whenever <OwnerName /> <h>Grazes</h> an attack, she gains <Level /> <h>Firepower</h>."
+    "Description": "Whenever <OwnerName /> <h>Grazes</h> an attack, she gains {{Level}} <h>Firepower</h>."
   },
   "BlackPoisonSe": {
     "Name": "Dance in the Dark",
-    "Description": "Every time <PlayerName /> deals unblocked damage to an enemy, apply <Level /> <h>Poison</h> to that enemy."
+    "Description": "Every time <PlayerName /> deals unblocked damage to an enemy, apply {{Level}} <h>Poison</h> to that enemy."
   },
   "MeilingAbilitySe": {
     "Name": "Intense Rainbow Fist",
@@ -1079,36 +1080,36 @@
   },
   "YonglinUpgradeSe": {
     "Name": "Lunar Rabbit Incense",
-    "Description": "At the start of <PlayerName />'s turn, <h>Upgrade</h> <Level /> random card$t(plurals.-s, { 'count': {{Level}} }) in the hand."
+    "Description": "At the start of <PlayerName />'s turn, <h>Upgrade</h> {{Level}} random card$t(plurals.-s, { 'count': {{Level}} }) in the hand."
   },
   "YinyangQueenSe": {
     "Name": "Misumaru, Skilled Crafter",
-    "Description": "The effects of all <h>Yin-Yang Orbs</h> are increased by <Level /> time$t(plurals.-s, { 'count': {{Level}} })."
+    "Description": "The effects of all <h>Yin-Yang Orbs</h> are increased by {{Level}} time$t(plurals.-s, { 'count': {{Level}} })."
   },
   "HuiyeTimeSe": {
     "Name": "Between Instantaneous",
-    "Description": "Only <Limit /> cards may be each this turn. (<Count /> left)"
+    "Description": "Only {{Limit}} cards may be each this turn. ({{Count}} left)"
   },
   "MeilingWaterSe": {
     "Name": "Cornered",
-    "Description": "At the start of <OwnerName />'s turn, lose <Level /> life."
+    "Description": "At the start of <OwnerName />'s turn, lose {{Level}} life."
   },
   "YouxiangWakeSe": {
     "Name": "Early Bird",
-    "Description": "At the start of <PlayerName />'s $t(ordinal, { 'context': {{Count}} }) turn$t(plurals.since, { 'count': {{Count}} }), gain <Level /> <h>Firepower</h> and put <Limit /> random attack card$t(plurals.-s, { 'count': {{Limit}} }) from the draw pile into the hand. $t(subjects.It, { 'count': {{Limit}} }) <h>temporarily cost$t(subjects.-s, { 'count': {{Limit}} })</h> <Mana />."
+    "Description": "At the start of <PlayerName />'s $t(ordinalNext, { 'context': {{Count}} }) turn$t(plurals.fromNow, { 'count': {{Count}} }), gain {{Level}} <h>Firepower</h> and put {{Limit}} random attack card$t(plurals.-s, { 'count': {{Limit}} }) from the draw pile into the hand. $t(subjects.It, { 'count': {{Limit}} }) <h>temporarily cost$t(subjects.-s, { 'count': {{Limit}} })</h> <Mana />."
   },
   "SanaeSummonGodSe": {
     "Name": "Summon Take-Minakata",
-    "Description": "At the start of <PlayerName />'s $t(ordinal, { 'context': {{Count}} }) turn$t(plurals.since, { 'count': {{Count}} }), gain <Level /> <h>Firepower</h> and <h>Spirit</h>."
+    "Description": "At the start of <PlayerName />'s $t(ordinalNext, { 'context': {{Count}} }) turn$t(plurals.fromNow, { 'count': {{Count}} }), gain {{Level}} <h>Firepower</h> and <h>Spirit</h>."
   },
   "TianziRockSe": {
     "Name": "Impregnable!",
-    "Description": "Whenever <OwnerName /> receives attack damage, reduce it by <Level />.",
-    "ExtraDescription": "Whenever <OwnerName /> receives attack damage, reduce it by <Level />.<br /><OwnerName /> can't be applied with <h>Lock On</h>."
+    "Description": "Whenever <OwnerName /> receives attack damage, reduce it by {{Level}}.",
+    "ExtraDescription": "Whenever <OwnerName /> receives attack damage, reduce it by {{Level}}.<br /><OwnerName /> can't be applied with <h>Lock On</h>."
   },
   "BailianMagicSe": {
     "Name": "Devil's Recitation",
-    "Description": "In this turn, the next $t(plurals.level, { 'count': {{Level}} })<h>Ability</h> card$t(plurals.-s, { 'count': {{Level}} }) activated will be played twice."
+    "Description": "In this turn, the next $t(plurals.count, { 'count': {{Level}} })<h>Ability</h> card$t(plurals.-s, { 'count': {{Level}} }) activated will be played twice."
   },
   "PrismriverSe": {
     "Name": "Prism Concerto",
@@ -1116,11 +1117,11 @@
   },
   "BailianFireSe": {
     "Name": "Fires of Hokkai",
-    "Description": "At the start of <PlayerName />'s turn, add <Level /> random skill card$t(plurals.-s, { 'count': {{Level}} }) to the hand. <br />$t(subjects.It, { 'count': {{Level}} }) <h>temporarily cost$t(subjects.-s, { 'count': {{Level}} })</h> <Mana /> and $t(subjects.has, { 'count': {{Level}} }) <h>Exile</h> and <h>Ethereal</h>."
+    "Description": "At the start of <PlayerName />'s turn, add {{Level}} random skill card$t(plurals.-s, { 'count': {{Level}} }) to the hand. <br />$t(subjects.It, { 'count': {{Level}} }) <h>temporarily cost$t(subjects.-s, { 'count': {{Level}} })</h> <Mana /> and $t(subjects.has, { 'count': {{Level}} }) <h>Exile</h> and <h>Ethereal</h>."
   },
   "JinziDoppelgangerSe": {
     "Name": "Century's Doppelgangers",
-    "Description": "The first $t(plurals.level, { 'count': {{Level}} })card$t(plurals.-s, { 'count': {{Level}} }) played during <PlayerName />'s turn $t(subjects.is, { 'count': {{Level}} }) played twice. (<Count /> left)"
+    "Description": "The first $t(plurals.count, { 'count': {{Level}} })card$t(plurals.-s, { 'count': {{Level}} }) played during <PlayerName />'s turn $t(subjects.is, { 'count': {{Level}} }) played twice. ({{Count}} left)"
   },
   "ZhenmiaowanAbilitySe": {
     "Name": "Magic of the Mallet",
@@ -1128,15 +1129,15 @@
   },
   "YukariFriendSe": {
     "Name": "Boundary of Fantasy",
-    "Description": "At the start of <PlayerName />'s turn, add <Level /> random three-colored neutral card$t(plurals.-s, { 'count': {{Level}} }) to the hand. $t(subjects.It, { 'count': {{Level}} }) <h>temporarily cost$t(subjects.-s, { 'count': {{Level}} })</h> <Mana /> and $t(subjects.has, { 'count': {{Level}} }) <h>Ethereal</h>."
+    "Description": "At the start of <PlayerName />'s turn, add {{Level}} random three-colored neutral card$t(plurals.-s, { 'count': {{Level}} }) to the hand. $t(subjects.It, { 'count': {{Level}} }) <h>temporarily cost$t(subjects.-s, { 'count': {{Level}} })</h> <Mana /> and $t(subjects.has, { 'count': {{Level}} }) <h>Ethereal</h>."
   },
   "CommonFireSe": {
     "Name": "Power of the Ordinary",
-    "Description": "After a Common card is played, <OwnerName /> gains <Level /> <h>Temporary Firepower</h>."
+    "Description": "After a Common card is played, <OwnerName /> gains {{Level}} <h>Temporary Firepower</h>."
   },
   "MoonWorldSe": {
     "Name": "Pure World",
-    "Description": "At the start of <PlayerName />'s turn, <Level /> random card$t(plurals.-s, { 'count': {{Level}} }) in the hand gain$t(subjects.-s, { 'count': {{Level}} }) <h>Pure</h>."
+    "Description": "At the start of <PlayerName />'s turn, {{Level}} random card$t(plurals.-s, { 'count': {{Level}} }) in the hand gain$t(subjects.-s, { 'count': {{Level}} }) <h>Pure</h>."
   },
   "CatchGoblinSe": {
     "Name": "Fortuna's Trial",
