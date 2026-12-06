@@ -631,6 +631,7 @@
   },
   "IdolTshirt": {
     "Name": "偶像 T 恤",
+    "Name3": "偶像 T 恤（大号）",
     "Description": "战斗开始时，<PlayerName />的最大生命值提高 <Counter /> 点，受到 <Counter /> 层<h>锁定</h>。"
   },
   "Qingshu": {

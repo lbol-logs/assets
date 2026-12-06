@@ -619,6 +619,7 @@
   },
   "IdolTshirt": {
     "Name": "変なオタクTシャツ",
+    "Name3": "変なオタクTシャツ(L)",
     "Description": "戦闘開始時、<PlayerName />は最大ライフ{{Counter}}を得て、ロックオン{{Counter}}を受ける。"
   },
   "Qingshu": {
