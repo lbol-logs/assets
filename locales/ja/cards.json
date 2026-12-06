@@ -76,8 +76,8 @@
   },
   "JingshenYishi": {
     "Name": "清めの儀式",
-    "Description": "<Block /><h>ブロック</h>を得る。<br />手札を1枚<h>廃棄</h>する。",
-    "Description_1.6.1": "カードを<Value1 />枚引く。<br /><h>神恩</h><Value2 />を得る。"
+    "Description_1.6.1": "カードを<Value1 />枚引く。<br /><h>神恩</h><Value2 />を得る。",
+    "Description": "<Block /><h>ブロック</h>を得る。<br />手札を1枚<h>廃棄</h>する。"
   },
   "YinyangBaoyu": {
     "Name": "陰陽宝玉",
@@ -648,8 +648,8 @@
   },
   "KnifeBounce": {
     "Name": "跳弾するナイフ",
-    "Description": "<Damage />ダメージを与える。<br /><h>投げナイフ</h>を<Value1 />枚手札に加える。",
-    "UpgradedDescription_1.5.1": "<Damage />ダメージを与える。<br /><h>ロックオン</h><Value2 />を与える。<br /><h>投げナイフ</h>を<Value1 />枚手札に加える。"
+    "UpgradedDescription_1.5.1": "<Damage />ダメージを与える。<br /><h>ロックオン</h><Value2 />を与える。<br /><h>投げナイフ</h>を<Value1 />枚手札に加える。",
+    "Description": "<Damage />ダメージを与える。<br /><h>投げナイフ</h>を<Value1 />枚手札に加える。"
   },
   "SakuyaSnow": {
     "Name": "降雪決行",

@@ -113,8 +113,8 @@
   },
   "JingshenYishi": {
     "Name": "Cleansing Ritual",
-    "Description": "Gain {{Block}} <h>Block</h>.<br /><h>Exile</h> a card from the hand.",
-    "Description_1.6.1": "Draw {{Value1}} card$t(plurals.-s, { 'count': {{Value1}} }).<br />Gain {{Value2}} <h>Divine Favor</h>."
+    "Description_1.6.1": "Draw {{Value1}} card$t(plurals.-s, { 'count': {{Value1}} }).<br />Gain {{Value2}} <h>Divine Favor</h>.",
+    "Description": "Gain {{Block}} <h>Block</h>.<br /><h>Exile</h> a card from the hand."
   },
   "YinyangBaoyu": {
     "Name": "Orb of Duality",
@@ -685,8 +685,8 @@
   },
   "KnifeBounce": {
     "Name": "Bouncing Knives",
-    "Description": "Deal {{Damage}} damage.<br />Add <h>{{Value1}} Throwing Kni$t(plurals.-fe, { 'count': {{Value1}} })</h> to the hand.",
-    "UpgradedDescription_1.5.1": "Deal {{Damage}} damage.<br />Apply {{Value2}} <h>Lock On</h>.<br />Add <h>{{Value1}} Throwing Kni$t(plurals.-fe, { 'count': {{Value1}} })</h> to the hand."
+    "UpgradedDescription_1.5.1": "Deal {{Damage}} damage.<br />Apply {{Value2}} <h>Lock On</h>.<br />Add <h>{{Value1}} Throwing Kni$t(plurals.-fe, { 'count': {{Value1}} })</h> to the hand.",
+    "Description": "Deal {{Damage}} damage.<br />Add <h>{{Value1}} Throwing Kni$t(plurals.-fe, { 'count': {{Value1}} })</h> to the hand."
   },
   "SakuyaSnow": {
     "Name": "Winter Resolution",

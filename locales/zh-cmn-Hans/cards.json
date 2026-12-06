@@ -80,8 +80,8 @@
   },
   "JingshenYishi": {
     "Name": "净身仪式",
-    "Description": "获得 <Block /> 点<h>格挡</h>。<br />选择一张手牌<h>放逐</h>。",
-    "Description_1.6.1": "抽 <Value1 /> 张牌。<br />获得 <Value2 /> 点<h>神恩</h>。"
+    "Description_1.6.1": "抽 <Value1 /> 张牌。<br />获得 <Value2 /> 点<h>神恩</h>。",
+    "Description": "获得 <Block /> 点<h>格挡</h>。<br />选择一张手牌<h>放逐</h>。"
   },
   "YinyangBaoyu": {
     "Name": "阴阳宝玉",
@@ -652,8 +652,8 @@
   },
   "KnifeBounce": {
     "Name": "飞刀弹射",
-    "Description": "造成 <Damage /> 点伤害。<br />将 <Value1 /> 张<h>飞刀</h>加入手中。",
-    "UpgradedDescription_1.5.1": "造成 <Damage /> 点伤害。<br />施加 <Value2 /> 层<h>锁定</h>。<br />将 <Value1 /> 张<h>飞刀</h>加入手中。"
+    "UpgradedDescription_1.5.1": "造成 <Damage /> 点伤害。<br />施加 <Value2 /> 层<h>锁定</h>。<br />将 <Value1 /> 张<h>飞刀</h>加入手中。",
+    "Description": "造成 <Damage /> 点伤害。<br />将 <Value1 /> 张<h>飞刀</h>加入手中。"
   },
   "SakuyaSnow": {
     "Name": "雪地决行",
