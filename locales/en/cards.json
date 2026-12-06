@@ -1602,7 +1602,7 @@
   },
   "LunaticPassion": {
     "Name": "Lunatic Love",
-    "Description": "<h>Passion</h>'s damage modifier for <PlayerName />'s attacks becomes <Percentage />%.<br />Enter <h>Passion</h>.",
+    "Description": "<h>Passion</h>'s damage modifier for <PlayerName />'s attacks becomes {{Percentage}}%.<br />Enter <h>Passion</h>.",
     "Description_1.6.1": "<h>Passion</h>'s damage modifier for <PlayerName />'s attacks becomes {{Percentage}}%, and damage from attack cards becomes <h>Accurate</h>.<br />Enter <h>Passion</h>."
   },
   "KoishiPhone": {
